@@ -7379,3 +7379,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-28 14:40 UTC,primm,ACHAT,Notre Dame vs. Syracuse: O/U 45.5,Over,0.71,0.74,3.0,9.3,13.5135,10.0,,
 2026-11-28 14:40 UTC,primm,ACHAT,Spread: Ohio State (-6.5),Michigan,0.38,0.4,2.0,0.6,25.0,10.0,,
 2026-11-28 14:45 UTC,primm,ACHAT,Spread: South Carolina (-7.5),South Carolina,0.44,0.45,1.0,3.2,22.2222,10.0,,
+2026-11-28 14:55 UTC,primm,IGNORE,Minnesota vs. Wisconsin: O/U 35.5,Over,0.5,,,848.3,,,,vu trop tard
+2026-11-28 14:55 UTC,primm,ACHAT,Spread: Miami (FL) (-24.5),Miami (FL),0.49,0.49,0.0,2.7,20.4082,10.0,,
