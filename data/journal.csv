@@ -7422,3 +7422,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-28 15:55 UTC,primm,ACHAT,Penn State vs. Maryland: O/U 49.5,Under,0.54,0.55,1.0,6.8,18.1818,10.0,,
 2026-11-28 15:55 UTC,primm,ACHAT,Virginia vs. Virginia Tech: O/U 51.5,Under,0.54,0.55,1.0,5.5,18.1818,10.0,,
 2026-11-28 15:55 UTC,primm,ACHAT,Virginia vs. Virginia Tech: O/U 53.5,Under,0.58,0.6,2.0,5.5,16.6667,10.0,,
+2026-11-28 16:00 UTC,primm,IGNORE,Minnesota vs. Wisconsin: O/U 37.5,Over,0.55,,,864.9,,,,vu trop tard
+2026-11-28 16:00 UTC,primm,ACHAT,Penn State vs. Maryland: O/U 45.5,Under,0.45,0.46,1.0,2.7,21.7391,10.0,,
