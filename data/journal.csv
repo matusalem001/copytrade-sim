@@ -7697,3 +7697,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-28 20:55 UTC,primm,IGNORE,Spread: Northwestern (-3.5),Illinois,0.41,,,52.7,,,,vu trop tard
 2026-11-28 20:55 UTC,primm,IGNORE,Spread: Northwestern (-10.5),Illinois,0.33,,,35.6,,,,vu trop tard
 2026-11-28 20:55 UTC,primm,ACHAT,LSU vs. Arkansas: O/U 41.5,Over,0.46,0.75,29.0,4.2,13.3333,10.0,,
+2026-11-28 21:00 UTC,primm,IGNORE,Spread: Northwestern (-13.5),Illinois,0.49,,,73.4,,,,vu trop tard
+2026-11-28 21:00 UTC,primm,IGNORE,Illinois vs. Northwestern: O/U 47.5,Over,0.53,,,54.2,,,,vu trop tard
