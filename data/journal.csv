@@ -7484,3 +7484,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-28 17:55 UTC,primm,IGNORE,Spread: Utah (-23.5),West Virginia,0.31,,,922.6,,,,vu trop tard
 2026-11-28 17:55 UTC,primm,ACHAT,Louisiana Tech vs. Georgia Southern: O/U 47.5,Over,0.57,0.64,7.0,1.4,15.625,10.0,,
 2026-11-28 17:55 UTC,primm,ACHAT,Spread: Miami (FL) (-24.5),Boston College,0.46,0.48,2.0,0.1,20.8333,10.0,,
+2026-11-28 18:00 UTC,primm,ACHAT,Spread: Miami (FL) (-27.5),Boston College,0.53,0.53,-0.0,3.7,18.8679,10.0,,
+2026-11-28 18:00 UTC,primm,ACHAT,Spread: Illinois (-1.5),Northwestern,0.61,0.56,-5.0,3.5,17.8571,10.0,,
