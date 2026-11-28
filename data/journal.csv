@@ -7434,3 +7434,6 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-28 16:45 UTC,primm,IGNORE,Minnesota vs. Wisconsin: O/U 39.5,Over,0.43,,,914.8,,,,vu trop tard
 2026-11-28 16:45 UTC,primm,ACHAT,Michigan vs. Ohio State: O/U 37.5,Over,0.49,0.5,1.0,4.8,20.0,10.0,,
 2026-11-28 16:45 UTC,primm,ACHAT,NC State vs. North Carolina: O/U 53.5,Over,0.48,0.48,0.0,4.3,20.8333,10.0,,
+2026-11-28 16:50 UTC,primm,IGNORE,Spread: Utah (-23.5),West Virginia,0.31,,,857.8,,,,vu trop tard
+2026-11-28 16:50 UTC,primm,ACHAT,Spread: Ohio State (-14.5),Ohio State,0.37,0.39,2.0,5.0,25.641,10.0,,
+2026-11-28 16:50 UTC,primm,ACHAT,Spread: Louisville (-3.5),Louisville,0.44,0.45,1.0,1.8,22.2222,10.0,,
