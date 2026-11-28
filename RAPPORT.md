@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 22:05 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 22:11 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 376 | 607 | 358 | 179 | -115.96 $ | -3.2 % | 18 | +1.1 ¢ | 9 min |
-| primm | 2640 | 1193 | 2523 | 1236 | -382.29 $ | -1.5 % | 117 | +3.1 ¢ | 4 min |
+| primm | 2643 | 1193 | 2527 | 1237 | -401.88 $ | -1.6 % | 116 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -571.19 $ sur 29090 $ engagés (-2.0 %)**
+**Total réalisé : -590.79 $ sur 29130 $ engagés (-2.0 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,10 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 22:05 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Spread: Kennesaw State (-5.5) | Kennesaw State | 0.46 | 0.00 | -10.00 $ |
+| primm | Spread: Kennesaw State (-7.5) | Kennesaw State | 0.38 | 0.00 | -10.00 $ |
+| primm | Spread: Kennesaw State (-4.5) | Kennesaw State | 0.46 | 0.00 | -10.00 $ |
+| primm | Spread: Kennesaw State (-3.5) | Kennesaw State | 0.49 | 1.00 | +10.41 $ |
 | primm | Kennesaw State vs. Western Kentucky: O/U 57.5 | Over | 0.43 | 1.00 | +13.26 $ |
 | primm | Kennesaw State vs. Western Kentucky: O/U 53.5 | Over | 0.53 | 1.00 | +8.87 $ |
 | primm | Kennesaw State vs. Western Kentucky: O/U 55.5 | Over | 0.46 | 1.00 | +11.74 $ |
@@ -37,9 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 22:05 UTC** 
 | primm | Spread: Northwestern (-10.5) | Illinois | 0.76 | 0.00 | -10.00 $ |
 | primm | Spread: Northwestern (-13.5) | Illinois | 0.44 | 0.00 | -10.00 $ |
 | primm | Spread: Northwestern (-7.5) | Illinois | 0.47 | 0.00 | -10.00 $ |
-| primm | Spread: Northwestern (-6.5) | Illinois | 0.37 | 0.00 | -10.00 $ |
-| primm | Illinois vs. Northwestern | Northwestern | 0.65 | 1.00 | +5.38 $ |
-| primm | Spread: Illinois (-1.5) | Northwestern | 0.56 | 1.00 | +7.86 $ |
-| primm | Illinois vs. Northwestern: O/U 49.5 | Under | 0.56 | 1.00 | +7.86 $ |
 
 Journal complet : `data/journal.csv`
