@@ -7461,3 +7461,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-28 17:20 UTC,primm,ACHAT,Spread: UConn (-4.5),UConn,0.35,0.45,10.0,3.6,22.2222,10.0,,
 2026-11-28 17:20 UTC,primm,ACHAT,Michigan vs. Ohio State: O/U 39.5,Over,0.49,0.6,11.0,0.6,16.6667,10.0,,
 2026-11-28 17:20 UTC,BreakTheBank,REGLEMENT,Will Manchester United FC win on 2026-11-28?,No,,0.58,,,17.2414,17.24,7.24,gagné
+2026-11-28 17:25 UTC,primm,IGNORE,Spread: Texas (-11.5),Texas,0.5,,,905.4,,,,vu trop tard
+2026-11-28 17:25 UTC,primm,IGNORE,Spread: Texas (-10.5),Texas A&M,0.51,,,865.3,,,,vu trop tard
