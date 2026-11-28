@@ -7397,3 +7397,11 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-28 15:20 UTC,primm,ACHAT,Spread: Arizona (-5.5),Arizona,0.6,0.63,3.0,4.0,15.873,10.0,,
 2026-11-28 15:25 UTC,primm,ACHAT,Oregon State vs. Fresno State: O/U 56.5,Over,0.57,0.58,1.0,3.4,17.2414,10.0,,
 2026-11-28 15:25 UTC,primm,ACHAT,Texas State vs. Utah State: O/U 52.5,Under,0.48,0.49,1.0,2.7,20.4082,10.0,,
+2026-11-28 15:30 UTC,primm,IGNORE,Minnesota vs. Wisconsin: O/U 37.5,Over,0.49,,,875.2,,,,vu trop tard
+2026-11-28 15:30 UTC,primm,IGNORE,Spread: Wisconsin (-9.5),Minnesota,0.62,,,856.0,,,,vu trop tard
+2026-11-28 15:30 UTC,primm,ACHAT,Spread: Alabama (-13.5),Auburn,0.46,0.47,1.0,4.4,21.2766,10.0,,
+2026-11-28 15:30 UTC,primm,ACHAT,Spread: Alabama (-11.5),Auburn,0.43,0.45,2.0,4.4,22.2222,10.0,,
+2026-11-28 15:30 UTC,primm,ACHAT,Spread: Alabama (-9.5),Auburn,0.38,0.39,1.0,4.4,25.641,10.0,,
+2026-11-28 15:30 UTC,primm,ACHAT,Auburn vs. Alabama: O/U 49.5,Over,0.55,0.56,1.0,4.4,17.8571,10.0,,
+2026-11-28 15:30 UTC,primm,ACHAT,Spread: UNLV (-1.5),Nevada,0.37,0.39,2.0,3.8,25.641,10.0,,
+2026-11-28 15:30 UTC,primm,ACHAT,Pittsburgh vs. California: O/U 45.5,Under,0.45,0.46,1.0,2.9,21.7391,10.0,,
