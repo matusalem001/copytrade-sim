@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 22:20 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 22:25 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 376 | 607 | 359 | 180 | -54.53 $ | -1.5 % | 17 | +1.1 ¢ | 9 min |
-| primm | 2654 | 1193 | 2527 | 1237 | -401.88 $ | -1.6 % | 127 | +3.1 ¢ | 4 min |
+| primm | 2660 | 1193 | 2528 | 1237 | -411.88 $ | -1.6 % | 132 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -529.36 $ sur 29140 $ engagés (-1.8 %)**
+**Total réalisé : -539.36 $ sur 29150 $ engagés (-1.9 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 22:20 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Spread: Army (-3.5) | Rice | 0.49 | 0.00 | -10.00 $ |
 | BreakTheBank | Will Real Madrid CF win on 2026-11-28? | No | 0.14 | 1.00 | +61.43 $ |
 | primm | Spread: Kennesaw State (-5.5) | Kennesaw State | 0.46 | 0.00 | -10.00 $ |
 | primm | Spread: Kennesaw State (-7.5) | Kennesaw State | 0.38 | 0.00 | -10.00 $ |
@@ -40,6 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 22:20 UTC** 
 | primm | Spread: Northwestern (-4.5) | Illinois | 0.46 | 0.00 | -10.00 $ |
 | primm | Illinois vs. Northwestern: O/U 49.5 | Over | 0.57 | 0.00 | -10.00 $ |
 | primm | Spread: Northwestern (-10.5) | Illinois | 0.76 | 0.00 | -10.00 $ |
-| primm | Spread: Northwestern (-13.5) | Illinois | 0.44 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
