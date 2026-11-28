@@ -7574,3 +7574,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-28 20:10 UTC,primm,ACHAT,Spread: Kentucky (-1.5),Louisville,0.48,0.45,-3.0,5.1,22.2222,10.0,,
 2026-11-28 20:10 UTC,primm,ACHAT,Spread: SMU (-6.5),Stanford,0.45,0.44,-1.0,5.0,22.7273,10.0,,
 2026-11-28 20:10 UTC,primm,ACHAT,Illinois vs. Northwestern: O/U 47.5,Over,0.53,0.73,20.0,3.8,13.6986,10.0,,
+2026-11-28 20:15 UTC,BreakTheBank,IGNORE,Spread: 76ers (-3.5),Pacers,0.49,,,1189.5,,,,vu trop tard
+2026-11-28 20:15 UTC,primm,IGNORE,Illinois vs. Northwestern: O/U 35.5,Over,0.57,,,57.3,,,,carnet indisponible
