@@ -7417,3 +7417,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-28 15:45 UTC,primm,IGNORE,West Virginia vs. Utah: O/U 65.5,Under,0.5,,,828.9,,,,vu trop tard
 2026-11-28 15:45 UTC,primm,ACHAT,Spread: North Texas (-3.5),North Texas,0.42,0.43,1.0,2.8,23.2558,10.0,,
 2026-11-28 15:45 UTC,primm,ACHAT,SMU vs. Stanford: O/U 59.5,Under,0.49,0.5,1.0,0.6,20.0,10.0,,
+2026-11-28 15:50 UTC,primm,IGNORE,Minnesota vs. Wisconsin: O/U 35.5,Over,0.54,,,880.0,,,,vu trop tard
