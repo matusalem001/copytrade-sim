@@ -324,6 +324,19 @@
    "parts": 25.0,
    "montant": 10.0,
    "ouvert_le": "2026-11-28 14:40 UTC"
+  },
+  "primm|79916532947529738246520730555272304232976330391633272221726540776628880010140": {
+   "date": "2026-11-28 14:45 UTC",
+   "trader": "primm",
+   "marche": "Spread: South Carolina (-7.5)",
+   "resultat": "South Carolina",
+   "prix_trader": 0.44,
+   "retard_min": 3.2,
+   "token": "79916532947529738246520730555272304232976330391633272221726540776628880010140",
+   "prix_simule": 0.45,
+   "parts": 22.2222,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 14:45 UTC"
   }
  },
  "fermees": [
