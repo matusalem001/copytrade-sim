@@ -7730,3 +7730,13 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-28 21:40 UTC,primm,ACHAT,Auburn vs. Alabama: O/U 53.5,Over,0.46,0.47,1.0,6.5,21.2766,10.0,,
 2026-11-28 21:40 UTC,primm,ACHAT,Michigan State vs. Rutgers: O/U 49.5,Under,0.48,0.53,5.0,6.4,18.8679,10.0,,
 2026-11-28 21:40 UTC,primm,REGLEMENT,Kennesaw State vs. Western Kentucky: O/U 57.5,Over,,0.43,,,23.2558,23.26,13.26,gagné
+2026-11-28 21:45 UTC,primm,IGNORE,Spread: Northwestern (-3.5),Illinois,0.35,,,106.8,,,,vu trop tard
+2026-11-28 21:45 UTC,primm,IGNORE,Louisville vs. Kentucky,Kentucky,0.69,,,93.0,,,,vu trop tard
+2026-11-28 21:45 UTC,primm,IGNORE,Spread: Northwestern (-10.5),Illinois,0.33,,,85.6,,,,vu trop tard
+2026-11-28 21:45 UTC,primm,IGNORE,Spread: Wake Forest (-5.5),Duke,0.5,0.38,-12.0,6.8,,,,prix a trop chuté (match sans doute joué)
+2026-11-28 21:45 UTC,primm,ACHAT,USC vs. UCLA: O/U 63.5,Under,0.61,0.65,4.0,3.1,15.3846,10.0,,
+2026-11-28 21:45 UTC,primm,IGNORE,Duke vs. Wake Forest,Duke,0.26,0.17,-9.0,1.8,,,,prix a trop chuté (match sans doute joué)
+2026-11-28 21:45 UTC,primm,ACHAT,USC vs. UCLA: O/U 69.5,Under,0.8,0.84,4.0,0.7,11.9048,10.0,,
+2026-11-28 21:45 UTC,primm,ACHAT,Spread: Wake Forest (-6.5),Duke,0.41,0.41,0.0,0.4,24.3902,10.0,,
+2026-11-28 21:45 UTC,primm,ACHAT,Spread: Wake Forest (-7.5),Duke,0.48,0.5,2.0,0.4,20.0,10.0,,
+2026-11-28 21:45 UTC,primm,ACHAT,Spread: Wake Forest (-10.5),Duke,0.58,0.61,3.0,0.4,16.3934,10.0,,
