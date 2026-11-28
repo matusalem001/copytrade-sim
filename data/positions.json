@@ -221,19 +221,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-11-28 05:25 UTC"
   },
-  "primm|24538245567504220623270930859779468332607297365444098425969925902620819824077": {
-   "date": "2026-11-28 05:25 UTC",
-   "trader": "primm",
-   "marche": "Kennesaw State vs. Western Kentucky: O/U 55.5",
-   "resultat": "Over",
-   "prix_trader": 0.46,
-   "retard_min": 6.2,
-   "token": "24538245567504220623270930859779468332607297365444098425969925902620819824077",
-   "prix_simule": 0.46,
-   "parts": 21.7391,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-28 05:25 UTC"
-  },
   "primm|36834136322411758086125159638915593846823210538596822749856873699357301006678": {
    "date": "2026-11-28 05:25 UTC",
    "trader": "primm",
@@ -257,19 +244,6 @@
    "token": "76037867737707173689438133440162085040325058395647300485701080346579185848097",
    "prix_simule": 0.43,
    "parts": 23.2558,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-28 05:25 UTC"
-  },
-  "primm|49278983326213282175857912152467200256906376360481312581484576190048485144470": {
-   "date": "2026-11-28 05:25 UTC",
-   "trader": "primm",
-   "marche": "Kennesaw State vs. Western Kentucky: O/U 53.5",
-   "resultat": "Over",
-   "prix_trader": 0.53,
-   "retard_min": 4.1,
-   "token": "49278983326213282175857912152467200256906376360481312581484576190048485144470",
-   "prix_simule": 0.53,
-   "parts": 18.8679,
    "montant": 10.0,
    "ouvert_le": "2026-11-28 05:25 UTC"
   },
@@ -50937,6 +50911,40 @@
    "pnl": -10.0,
    "ferme_le": "2026-11-28 21:31 UTC",
    "type": "perdu"
+  },
+  {
+   "date": "2026-11-28 05:25 UTC",
+   "trader": "primm",
+   "marche": "Kennesaw State vs. Western Kentucky: O/U 55.5",
+   "resultat": "Over",
+   "prix_trader": 0.46,
+   "retard_min": 6.2,
+   "token": "24538245567504220623270930859779468332607297365444098425969925902620819824077",
+   "prix_simule": 0.46,
+   "parts": 21.7391,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 05:25 UTC",
+   "sortie": 1.0,
+   "pnl": 11.7391,
+   "ferme_le": "2026-11-28 21:35 UTC",
+   "type": "gagné"
+  },
+  {
+   "date": "2026-11-28 05:25 UTC",
+   "trader": "primm",
+   "marche": "Kennesaw State vs. Western Kentucky: O/U 53.5",
+   "resultat": "Over",
+   "prix_trader": 0.53,
+   "retard_min": 4.1,
+   "token": "49278983326213282175857912152467200256906376360481312581484576190048485144470",
+   "prix_simule": 0.53,
+   "parts": 18.8679,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 05:25 UTC",
+   "sortie": 1.0,
+   "pnl": 8.8679,
+   "ferme_le": "2026-11-28 21:35 UTC",
+   "type": "gagné"
   }
  ]
 }
