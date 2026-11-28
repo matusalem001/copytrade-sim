@@ -7785,3 +7785,11 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-28 22:30 UTC,primm,ACHAT,Spread: North Texas (-10.5),UAB,0.55,0.55,0.0,2.3,18.1818,10.0,,
 2026-11-28 22:30 UTC,primm,ACHAT,Spread: North Texas (-6.5),UAB,0.36,0.37,1.0,0.6,27.027,10.0,,
 2026-11-28 22:30 UTC,primm,ACHAT,Spread: Wake Forest (-20.5),Duke,0.58,0.63,5.0,0.5,15.873,10.0,,
+2026-11-28 22:35 UTC,primm,ACHAT,UAB vs. North Texas,UAB,0.16,0.17,1.0,4.2,58.8235,10.0,,
+2026-11-28 22:35 UTC,primm,ACHAT,Spread: South Carolina (-14.5),South Carolina,0.47,0.42,-5.0,3.6,23.8095,10.0,,
+2026-11-28 22:35 UTC,primm,ACHAT,Kansas vs. Oklahoma State: O/U 67.5,Under,0.54,0.56,2.0,3.5,17.8571,10.0,,
+2026-11-28 22:35 UTC,primm,ACHAT,Spread: North Texas (-7.5),UAB,0.43,0.44,1.0,1.8,22.7273,10.0,,
+2026-11-28 22:35 UTC,primm,REGLEMENT,Spread: Louisiana (-6.5),Louisiana,,0.47,,,21.2766,0.0,-10.0,perdu
+2026-11-28 22:35 UTC,primm,REGLEMENT,Spread: Louisiana (-3.5),Louisiana,,0.55,,,18.1818,0.0,-10.0,perdu
+2026-11-28 22:35 UTC,primm,REGLEMENT,Spread: Louisiana (-4.5),Louisiana,,0.51,,,19.6078,0.0,-10.0,perdu
+2026-11-28 22:35 UTC,primm,REGLEMENT,Spread: Louisiana (-5.5),Louisiana,,0.5,,,20.0,0.0,-10.0,perdu

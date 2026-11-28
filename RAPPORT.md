@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 22:31 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 22:35 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 376 | 607 | 359 | 180 | -54.53 $ | -1.5 % | 17 | +1.1 ¢ | 9 min |
-| primm | 2663 | 1195 | 2528 | 1237 | -411.88 $ | -1.6 % | 135 | +3.1 ¢ | 4 min |
+| primm | 2667 | 1195 | 2532 | 1237 | -451.88 $ | -1.8 % | 135 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -539.36 $ sur 29150 $ engagés (-1.9 %)**
+**Total réalisé : -579.36 $ sur 29190 $ engagés (-2.0 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,10 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 22:31 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Spread: Louisiana (-5.5) | Louisiana | 0.50 | 0.00 | -10.00 $ |
+| primm | Spread: Louisiana (-4.5) | Louisiana | 0.51 | 0.00 | -10.00 $ |
+| primm | Spread: Louisiana (-3.5) | Louisiana | 0.55 | 0.00 | -10.00 $ |
+| primm | Spread: Louisiana (-6.5) | Louisiana | 0.47 | 0.00 | -10.00 $ |
 | primm | Spread: Army (-3.5) | Rice | 0.49 | 0.00 | -10.00 $ |
 | BreakTheBank | Will Real Madrid CF win on 2026-11-28? | No | 0.14 | 1.00 | +61.43 $ |
 | primm | Spread: Kennesaw State (-5.5) | Kennesaw State | 0.46 | 0.00 | -10.00 $ |
@@ -37,9 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 22:31 UTC** 
 | primm | Illinois vs. Northwestern: O/U 51.5 | Over | 0.40 | 0.00 | -10.00 $ |
 | primm | Illinois vs. Northwestern | Illinois | 0.16 | 0.00 | -10.00 $ |
 | primm | Spread: Northwestern (-5.5) | Illinois | 0.65 | 0.00 | -10.00 $ |
-| primm | Spread: Northwestern (-3.5) | Illinois | 0.54 | 0.00 | -10.00 $ |
-| primm | Spread: Northwestern (-4.5) | Illinois | 0.46 | 0.00 | -10.00 $ |
-| primm | Illinois vs. Northwestern: O/U 49.5 | Over | 0.57 | 0.00 | -10.00 $ |
-| primm | Spread: Northwestern (-10.5) | Illinois | 0.76 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
