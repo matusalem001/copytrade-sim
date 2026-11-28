@@ -7437,3 +7437,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-28 16:50 UTC,primm,IGNORE,Spread: Utah (-23.5),West Virginia,0.31,,,857.8,,,,vu trop tard
 2026-11-28 16:50 UTC,primm,ACHAT,Spread: Ohio State (-14.5),Ohio State,0.37,0.39,2.0,5.0,25.641,10.0,,
 2026-11-28 16:50 UTC,primm,ACHAT,Spread: Louisville (-3.5),Louisville,0.44,0.45,1.0,1.8,22.2222,10.0,,
+2026-11-28 17:05 UTC,primm,IGNORE,Spread: Wisconsin (-9.5),Minnesota,0.62,,,950.6,,,,vu trop tard
+2026-11-28 17:05 UTC,primm,IGNORE,West Virginia vs. Utah: O/U 65.5,Under,0.46,,,880.5,,,,vu trop tard
