@@ -7442,3 +7442,12 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-28 17:10 UTC,primm,ACHAT,Spread: Wyoming (-1.5),UConn,0.52,0.54,2.0,1.5,18.5185,10.0,,
 2026-11-28 17:10 UTC,primm,ACHAT,Spread: North Carolina (-5.5),NC State,0.43,0.46,3.0,1.0,21.7391,10.0,,
 2026-11-28 17:10 UTC,primm,ACHAT,Spread: Wyoming (-2.5),UConn,0.58,0.56,-2.0,0.9,17.8571,10.0,,
+2026-11-28 17:15 UTC,primm,IGNORE,Minnesota vs. Wisconsin: O/U 35.5,Over,0.6,,,954.7,,,,vu trop tard
+2026-11-28 17:15 UTC,primm,IGNORE,Minnesota vs. Wisconsin: O/U 37.5,Over,0.61,,,918.3,,,,vu trop tard
+2026-11-28 17:15 UTC,primm,ACHAT,Louisville vs. Kentucky: O/U 51.5,Under,0.5,0.49,-1.0,4.4,20.4082,10.0,,
+2026-11-28 17:15 UTC,primm,ACHAT,Spread: Louisville (-4.5),Kentucky,0.58,0.71,13.0,4.4,14.0845,10.0,,
+2026-11-28 17:15 UTC,primm,ACHAT,Spread: Louisville (-2.5),Kentucky,0.49,0.61,12.0,4.4,16.3934,10.0,,
+2026-11-28 17:15 UTC,primm,ACHAT,Spread: Boise State (-21.5),Boise State,0.49,0.49,0.0,2.5,20.4082,10.0,,
+2026-11-28 17:15 UTC,primm,ACHAT,Spread: LSU (-11.5),Arkansas,0.42,0.45,3.0,1.9,22.2222,10.0,,
+2026-11-28 17:15 UTC,primm,ACHAT,Spread: Kentucky (-4.5),Louisville,0.57,0.61,4.0,1.3,16.3934,10.0,,
+2026-11-28 17:15 UTC,primm,ACHAT,Spread: Kentucky (-5.5),Louisville,0.59,0.63,4.0,1.3,15.873,10.0,,
