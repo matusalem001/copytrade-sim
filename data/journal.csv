@@ -7806,3 +7806,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-28 22:50 UTC,primm,ACHAT,Spread: Wake Forest (-27.5),Duke,0.6536,0.667,1.3,3.1,14.9925,10.0,,
 2026-11-28 22:50 UTC,primm,ACHAT,Spread: Wake Forest (-30.5),Duke,0.71,0.718,0.8,3.1,13.9276,10.0,,
 2026-11-28 22:50 UTC,primm,ACHAT,Spread: SMU (-7.5),Stanford,0.42,0.44,2.0,1.5,22.7273,10.0,,
+2026-11-28 22:55 UTC,primm,ACHAT,Spread: Wake Forest (-24.5),Duke,0.62,0.76,14.0,12.5,13.1579,10.0,,
+2026-11-28 22:55 UTC,primm,IGNORE,Spread: North Texas (-4.5),UAB,0.33,0.2,-13.0,3.0,,,,prix a trop chuté (match sans doute joué)
