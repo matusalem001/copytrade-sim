@@ -806,19 +806,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-11-28 16:40 UTC"
   },
-  "primm|61480356250644207664019284487713018930178342453021361454972748117229552040938": {
-   "date": "2026-11-28 16:45 UTC",
-   "trader": "primm",
-   "marche": "NC State vs. North Carolina: O/U 53.5",
-   "resultat": "Over",
-   "prix_trader": 0.48,
-   "retard_min": 4.3,
-   "token": "61480356250644207664019284487713018930178342453021361454972748117229552040938",
-   "prix_simule": 0.48,
-   "parts": 20.8333,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-28 16:45 UTC"
-  },
   "primm|25778180160676064074543737243256411514909714682538022093992447406136625991798": {
    "date": "2026-11-28 16:50 UTC",
    "trader": "primm",
@@ -844,19 +831,6 @@
    "parts": 22.2222,
    "montant": 10.0,
    "ouvert_le": "2026-11-28 16:50 UTC"
-  },
-  "primm|25393513027279631119273679362982648198308832480778406453031793258421349623902": {
-   "date": "2026-11-28 17:10 UTC",
-   "trader": "primm",
-   "marche": "Spread: North Carolina (-5.5)",
-   "resultat": "NC State",
-   "prix_trader": 0.43,
-   "retard_min": 1.0,
-   "token": "25393513027279631119273679362982648198308832480778406453031793258421349623902",
-   "prix_simule": 0.46,
-   "parts": 21.7391,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-28 17:10 UTC"
   },
   "primm|12178604954763820981049453975711685613288028267276271908221901142561569680846": {
    "date": "2026-11-28 17:15 UTC",
@@ -1066,32 +1040,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-11-28 17:45 UTC"
   },
-  "primm|108355072199067064975518068627934163740682388435224605985590683756051103576048": {
-   "date": "2026-11-28 17:45 UTC",
-   "trader": "primm",
-   "marche": "NC State vs. North Carolina: O/U 55.5",
-   "resultat": "Under",
-   "prix_trader": 0.5,
-   "retard_min": 3.5,
-   "token": "108355072199067064975518068627934163740682388435224605985590683756051103576048",
-   "prix_simule": 0.52,
-   "parts": 19.2308,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-28 17:45 UTC"
-  },
-  "primm|99805066855519722675197078487519458377167395592001951982034972219460835688378": {
-   "date": "2026-11-28 17:45 UTC",
-   "trader": "primm",
-   "marche": "NC State vs. North Carolina: O/U 57.5",
-   "resultat": "Under",
-   "prix_trader": 0.55,
-   "retard_min": 3.5,
-   "token": "99805066855519722675197078487519458377167395592001951982034972219460835688378",
-   "prix_simule": 0.56,
-   "parts": 17.8571,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-28 17:45 UTC"
-  },
   "primm|80554868787358032989873487557290002289552250116616041931363327275981125994763": {
    "date": "2026-11-28 17:45 UTC",
    "trader": "primm",
@@ -1248,19 +1196,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-11-28 18:05 UTC"
   },
-  "primm|19455609579450960528727371679219526291875440013471458424187168356212864249071": {
-   "date": "2026-11-28 18:05 UTC",
-   "trader": "primm",
-   "marche": "Louisiana Tech vs. Georgia Southern: O/U 41.5",
-   "resultat": "Over",
-   "prix_trader": 0.58,
-   "retard_min": 3.1,
-   "token": "19455609579450960528727371679219526291875440013471458424187168356212864249071",
-   "prix_simule": 0.71,
-   "parts": 14.0845,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-28 18:05 UTC"
-  },
   "primm|11074533992752929547324757649227492585477798304947708093752567205100595225784": {
    "date": "2026-11-28 18:05 UTC",
    "trader": "primm",
@@ -1338,19 +1273,6 @@
    "parts": 21.7391,
    "montant": 10.0,
    "ouvert_le": "2026-11-28 18:15 UTC"
-  },
-  "primm|104669463569227798453255484483888542868652840523755831290387638311325326245651": {
-   "date": "2026-11-28 18:30 UTC",
-   "trader": "primm",
-   "marche": "NC State vs. North Carolina: O/U 45.5",
-   "resultat": "Over",
-   "prix_trader": 0.49,
-   "retard_min": 1.4,
-   "token": "104669463569227798453255484483888542868652840523755831290387638311325326245651",
-   "prix_simule": 0.49,
-   "parts": 20.4082,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-28 18:30 UTC"
   },
   "primm|45378793489784854132463761013797327761901672803095514056327070990044796693680": {
    "date": "2026-11-28 18:40 UTC",
@@ -2092,6 +2014,45 @@
    "parts": 22.2222,
    "montant": 10.0,
    "ouvert_le": "2026-11-28 20:25 UTC"
+  },
+  "primm|94394161737569594396250133337467722467529018900168852881564832337006397478410": {
+   "date": "2026-11-28 20:30 UTC",
+   "trader": "primm",
+   "marche": "Spread: Virginia Tech (-1.5)",
+   "resultat": "Virginia",
+   "prix_trader": 0.57,
+   "retard_min": 5.9,
+   "token": "94394161737569594396250133337467722467529018900168852881564832337006397478410",
+   "prix_simule": 0.53,
+   "parts": 18.8679,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 20:30 UTC"
+  },
+  "primm|75328452569159470544338421496323223648050021806033129313799164679938686151441": {
+   "date": "2026-11-28 20:30 UTC",
+   "trader": "primm",
+   "marche": "Virginia vs. Virginia Tech",
+   "resultat": "Virginia",
+   "prix_trader": 0.52,
+   "retard_min": 5.9,
+   "token": "75328452569159470544338421496323223648050021806033129313799164679938686151441",
+   "prix_simule": 0.5,
+   "parts": 20.0,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 20:30 UTC"
+  },
+  "primm|82215208949298878442593086008298147085654605206657664794958394131036310953290": {
+   "date": "2026-11-28 20:30 UTC",
+   "trader": "primm",
+   "marche": "Spread: Virginia (-2.5)",
+   "resultat": "Virginia",
+   "prix_trader": 0.48,
+   "retard_min": 3.6,
+   "token": "82215208949298878442593086008298147085654605206657664794958394131036310953290",
+   "prix_simule": 0.45,
+   "parts": 22.2222,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 20:30 UTC"
   }
  },
  "fermees": [
@@ -50102,6 +50063,108 @@
    "pnl": 8.5185,
    "ferme_le": "2026-11-28 20:25 UTC",
    "type": "gagné"
+  },
+  {
+   "date": "2026-11-28 16:45 UTC",
+   "trader": "primm",
+   "marche": "NC State vs. North Carolina: O/U 53.5",
+   "resultat": "Over",
+   "prix_trader": 0.48,
+   "retard_min": 4.3,
+   "token": "61480356250644207664019284487713018930178342453021361454972748117229552040938",
+   "prix_simule": 0.48,
+   "parts": 20.8333,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 16:45 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-11-28 20:31 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-11-28 17:10 UTC",
+   "trader": "primm",
+   "marche": "Spread: North Carolina (-5.5)",
+   "resultat": "NC State",
+   "prix_trader": 0.43,
+   "retard_min": 1.0,
+   "token": "25393513027279631119273679362982648198308832480778406453031793258421349623902",
+   "prix_simule": 0.46,
+   "parts": 21.7391,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 17:10 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-11-28 20:31 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-11-28 17:45 UTC",
+   "trader": "primm",
+   "marche": "NC State vs. North Carolina: O/U 55.5",
+   "resultat": "Under",
+   "prix_trader": 0.5,
+   "retard_min": 3.5,
+   "token": "108355072199067064975518068627934163740682388435224605985590683756051103576048",
+   "prix_simule": 0.52,
+   "parts": 19.2308,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 17:45 UTC",
+   "sortie": 1.0,
+   "pnl": 9.2308,
+   "ferme_le": "2026-11-28 20:31 UTC",
+   "type": "gagné"
+  },
+  {
+   "date": "2026-11-28 17:45 UTC",
+   "trader": "primm",
+   "marche": "NC State vs. North Carolina: O/U 57.5",
+   "resultat": "Under",
+   "prix_trader": 0.55,
+   "retard_min": 3.5,
+   "token": "99805066855519722675197078487519458377167395592001951982034972219460835688378",
+   "prix_simule": 0.56,
+   "parts": 17.8571,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 17:45 UTC",
+   "sortie": 1.0,
+   "pnl": 7.8571,
+   "ferme_le": "2026-11-28 20:31 UTC",
+   "type": "gagné"
+  },
+  {
+   "date": "2026-11-28 18:05 UTC",
+   "trader": "primm",
+   "marche": "Louisiana Tech vs. Georgia Southern: O/U 41.5",
+   "resultat": "Over",
+   "prix_trader": 0.58,
+   "retard_min": 3.1,
+   "token": "19455609579450960528727371679219526291875440013471458424187168356212864249071",
+   "prix_simule": 0.71,
+   "parts": 14.0845,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 18:05 UTC",
+   "sortie": 1.0,
+   "pnl": 4.0845,
+   "ferme_le": "2026-11-28 20:31 UTC",
+   "type": "gagné"
+  },
+  {
+   "date": "2026-11-28 18:30 UTC",
+   "trader": "primm",
+   "marche": "NC State vs. North Carolina: O/U 45.5",
+   "resultat": "Over",
+   "prix_trader": 0.49,
+   "retard_min": 1.4,
+   "token": "104669463569227798453255484483888542868652840523755831290387638311325326245651",
+   "prix_simule": 0.49,
+   "parts": 20.4082,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 18:30 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-11-28 20:31 UTC",
+   "type": "perdu"
   }
  ]
 }
