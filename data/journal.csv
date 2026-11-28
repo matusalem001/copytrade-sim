@@ -7576,3 +7576,6 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-28 20:10 UTC,primm,ACHAT,Illinois vs. Northwestern: O/U 47.5,Over,0.53,0.73,20.0,3.8,13.6986,10.0,,
 2026-11-28 20:15 UTC,BreakTheBank,IGNORE,Spread: 76ers (-3.5),Pacers,0.49,,,1189.5,,,,vu trop tard
 2026-11-28 20:15 UTC,primm,IGNORE,Illinois vs. Northwestern: O/U 35.5,Over,0.57,,,57.3,,,,carnet indisponible
+2026-11-28 20:20 UTC,BreakTheBank,IGNORE,Will Manchester United FC win on 2026-11-28?,No,0.57,,,322.1,,,,vu trop tard
+2026-11-28 20:20 UTC,primm,ACHAT,Illinois vs. Northwestern: O/U 51.5,Over,0.4,0.4,0.0,1.4,25.0,10.0,,
+2026-11-28 20:21 UTC,primm,REGLEMENT,Illinois vs. Northwestern: O/U 35.5,Over,,0.68,,,14.7059,14.71,4.71,gagné
