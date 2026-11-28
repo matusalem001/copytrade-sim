@@ -7798,3 +7798,11 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-28 22:40 UTC,primm,ACHAT,Spread: Rutgers (-6.5),Michigan State,0.46,0.44,-2.0,2.8,22.7273,10.0,,
 2026-11-28 22:40 UTC,primm,ACHAT,Spread: Wake Forest (-21.5),Duke,0.5,0.49,-1.0,1.5,20.4082,10.0,,
 2026-11-28 22:40 UTC,primm,REGLEMENT,Louisiana vs. Georgia State,Louisiana,,0.65,,,15.3846,15.38,5.38,gagné
+2026-11-28 22:50 UTC,primm,IGNORE,Spread: Wake Forest (-24.5),Duke,0.62,0.55,-7.0,7.7,,,,prix a trop chuté (match sans doute joué)
+2026-11-28 22:50 UTC,primm,ACHAT,Spread: Wake Forest (-17.5),Duke,0.32,0.27,-5.0,7.7,37.037,10.0,,
+2026-11-28 22:50 UTC,primm,IGNORE,Spread: SMU (-7.5),Stanford,0.6,0.44,-16.0,7.5,,,,prix a trop chuté (match sans doute joué)
+2026-11-28 22:50 UTC,primm,ACHAT,Spread: North Texas (-13.5),UAB,0.6,0.57,-3.0,3.7,17.5439,10.0,,
+2026-11-28 22:50 UTC,primm,IGNORE,Spread: BYU (-11.5),Cincinnati,0.37,0.3,-7.0,3.3,,,,prix a trop chuté (match sans doute joué)
+2026-11-28 22:50 UTC,primm,ACHAT,Spread: Wake Forest (-27.5),Duke,0.6536,0.667,1.3,3.1,14.9925,10.0,,
+2026-11-28 22:50 UTC,primm,ACHAT,Spread: Wake Forest (-30.5),Duke,0.71,0.718,0.8,3.1,13.9276,10.0,,
+2026-11-28 22:50 UTC,primm,ACHAT,Spread: SMU (-7.5),Stanford,0.42,0.44,2.0,1.5,22.7273,10.0,,
