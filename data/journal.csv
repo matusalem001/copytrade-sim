@@ -7425,3 +7425,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-28 16:00 UTC,primm,IGNORE,Minnesota vs. Wisconsin: O/U 37.5,Over,0.55,,,864.9,,,,vu trop tard
 2026-11-28 16:00 UTC,primm,ACHAT,Penn State vs. Maryland: O/U 45.5,Under,0.45,0.46,1.0,2.7,21.7391,10.0,,
 2026-11-28 16:10 UTC,primm,ACHAT,Spread: Notre Dame (-24.5),Notre Dame,0.52,0.52,0.0,3.6,19.2308,10.0,,
+2026-11-28 16:15 UTC,primm,IGNORE,Spread: Wisconsin (-3.5),Minnesota,0.45,,,917.9,,,,vu trop tard
