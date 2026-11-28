@@ -7389,3 +7389,6 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-28 15:05 UTC,primm,IGNORE,Spread: Texas (-7.5),Texas A&M,0.44,,,839.2,,,,vu trop tard
 2026-11-28 15:10 UTC,primm,ACHAT,Cincinnati vs. BYU: O/U 53.5,Under,0.47,0.48,1.0,6.2,20.8333,10.0,,
 2026-11-28 15:10 UTC,primm,ACHAT,Spread: Ohio State (-13.5),Michigan,0.57,0.6,3.0,5.7,16.6667,10.0,,
+2026-11-28 15:15 UTC,primm,IGNORE,Air Force vs. New Mexico: O/U 57.5,Over,0.59,,,915.7,,,,vu trop tard
+2026-11-28 15:15 UTC,primm,ACHAT,Spread: Tennessee (-11.5),Vanderbilt,0.45,0.46,1.0,3.5,21.7391,10.0,,
+2026-11-28 15:15 UTC,primm,ACHAT,Tennessee vs. Vanderbilt: O/U 43.5,Under,0.51,0.51,0.0,3.5,19.6078,10.0,,
