@@ -2222,6 +2222,45 @@
    "parts": 20.4082,
    "montant": 10.0,
    "ouvert_le": "2026-11-28 23:15 UTC"
+  },
+  "primm|59485391688445937091680552087281910692170081307292619030719047831761581968880": {
+   "date": "2026-11-28 23:20 UTC",
+   "trader": "primm",
+   "marche": "Spread: South Carolina (-5.5)",
+   "resultat": "South Carolina",
+   "prix_trader": 0.19,
+   "retard_min": 5.4,
+   "token": "59485391688445937091680552087281910692170081307292619030719047831761581968880",
+   "prix_simule": 0.16,
+   "parts": 62.5,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 23:20 UTC"
+  },
+  "primm|52244403826179056585834108296174668860485827806976939819270406603391064544117": {
+   "date": "2026-11-28 23:20 UTC",
+   "trader": "primm",
+   "marche": "Boise State vs. Colorado State: O/U 84.5",
+   "resultat": "Over",
+   "prix_trader": 0.47,
+   "retard_min": 3.2,
+   "token": "52244403826179056585834108296174668860485827806976939819270406603391064544117",
+   "prix_simule": 0.59,
+   "parts": 16.9492,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 23:20 UTC"
+  },
+  "primm|52620945798282121925425621274542306797496500527016400912680374239426653874963": {
+   "date": "2026-11-28 23:20 UTC",
+   "trader": "primm",
+   "marche": "Boise State vs. Colorado State: O/U 90.5",
+   "resultat": "Over",
+   "prix_trader": 0.41,
+   "retard_min": 1.6,
+   "token": "52620945798282121925425621274542306797496500527016400912680374239426653874963",
+   "prix_simule": 0.54,
+   "parts": 18.5185,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 23:20 UTC"
   }
  },
  "fermees": [
