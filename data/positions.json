@@ -818,6 +818,19 @@
    "parts": 17.8571,
    "montant": 10.0,
    "ouvert_le": "2026-11-28 16:30 UTC"
+  },
+  "primm|2494595893397525671897847635480453328733223172412307006051821636186084726608": {
+   "date": "2026-11-28 16:40 UTC",
+   "trader": "primm",
+   "marche": "Spread: Oklahoma State (-7.5)",
+   "resultat": "Oklahoma State",
+   "prix_trader": 0.41,
+   "retard_min": 2.3,
+   "token": "2494595893397525671897847635480453328733223172412307006051821636186084726608",
+   "prix_simule": 0.42,
+   "parts": 23.8095,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 16:40 UTC"
   }
  },
  "fermees": [
