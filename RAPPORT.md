@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 19:55 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 20:01 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 376 | 595 | 358 | 179 | -115.96 $ | -3.2 % | 18 | +1.1 ¢ | 9 min |
-| primm | 2565 | 1171 | 2426 | 1190 | -202.02 $ | -0.8 % | 139 | +3.1 ¢ | 4 min |
+| primm | 2566 | 1171 | 2428 | 1192 | -194.22 $ | -0.8 % | 138 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -390.92 $ sur 28120 $ engagés (-1.4 %)**
+**Total réalisé : -383.12 $ sur 28140 $ engagés (-1.4 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,8 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 19:55 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | NC State vs. North Carolina: O/U 39.5 | Over | 0.74 | 1.00 | +3.51 $ |
+| primm | Notre Dame vs. Syracuse: O/U 63.5 | Over | 0.70 | 1.00 | +4.29 $ |
 | primm | Notre Dame vs. Syracuse: O/U 45.5 | Over | 0.74 | 1.00 | +3.51 $ |
 | BreakTheBank | Will Manchester United FC win on 2026-11-28? | No | 0.58 | 1.00 | +7.24 $ |
 | primm | Spread: Utah (-24.5) | West Virginia | 0.49 | 1.00 | +10.41 $ |
@@ -39,7 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 19:55 UTC** 
 | primm | Spread: Texas (-5.5) | Texas A&M | 0.37 | 0.00 | -10.00 $ |
 | primm | Texas vs. Texas A&M: O/U 41.5 | Over | 0.51 | 0.00 | -10.00 $ |
 | primm | Spread: Texas (-6.5) | Texas A&M | 0.37 | 0.00 | -10.00 $ |
-| primm | Texas vs. Texas A&M: O/U 39.5 | Over | 0.59 | 0.00 | -10.00 $ |
-| primm | Texas vs. Texas A&M: O/U 43.5 | Over | 0.46 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
