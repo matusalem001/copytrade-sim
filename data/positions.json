@@ -350,6 +350,32 @@
    "parts": 20.4082,
    "montant": 10.0,
    "ouvert_le": "2026-11-28 14:55 UTC"
+  },
+  "BreakTheBank|72773898871484663130587102961409378786754907151000728077636498332146731945469": {
+   "date": "2026-11-28 15:00 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Manchester United FC win on 2026-11-28?",
+   "resultat": "No",
+   "prix_trader": 0.57,
+   "retard_min": 2.6,
+   "token": "72773898871484663130587102961409378786754907151000728077636498332146731945469",
+   "prix_simule": 0.58,
+   "parts": 17.2414,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 15:00 UTC"
+  },
+  "primm|16204269286766208489553666104651253449949117224016591745538033861936905490440": {
+   "date": "2026-11-28 15:00 UTC",
+   "trader": "primm",
+   "marche": "Spread: Wake Forest (-14.5)",
+   "resultat": "Wake Forest",
+   "prix_trader": 0.49,
+   "retard_min": 2.6,
+   "token": "16204269286766208489553666104651253449949117224016591745538033861936905490440",
+   "prix_simule": 0.5,
+   "parts": 20.0,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 15:00 UTC"
   }
  },
  "fermees": [
