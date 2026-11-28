@@ -7823,3 +7823,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-28 23:20 UTC,primm,IGNORE,Spread: Boise State (-17.5),Boise State,0.48,0.41,-7.0,3.0,,,,prix a trop chuté (match sans doute joué)
 2026-11-28 23:20 UTC,primm,IGNORE,Spread: Boise State (-14.5),Boise State,0.54,0.37,-17.0,2.9,,,,prix a trop chuté (match sans doute joué)
 2026-11-28 23:20 UTC,primm,ACHAT,Boise State vs. Colorado State: O/U 90.5,Over,0.41,0.54,13.0,1.6,18.5185,10.0,,
+2026-11-28 23:25 UTC,primm,IGNORE,Spread: Rutgers (-2.5),Michigan State,0.59,,,59.4,,,,vu trop tard
