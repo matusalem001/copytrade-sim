@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 22:11 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 22:15 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 376 | 607 | 358 | 179 | -115.96 $ | -3.2 % | 18 | +1.1 ¢ | 9 min |
-| primm | 2643 | 1193 | 2527 | 1237 | -401.88 $ | -1.6 % | 116 | +3.1 ¢ | 4 min |
+| BreakTheBank | 376 | 607 | 359 | 180 | -54.53 $ | -1.5 % | 17 | +1.1 ¢ | 9 min |
+| primm | 2645 | 1193 | 2527 | 1237 | -401.88 $ | -1.6 % | 118 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -590.79 $ sur 29130 $ engagés (-2.0 %)**
+**Total réalisé : -529.36 $ sur 29140 $ engagés (-1.8 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 22:11 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| BreakTheBank | Will Real Madrid CF win on 2026-11-28? | No | 0.14 | 1.00 | +61.43 $ |
 | primm | Spread: Kennesaw State (-5.5) | Kennesaw State | 0.46 | 0.00 | -10.00 $ |
 | primm | Spread: Kennesaw State (-7.5) | Kennesaw State | 0.38 | 0.00 | -10.00 $ |
 | primm | Spread: Kennesaw State (-4.5) | Kennesaw State | 0.46 | 0.00 | -10.00 $ |
@@ -40,6 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 22:11 UTC** 
 | primm | Illinois vs. Northwestern: O/U 49.5 | Over | 0.57 | 0.00 | -10.00 $ |
 | primm | Spread: Northwestern (-10.5) | Illinois | 0.76 | 0.00 | -10.00 $ |
 | primm | Spread: Northwestern (-13.5) | Illinois | 0.44 | 0.00 | -10.00 $ |
-| primm | Spread: Northwestern (-7.5) | Illinois | 0.47 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`

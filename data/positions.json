@@ -884,19 +884,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-11-28 19:50 UTC"
   },
-  "BreakTheBank|104082729492631982365479532236527845389638030684507512244940233611201843942564": {
-   "date": "2026-11-28 19:55 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Will Real Madrid CF win on 2026-11-28?",
-   "resultat": "No",
-   "prix_trader": 0.13,
-   "retard_min": 6.6,
-   "token": "104082729492631982365479532236527845389638030684507512244940233611201843942564",
-   "prix_simule": 0.14,
-   "parts": 71.4286,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-28 19:55 UTC"
-  },
   "primm|28152976538776627740855673512688023027046969915240648168582135866597242666565": {
    "date": "2026-11-28 20:05 UTC",
    "trader": "primm",
@@ -1741,6 +1728,32 @@
    "parts": 84.0336,
    "montant": 10.0,
    "ouvert_le": "2026-11-28 22:10 UTC"
+  },
+  "primm|113528743712894524600775435819423659448285122936720649062634642438804164424305": {
+   "date": "2026-11-28 22:15 UTC",
+   "trader": "primm",
+   "marche": "Spread: Maryland (-14.5)",
+   "resultat": "Maryland",
+   "prix_trader": 0.45,
+   "retard_min": 4.5,
+   "token": "113528743712894524600775435819423659448285122936720649062634642438804164424305",
+   "prix_simule": 0.45,
+   "parts": 22.2222,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 22:15 UTC"
+  },
+  "primm|75991342745338745331166797258128793531798174480005438544427926808101654741368": {
+   "date": "2026-11-28 22:15 UTC",
+   "trader": "primm",
+   "marche": "Michigan State vs. Rutgers",
+   "resultat": "Michigan State",
+   "prix_trader": 0.41,
+   "retard_min": 2.5,
+   "token": "75991342745338745331166797258128793531798174480005438544427926808101654741368",
+   "prix_simule": 0.42,
+   "parts": 23.8095,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 22:15 UTC"
   }
  },
  "fermees": [
@@ -51264,6 +51277,23 @@
    "pnl": -10.0,
    "ferme_le": "2026-11-28 22:10 UTC",
    "type": "perdu"
+  },
+  {
+   "date": "2026-11-28 19:55 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Real Madrid CF win on 2026-11-28?",
+   "resultat": "No",
+   "prix_trader": 0.13,
+   "retard_min": 6.6,
+   "token": "104082729492631982365479532236527845389638030684507512244940233611201843942564",
+   "prix_simule": 0.14,
+   "parts": 71.4286,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 19:55 UTC",
+   "sortie": 1.0,
+   "pnl": 61.4286,
+   "ferme_le": "2026-11-28 22:15 UTC",
+   "type": "gagné"
   }
  ]
 }

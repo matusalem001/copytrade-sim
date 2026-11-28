@@ -7761,3 +7761,6 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-28 22:10 UTC,primm,REGLEMENT,Spread: Kennesaw State (-4.5),Kennesaw State,,0.46,,,21.7391,0.0,-10.0,perdu
 2026-11-28 22:10 UTC,primm,REGLEMENT,Spread: Kennesaw State (-7.5),Kennesaw State,,0.38,,,26.3158,0.0,-10.0,perdu
 2026-11-28 22:10 UTC,primm,REGLEMENT,Spread: Kennesaw State (-5.5),Kennesaw State,,0.46,,,21.7391,0.0,-10.0,perdu
+2026-11-28 22:15 UTC,primm,ACHAT,Spread: Maryland (-14.5),Maryland,0.45,0.45,0.0,4.5,22.2222,10.0,,
+2026-11-28 22:15 UTC,primm,ACHAT,Michigan State vs. Rutgers,Michigan State,0.41,0.42,1.0,2.5,23.8095,10.0,,
+2026-11-28 22:15 UTC,BreakTheBank,REGLEMENT,Will Real Madrid CF win on 2026-11-28?,No,,0.14,,,71.4286,71.43,61.43,gagné
