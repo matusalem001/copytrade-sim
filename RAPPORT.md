@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 19:11 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 19:15 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 375 | 595 | 358 | 179 | -115.96 $ | -3.2 % | 17 | +1.1 ¢ | 9 min |
-| primm | 2546 | 1171 | 2425 | 1189 | -205.53 $ | -0.8 % | 121 | +3.0 ¢ | 4 min |
+| primm | 2549 | 1171 | 2426 | 1190 | -202.02 $ | -0.8 % | 123 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -394.43 $ sur 28110 $ engagés (-1.4 %)**
+**Total réalisé : -390.92 $ sur 28120 $ engagés (-1.4 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 19:11 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Notre Dame vs. Syracuse: O/U 45.5 | Over | 0.74 | 1.00 | +3.51 $ |
 | BreakTheBank | Will Manchester United FC win on 2026-11-28? | No | 0.58 | 1.00 | +7.24 $ |
 | primm | Spread: Utah (-24.5) | West Virginia | 0.49 | 1.00 | +10.41 $ |
 | primm | Spread: Utah (-23.5) | West Virginia | 0.45 | 0.00 | -10.00 $ |
@@ -40,6 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 19:11 UTC** 
 | primm | Spread: Texas (-6.5) | Texas A&M | 0.37 | 0.00 | -10.00 $ |
 | primm | Texas vs. Texas A&M: O/U 39.5 | Over | 0.59 | 0.00 | -10.00 $ |
 | primm | Texas vs. Texas A&M: O/U 43.5 | Over | 0.46 | 0.00 | -10.00 $ |
-| primm | Spread: Texas (-10.5) | Texas A&M | 0.50 | 1.00 | +10.00 $ |
 
 Journal complet : `data/journal.csv`
