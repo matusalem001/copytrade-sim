@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 23:35 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 23:40 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 376 | 607 | 359 | 180 | -54.53 $ | -1.5 % | 17 | +1.1 ¢ | 9 min |
-| primm | 2692 | 1202 | 2533 | 1238 | -446.50 $ | -1.8 % | 159 | +3.1 ¢ | 4 min |
+| primm | 2692 | 1202 | 2534 | 1239 | -442.99 $ | -1.7 % | 158 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -573.97 $ sur 29200 $ engagés (-2.0 %)**
+**Total réalisé : -570.46 $ sur 29210 $ engagés (-2.0 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 23:35 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Cincinnati vs. BYU: O/U 43.5 | Over | 0.74 | 1.00 | +3.51 $ |
 | primm | Louisiana vs. Georgia State | Louisiana | 0.65 | 1.00 | +5.38 $ |
 | primm | Spread: Louisiana (-5.5) | Louisiana | 0.50 | 0.00 | -10.00 $ |
 | primm | Spread: Louisiana (-4.5) | Louisiana | 0.51 | 0.00 | -10.00 $ |
@@ -40,6 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 23:35 UTC** 
 | primm | Spread: LSU (-10.5) | Arkansas | 0.40 | 0.00 | -10.00 $ |
 | primm | Spread: LSU (-11.5) | Arkansas | 0.45 | 0.00 | -10.00 $ |
 | primm | Illinois vs. Northwestern: O/U 51.5 | Over | 0.40 | 0.00 | -10.00 $ |
-| primm | Illinois vs. Northwestern | Illinois | 0.16 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
