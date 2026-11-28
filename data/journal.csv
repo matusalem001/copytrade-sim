@@ -7764,3 +7764,12 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-28 22:15 UTC,primm,ACHAT,Spread: Maryland (-14.5),Maryland,0.45,0.45,0.0,4.5,22.2222,10.0,,
 2026-11-28 22:15 UTC,primm,ACHAT,Michigan State vs. Rutgers,Michigan State,0.41,0.42,1.0,2.5,23.8095,10.0,,
 2026-11-28 22:15 UTC,BreakTheBank,REGLEMENT,Will Real Madrid CF win on 2026-11-28?,No,,0.14,,,71.4286,71.43,61.43,gagné
+2026-11-28 22:20 UTC,primm,ACHAT,Spread: South Carolina (-10.5),South Carolina,0.49,0.56,7.0,4.8,17.8571,10.0,,
+2026-11-28 22:20 UTC,primm,ACHAT,Spread: South Carolina (-13.5),South Carolina,0.41,0.46,5.0,4.8,21.7391,10.0,,
+2026-11-28 22:20 UTC,primm,ACHAT,Spread: South Carolina (-16.5),South Carolina,0.338,0.873,53.5,4.8,11.4548,10.0,,
+2026-11-28 22:20 UTC,primm,ACHAT,Spread: North Texas (-5.5),UAB,0.48,0.44,-4.0,3.3,22.7273,10.0,,
+2026-11-28 22:20 UTC,primm,ACHAT,Spread: Rutgers (-3.5),Michigan State,0.57,0.64,7.0,2.8,15.625,10.0,,
+2026-11-28 22:20 UTC,primm,ACHAT,Spread: Rutgers (-4.5),Michigan State,0.62,0.68,6.0,2.8,14.7059,10.0,,
+2026-11-28 22:20 UTC,primm,ACHAT,Michigan State vs. Rutgers: O/U 37.5,Under,0.5,0.54,4.0,2.8,18.5185,10.0,,
+2026-11-28 22:20 UTC,primm,ACHAT,USC vs. UCLA: O/U 51.5,Under,0.42,0.43,1.0,2.5,23.2558,10.0,,
+2026-11-28 22:20 UTC,primm,ACHAT,Michigan State vs. Rutgers: O/U 43.5,Under,0.7,0.73,3.0,1.7,13.6986,10.0,,
