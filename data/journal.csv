@@ -7413,3 +7413,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-28 15:35 UTC,primm,ACHAT,Boise State vs. Colorado State: O/U 76.5,Over,0.51,0.51,0.0,1.4,19.6078,10.0,,
 2026-11-28 15:35 UTC,primm,ACHAT,Spread: Boise State (-30.5),Boise State,0.3,0.32,2.0,1.4,31.25,10.0,,
 2026-11-28 15:35 UTC,primm,ACHAT,Boise State vs. Colorado State: O/U 78.5,Over,0.47,0.48,1.0,1.4,20.8333,10.0,,
+2026-11-28 15:40 UTC,primm,IGNORE,Spread: Florida (-6.5),Florida State,0.32,,,967.3,,,,vu trop tard
