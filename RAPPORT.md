@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 21:25 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 21:31 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 376 | 607 | 358 | 179 | -115.96 $ | -3.2 % | 18 | +1.1 ¢ | 9 min |
-| primm | 2617 | 1183 | 2511 | 1230 | -375.80 $ | -1.5 % | 106 | +3.1 ¢ | 4 min |
+| primm | 2620 | 1184 | 2520 | 1233 | -416.15 $ | -1.7 % | 100 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -564.71 $ sur 28970 $ engagés (-1.9 %)**
+**Total réalisé : -605.06 $ sur 29060 $ engagés (-2.1 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,15 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 21:25 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | LSU vs. Arkansas: O/U 41.5 | Over | 0.75 | 0.00 | -10.00 $ |
+| primm | Spread: LSU (-14.5) | Arkansas | 0.45 | 0.00 | -10.00 $ |
+| primm | Spread: LSU (-13.5) | Arkansas | 0.55 | 0.00 | -10.00 $ |
+| primm | LSU vs. Arkansas: O/U 47.5 | Under | 0.54 | 1.00 | +8.52 $ |
+| primm | Spread: LSU (-3.5) | Arkansas | 0.36 | 0.00 | -10.00 $ |
+| primm | LSU vs. Arkansas: O/U 45.5 | Under | 0.72 | 1.00 | +3.89 $ |
+| primm | LSU vs. Arkansas: O/U 41.5 | Under | 0.58 | 1.00 | +7.24 $ |
+| primm | Spread: LSU (-10.5) | Arkansas | 0.40 | 0.00 | -10.00 $ |
+| primm | Spread: LSU (-11.5) | Arkansas | 0.45 | 0.00 | -10.00 $ |
 | primm | Illinois vs. Northwestern: O/U 51.5 | Over | 0.40 | 0.00 | -10.00 $ |
 | primm | Illinois vs. Northwestern | Illinois | 0.16 | 0.00 | -10.00 $ |
 | primm | Spread: Northwestern (-5.5) | Illinois | 0.65 | 0.00 | -10.00 $ |
@@ -32,14 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-28 21:25 UTC** 
 | primm | Michigan vs. Ohio State: O/U 41.5 | Under | 0.78 | 0.00 | -10.00 $ |
 | primm | Michigan vs. Ohio State: O/U 39.5 | Under | 0.53 | 0.00 | -10.00 $ |
 | primm | Spread: Ohio State (-20.5) | Michigan | 0.49 | 0.00 | -10.00 $ |
-| primm | Spread: Ohio State (-17.5) | Ohio State | 0.51 | 1.00 | +9.61 $ |
-| primm | Michigan vs. Ohio State: O/U 45.5 | Over | 0.43 | 0.00 | -10.00 $ |
-| primm | Michigan vs. Ohio State: O/U 41.5 | Over | 0.57 | 1.00 | +7.54 $ |
-| primm | Michigan vs. Ohio State: O/U 39.5 | Over | 0.60 | 1.00 | +6.67 $ |
-| primm | Spread: Ohio State (-14.5) | Ohio State | 0.39 | 1.00 | +15.64 $ |
-| primm | Spread: Ohio State (-5.5) | Michigan | 0.37 | 0.00 | -10.00 $ |
-| primm | Spread: Ohio State (-10.5) | Michigan | 0.52 | 0.00 | -10.00 $ |
-| primm | Spread: Ohio State (-13.5) | Michigan | 0.60 | 0.00 | -10.00 $ |
-| primm | Spread: Ohio State (-6.5) | Michigan | 0.40 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
