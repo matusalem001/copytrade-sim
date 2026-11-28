@@ -7571,3 +7571,6 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-28 20:05 UTC,primm,ACHAT,Spread: Wake Forest (-16.5),Wake Forest,0.46,0.46,0.0,1.1,21.7391,10.0,,
 2026-11-28 20:05 UTC,primm,ACHAT,Louisville vs. Kentucky: O/U 53.5,Over,0.17,0.21,4.0,0.7,47.619,10.0,,
 2026-11-28 20:05 UTC,primm,ACHAT,Illinois vs. Northwestern,Illinois,0.17,0.16,-1.0,0.7,62.5,10.0,,
+2026-11-28 20:10 UTC,primm,ACHAT,Spread: Kentucky (-1.5),Louisville,0.48,0.45,-3.0,5.1,22.2222,10.0,,
+2026-11-28 20:10 UTC,primm,ACHAT,Spread: SMU (-6.5),Stanford,0.45,0.44,-1.0,5.0,22.7273,10.0,,
+2026-11-28 20:10 UTC,primm,ACHAT,Illinois vs. Northwestern: O/U 47.5,Over,0.53,0.73,20.0,3.8,13.6986,10.0,,
