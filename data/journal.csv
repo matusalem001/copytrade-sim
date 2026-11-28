@@ -7692,3 +7692,8 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-28 20:50 UTC,primm,REGLEMENT,Spread: Northwestern (-5.5),Illinois,,0.65,,,15.3846,0.0,-10.0,perdu
 2026-11-28 20:50 UTC,primm,REGLEMENT,Illinois vs. Northwestern,Illinois,,0.16,,,62.5,0.0,-10.0,perdu
 2026-11-28 20:50 UTC,primm,REGLEMENT,Illinois vs. Northwestern: O/U 51.5,Over,,0.4,,,25.0,0.0,-10.0,perdu
+2026-11-28 20:55 UTC,primm,IGNORE,Louisville vs. Kentucky: O/U 45.5,Over,0.59,,,90.5,,,,vu trop tard
+2026-11-28 20:55 UTC,primm,IGNORE,Spread: Northwestern (-4.5),Illinois,0.32,,,59.0,,,,vu trop tard
+2026-11-28 20:55 UTC,primm,IGNORE,Spread: Northwestern (-3.5),Illinois,0.41,,,52.7,,,,vu trop tard
+2026-11-28 20:55 UTC,primm,IGNORE,Spread: Northwestern (-10.5),Illinois,0.33,,,35.6,,,,vu trop tard
+2026-11-28 20:55 UTC,primm,ACHAT,LSU vs. Arkansas: O/U 41.5,Over,0.46,0.75,29.0,4.2,13.3333,10.0,,
