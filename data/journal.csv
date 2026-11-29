@@ -8636,3 +8636,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 22:25 UTC,primm,IGNORE,Spread: Vikings (-13.5),Vikings,0.59,,,109.4,,,,vu trop tard
 2026-11-29 22:30 UTC,primm,IGNORE,Spread: Bengals (-10.5),Bengals,0.45,,,172.5,,,,vu trop tard
 2026-11-29 22:30 UTC,primm,IGNORE,Spread: Ravens (-2.5),Texans,0.45,,,99.9,,,,vu trop tard
+2026-11-29 22:35 UTC,primm,ACHAT,Spread: Commanders (-7.5),Commanders,0.4,0.47,7.0,2.2,21.2766,10.0,,
