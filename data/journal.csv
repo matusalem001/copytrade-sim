@@ -8550,3 +8550,12 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 21:25 UTC,primm,REGLEMENT,Spread: Bengals (-7.5),Bengals,,0.66,,,15.1515,15.15,5.15,gagné
 2026-11-29 21:25 UTC,primm,REGLEMENT,Saints vs. Bengals: O/U 30.5,Under,,0.87,,,11.4943,11.49,1.49,gagné
 2026-11-29 21:25 UTC,primm,REGLEMENT,Spread: Colts (-9.5),Colts,,0.35,,,28.5714,0.0,-10.0,perdu
+2026-11-29 21:30 UTC,primm,ACHAT,Seahawks vs. 49ers,Seahawks,0.47,0.46,-1.0,3.5,21.7391,10.0,,
+2026-11-29 21:30 UTC,BreakTheBank,REGLEMENT,Spread: Giants (-4.5),Colts,,0.54,,,18.5185,18.52,8.52,gagné
+2026-11-29 21:30 UTC,BreakTheBank,REGLEMENT,Spread: Giants (-6.5),Colts,,0.6,,,16.6667,16.67,6.67,gagné
+2026-11-29 21:30 UTC,primm,REGLEMENT,Spread: Colts (-3.5),Colts,,0.43,,,23.2558,0.0,-10.0,perdu
+2026-11-29 21:30 UTC,primm,REGLEMENT,Spread: Colts (-2.5),Colts,,0.45,,,22.2222,0.0,-10.0,perdu
+2026-11-29 21:30 UTC,primm,REGLEMENT,Giants vs. Colts,Giants,,0.85,,,11.7647,11.76,1.76,gagné
+2026-11-29 21:31 UTC,primm,REGLEMENT,Spread: Colts (-1.5),Giants,,0.68,,,14.7059,14.71,4.71,gagné
+2026-11-29 21:31 UTC,primm,REGLEMENT,Spread: Colts (-6.5),Colts,,0.51,,,19.6078,0.0,-10.0,perdu
+2026-11-29 21:31 UTC,primm,REGLEMENT,Spread: Colts (-7.5),Colts,,0.4,,,25.0,0.0,-10.0,perdu
