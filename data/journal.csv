@@ -8314,3 +8314,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 14:10 UTC,BreakTheBank,IGNORE,Spread: Broncos (-5.5),Broncos,0.49,,,2530.8,,,,vu trop tard
 2026-11-29 14:10 UTC,BreakTheBank,IGNORE,Spread: 76ers (-3.5),Pacers,0.49,,,2261.1,,,,vu trop tard
 2026-11-29 14:40 UTC,primm,ACHAT,Spread: Giants (-2.5),Colts,0.37,0.38,1.0,6.5,26.3158,10.0,,
+2026-11-29 14:45 UTC,primm,IGNORE,Baylor vs. Houston,Houston,0.53,,,552.6,,,,vu trop tard
