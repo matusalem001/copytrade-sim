@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 03:35 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 03:40 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 376 | 607 | 359 | 180 | -54.53 $ | -1.5 % | 17 | +1.1 ¢ | 9 min |
-| primm | 2772 | 1212 | 2672 | 1317 | -391.46 $ | -1.5 % | 100 | +3.1 ¢ | 4 min |
+| primm | 2776 | 1214 | 2674 | 1319 | -372.87 $ | -1.4 % | 102 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -518.93 $ sur 30590 $ engagés (-1.7 %)**
+**Total réalisé : -500.34 $ sur 30610 $ engagés (-1.6 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,8 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 03:35 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Purdue vs. Indiana: O/U 51.5 | Over | 0.55 | 1.00 | +8.18 $ |
+| primm | Purdue vs. Indiana: O/U 53.5 | Over | 0.49 | 1.00 | +10.41 $ |
 | primm | Purdue vs. Indiana: O/U 43.5 | Over | 0.44 | 1.00 | +12.73 $ |
 | primm | Purdue vs. Indiana: O/U 37.5 | Over | 0.65 | 1.00 | +5.38 $ |
 | primm | Spread: Boise State (-21.5) | Colorado State | 0.64 | 1.00 | +5.62 $ |
@@ -39,7 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 03:35 UTC** 
 | primm | Spread: Missouri (-1.5) | Oklahoma | 0.54 | 1.00 | +8.52 $ |
 | primm | Spread: Missouri (-3.5) | Missouri | 0.40 | 0.00 | -10.00 $ |
 | primm | Spread: Rutgers (-6.5) | Michigan State | 0.44 | 1.00 | +12.73 $ |
-| primm | Spread: Rutgers (-7.5) | Michigan State | 0.67 | 1.00 | +4.93 $ |
-| primm | Spread: Michigan State (-1.5) | Michigan State | 0.48 | 1.00 | +10.83 $ |
 
 Journal complet : `data/journal.csv`
