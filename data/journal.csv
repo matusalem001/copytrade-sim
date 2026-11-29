@@ -7958,3 +7958,22 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 00:50 UTC,primm,ACHAT,Spread: Indiana (-10.5),Purdue,0.41,0.41,0.0,1.4,24.3902,10.0,,
 2026-11-29 00:50 UTC,primm,ACHAT,Spread: Indiana (-11.5),Purdue,0.44,0.44,0.0,1.4,22.7273,10.0,,
 2026-11-29 00:50 UTC,primm,REGLEMENT,Michigan State vs. Rutgers: O/U 43.5,Under,,0.73,,,13.6986,0.0,-10.0,perdu
+2026-11-29 00:55 UTC,primm,IGNORE,Duke vs. Wake Forest: O/U 47.5,Under,0.56,,,111.5,,,,vu trop tard
+2026-11-29 00:55 UTC,primm,IGNORE,Spread: BYU (-23.5),Cincinnati,0.59,,,111.4,,,,vu trop tard
+2026-11-29 00:55 UTC,primm,IGNORE,Spread: Wake Forest (-21.5),Duke,0.54,,,100.7,,,,vu trop tard
+2026-11-29 00:55 UTC,primm,ACHAT,Purdue vs. Indiana: O/U 43.5,Over,0.46,0.44,-2.0,5.4,22.7273,10.0,,
+2026-11-29 00:55 UTC,primm,ACHAT,Spread: Oregon (-13.5),Washington,0.52,0.59,7.0,4.5,16.9492,10.0,,
+2026-11-29 00:55 UTC,primm,ACHAT,Spread: Oregon (-6.5),Washington,0.35,0.41,6.0,4.5,24.3902,10.0,,
+2026-11-29 00:55 UTC,primm,ACHAT,Spread: Alabama (-6.5),Auburn,0.4,0.49,9.0,4.3,20.4082,10.0,,
+2026-11-29 00:55 UTC,primm,ACHAT,Spread: Alabama (-10.5),Auburn,0.54,0.63,9.0,4.3,15.873,10.0,,
+2026-11-29 00:55 UTC,primm,ACHAT,Spread: Oregon (-4.5),Washington,0.38,0.38,0.0,2.3,26.3158,10.0,,
+2026-11-29 00:55 UTC,primm,REGLEMENT,Spread: Rutgers (-1.5),Michigan State,,0.59,,,16.9492,16.95,6.95,gagné
+2026-11-29 00:55 UTC,primm,REGLEMENT,Michigan State vs. Rutgers: O/U 49.5,Under,,0.53,,,18.8679,18.87,8.87,gagné
+2026-11-29 00:55 UTC,primm,REGLEMENT,Michigan State vs. Rutgers,Rutgers,,0.51,,,19.6078,0.0,-10.0,perdu
+2026-11-29 00:55 UTC,primm,REGLEMENT,Spread: Rutgers (-1.5),Rutgers,,0.46,,,21.7391,0.0,-10.0,perdu
+2026-11-29 00:55 UTC,primm,REGLEMENT,Michigan State vs. Rutgers,Michigan State,,0.42,,,23.8095,23.81,13.81,gagné
+2026-11-29 00:55 UTC,primm,REGLEMENT,Spread: Rutgers (-3.5),Michigan State,,0.64,,,15.625,15.62,5.62,gagné
+2026-11-29 00:55 UTC,primm,REGLEMENT,Spread: Rutgers (-4.5),Michigan State,,0.68,,,14.7059,14.71,4.71,gagné
+2026-11-29 00:55 UTC,primm,REGLEMENT,Spread: Michigan State (-1.5),Michigan State,,0.48,,,20.8333,20.83,10.83,gagné
+2026-11-29 00:55 UTC,primm,REGLEMENT,Spread: Rutgers (-7.5),Michigan State,,0.67,,,14.9254,14.93,4.93,gagné
+2026-11-29 00:55 UTC,primm,REGLEMENT,Spread: Rutgers (-6.5),Michigan State,,0.44,,,22.7273,22.73,12.73,gagné
