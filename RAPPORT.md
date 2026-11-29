@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 21:40 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 21:45 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 399 | 627 | 367 | 185 | -35.21 $ | -1.0 % | 32 | +1.2 ¢ | 9 min |
-| primm | 2922 | 1335 | 2875 | 1427 | -248.26 $ | -0.9 % | 47 | +3.1 ¢ | 4 min |
+| primm | 2922 | 1337 | 2880 | 1430 | -229.92 $ | -0.8 % | 42 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -356.41 $ sur 32700 $ engagés (-1.1 %)**
+**Total réalisé : -338.07 $ sur 32750 $ engagés (-1.0 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,11 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 21:40 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Spread: Jets (-14.5) | Dolphins | 0.54 | 1.00 | +8.52 $ |
+| primm | Spread: Jets (-6.5) | Dolphins | 0.48 | 0.00 | -10.00 $ |
+| primm | Jets vs. Dolphins: O/U 40.5 | Over | 0.48 | 0.00 | -10.00 $ |
+| primm | Spread: Jets (-10.5) | Jets | 0.34 | 1.00 | +19.41 $ |
+| primm | Spread: Jets (-6.5) | Jets | 0.49 | 1.00 | +10.41 $ |
 | primm | Spread: Jets (-13.5) | Dolphins | 0.41 | 1.00 | +14.39 $ |
 | primm | Spread: Jets (-4.5) | Jets | 0.60 | 1.00 | +6.67 $ |
 | primm | Jets vs. Dolphins: O/U 38.5 | Over | 0.54 | 0.00 | -10.00 $ |
@@ -36,10 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 21:40 UTC** 
 | primm | Spread: Colts (-9.5) | Colts | 0.35 | 0.00 | -10.00 $ |
 | primm | Saints vs. Bengals: O/U 30.5 | Under | 0.87 | 1.00 | +1.49 $ |
 | primm | Spread: Bengals (-7.5) | Bengals | 0.66 | 1.00 | +5.15 $ |
-| primm | Spread: Bengals (-9.5) | Bengals | 0.57 | 1.00 | +7.54 $ |
-| primm | Spread: Bengals (-10.5) | Bengals | 0.53 | 0.00 | -10.00 $ |
-| primm | Spread: Giants (-5.5) | Giants | 0.41 | 0.00 | -10.00 $ |
-| primm | Spread: Giants (-4.5) | Giants | 0.43 | 0.00 | -10.00 $ |
-| primm | Spread: Giants (-1.5) | Giants | 0.62 | 1.00 | +6.13 $ |
 
 Journal complet : `data/journal.csv`
