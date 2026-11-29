@@ -8496,3 +8496,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 20:40 UTC,primm,ACHAT,Spread: Vikings (-13.5),Vikings,0.59,0.56,-3.0,4.6,17.8571,10.0,,
 2026-11-29 20:40 UTC,primm,REGLEMENT,Ravens Team Total: O/U 20.5,Over,,0.49,,,20.4082,20.41,10.41,gagné
 2026-11-29 20:40 UTC,BreakTheBank,REGLEMENT,Titans vs. Jaguars: O/U 48.5,Under,,0.56,,,17.8571,0.0,-10.0,perdu
+2026-11-29 20:45 UTC,BreakTheBank,IGNORE,Titans vs. Jaguars: O/U 46.5,Under,0.48,,,168.5,,,,vu trop tard
+2026-11-29 20:45 UTC,primm,REGLEMENT,Giants vs. Colts: O/U 44.5,Under,,0.49,,,20.4082,0.0,-10.0,perdu
