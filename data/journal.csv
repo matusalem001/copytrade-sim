@@ -8429,3 +8429,13 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 19:05 UTC,primm,IGNORE,Spread: Bengals (-9.5),Saints,0.52,,,40.0,,,,vu trop tard
 2026-11-29 19:10 UTC,primm,IGNORE,Spread: Vikings (-6.5),Falcons,0.34,0.27,-7.0,6.1,,,,prix a trop chuté (match sans doute joué)
 2026-11-29 19:10 UTC,primm,ACHAT,Dolphins Team Total: O/U 10.5,Over,0.48,0.55,7.0,4.7,18.1818,10.0,,
+2026-11-29 19:15 UTC,primm,IGNORE,Spread: Colts (-5.5),Colts,0.38,,,63.5,,,,vu trop tard
+2026-11-29 19:15 UTC,primm,ACHAT,Giants vs. Colts: O/U 54.5,Over,0.7,0.72,2.0,6.0,13.8889,10.0,,
+2026-11-29 19:15 UTC,primm,IGNORE,Spread: Jets (-1.5),Dolphins,0.3,0.22,-8.0,4.9,,,,prix a trop chuté (match sans doute joué)
+2026-11-29 19:15 UTC,primm,IGNORE,Spread: Jets (-5.5),Dolphins,0.48,0.38,-10.0,5.0,,,,prix a trop chuté (match sans doute joué)
+2026-11-29 19:15 UTC,primm,IGNORE,Spread: Jets (-4.5),Dolphins,0.46,0.35,-11.0,5.0,,,,prix a trop chuté (match sans doute joué)
+2026-11-29 19:15 UTC,primm,IGNORE,Spread: Jets (-7.5),Dolphins,0.6,0.51,-9.0,4.9,,,,prix a trop chuté (match sans doute joué)
+2026-11-29 19:15 UTC,primm,ACHAT,Jets vs. Dolphins: O/U 26.5,Over,0.62,0.58,-4.0,4.9,17.2414,10.0,,
+2026-11-29 19:15 UTC,primm,IGNORE,Spread: Jets (-5.5),Dolphins,0.47,0.38,-9.0,4.2,,,,prix a trop chuté (match sans doute joué)
+2026-11-29 19:15 UTC,primm,IGNORE,Spread: Jets (-7.5),Dolphins,0.61,0.51,-10.0,4.2,,,,prix a trop chuté (match sans doute joué)
+2026-11-29 19:15 UTC,primm,IGNORE,Spread: Jets (-4.5),Dolphins,0.45,0.35,-10.0,4.2,,,,prix a trop chuté (match sans doute joué)
