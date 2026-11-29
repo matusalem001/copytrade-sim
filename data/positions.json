@@ -1104,6 +1104,19 @@
    "parts": 26.3158,
    "montant": 10.0,
    "ouvert_le": "2026-11-29 22:50 UTC"
+  },
+  "BreakTheBank|10393132068414594892413926873060954988591682007458734902989356469817798665154": {
+   "date": "2026-11-29 22:55 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Trail Blazers (-12.5)",
+   "resultat": "Pelicans",
+   "prix_trader": 0.51,
+   "retard_min": 6.0,
+   "token": "10393132068414594892413926873060954988591682007458734902989356469817798665154",
+   "prix_simule": 0.52,
+   "parts": 19.2308,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 22:55 UTC"
   }
  },
  "fermees": [

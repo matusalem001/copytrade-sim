@@ -8651,3 +8651,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 22:50 UTC,BreakTheBank,ACHAT,Spread: Trail Blazers (-13.5),Pelicans,0.55,0.56,1.0,2.8,17.8571,10.0,,
 2026-11-29 22:50 UTC,primm,ACHAT,Spread: Commanders (-4.5),Commanders,0.47,0.48,1.0,2.4,20.8333,10.0,,
 2026-11-29 22:50 UTC,primm,ACHAT,Seahawks vs. 49ers: O/U 34.5,Under,0.37,0.38,1.0,0.7,26.3158,10.0,,
+2026-11-29 22:55 UTC,BreakTheBank,ACHAT,Spread: Trail Blazers (-12.5),Pelicans,0.51,0.52,1.0,6.0,19.2308,10.0,,
+2026-11-29 22:55 UTC,primm,IGNORE,Spread: Colts (-6.5),Colts,0.46,,,147.3,,,,vu trop tard
