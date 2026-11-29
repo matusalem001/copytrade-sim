@@ -8194,3 +8194,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 05:01 UTC,primm,REGLEMENT,Nevada vs. UNLV: O/U 43.5,Under,,0.63,,,15.873,0.0,-10.0,perdu
 2026-11-29 05:05 UTC,primm,ACHAT,Baylor vs. Houston,Houston,0.6,0.6,0.0,1.5,16.6667,10.0,,
 2026-11-29 05:05 UTC,primm,ACHAT,Texas State vs. Utah State: O/U 56.5,Over,0.57,0.58,1.0,1.4,17.2414,10.0,,
+2026-11-29 05:10 UTC,primm,IGNORE,Spread: Oregon State (-3.5),Fresno State,0.49,,,39.5,,,,vu trop tard
+2026-11-29 05:10 UTC,primm,ACHAT,Spread: Oregon State (-5.5),Fresno State,0.29,0.3,1.0,0.5,33.3333,10.0,,
