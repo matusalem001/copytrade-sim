@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 22:40 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 22:45 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 400 | 627 | 368 | 185 | -45.21 $ | -1.2 % | 32 | +1.2 ¢ | 9 min |
-| primm | 2945 | 1349 | 2897 | 1437 | -258.05 $ | -0.9 % | 48 | +3.1 ¢ | 4 min |
+| primm | 2948 | 1350 | 2898 | 1438 | -257.06 $ | -0.9 % | 50 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -376.21 $ sur 32930 $ engagés (-1.1 %)**
+**Total réalisé : -375.22 $ sur 32940 $ engagés (-1.1 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 22:40 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Patriots vs. Chargers: O/U 24.5 | Over | 0.91 | 1.00 | +0.99 $ |
 | primm | Ravens vs. Texans | Texans | 0.66 | 1.00 | +5.15 $ |
 | BreakTheBank | Ravens vs. Texans | Ravens | 0.82 | 0.00 | -10.00 $ |
 | primm | Spread: Texans (-6.5) | Ravens | 0.51 | 1.00 | +9.61 $ |
@@ -40,6 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 22:40 UTC** 
 | primm | Spread: Jets (-10.5) | Jets | 0.34 | 1.00 | +19.41 $ |
 | primm | Spread: Jets (-6.5) | Jets | 0.49 | 1.00 | +10.41 $ |
 | primm | Spread: Jets (-13.5) | Dolphins | 0.41 | 1.00 | +14.39 $ |
-| primm | Spread: Jets (-4.5) | Jets | 0.60 | 1.00 | +6.67 $ |
 
 Journal complet : `data/journal.csv`

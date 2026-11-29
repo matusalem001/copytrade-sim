@@ -8643,3 +8643,8 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 22:40 UTC,primm,ACHAT,Spread: Seahawks (-10.5),Seahawks,0.46,0.53,7.0,1.9,18.8679,10.0,,
 2026-11-29 22:40 UTC,primm,ACHAT,Spread: Patriots (-20.5),Patriots,0.33,0.34,1.0,1.9,29.4118,10.0,,
 2026-11-29 22:40 UTC,primm,ACHAT,Spread: Patriots (-17.5),Patriots,0.415,0.421,0.6,1.7,23.753,10.0,,
+2026-11-29 22:45 UTC,primm,IGNORE,Spread: Giants (-6.5),Giants,0.238,,,117.9,,,,vu trop tard
+2026-11-29 22:45 UTC,primm,ACHAT,Spread: Seahawks (-17.5),Seahawks,0.309,0.589,28.0,4.5,16.9779,10.0,,
+2026-11-29 22:45 UTC,primm,ACHAT,Spread: Seahawks (-16.5),Seahawks,0.36,0.63,27.0,3.7,15.873,10.0,,
+2026-11-29 22:45 UTC,primm,ACHAT,Commanders vs. Cardinals: O/U 34.5,Over,0.51,0.51,0.0,2.7,19.6078,10.0,,
+2026-11-29 22:45 UTC,primm,REGLEMENT,Patriots vs. Chargers: O/U 24.5,Over,,0.91,,,10.989,10.99,0.99,gagné
