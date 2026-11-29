@@ -923,19 +923,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-11-29 03:10 UTC"
   },
-  "primm|5497159253686441250656847948326310470770814449676206668406699353004357907174": {
-   "date": "2026-11-29 03:20 UTC",
-   "trader": "primm",
-   "marche": "Pittsburgh vs. California",
-   "resultat": "Pittsburgh",
-   "prix_trader": 0.45,
-   "retard_min": 4.3,
-   "token": "5497159253686441250656847948326310470770814449676206668406699353004357907174",
-   "prix_simule": 0.47,
-   "parts": 21.2766,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-29 03:20 UTC"
-  },
   "primm|115335979892872020030566822865681815335866277064196407764122408575804022135489": {
    "date": "2026-11-29 03:30 UTC",
    "trader": "primm",
@@ -53895,6 +53882,23 @@
    "sortie": 0.0,
    "pnl": -10.0,
    "ferme_le": "2026-11-29 04:20 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-11-29 03:20 UTC",
+   "trader": "primm",
+   "marche": "Pittsburgh vs. California",
+   "resultat": "Pittsburgh",
+   "prix_trader": 0.45,
+   "retard_min": 4.3,
+   "token": "5497159253686441250656847948326310470770814449676206668406699353004357907174",
+   "prix_simule": 0.47,
+   "parts": 21.2766,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 03:20 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-11-29 04:25 UTC",
    "type": "perdu"
   }
  ]

@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 04:20 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 04:25 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 376 | 607 | 359 | 180 | -54.53 $ | -1.5 % | 17 | +1.1 ¢ | 9 min |
-| primm | 2787 | 1222 | 2716 | 1332 | -545.95 $ | -2.0 % | 71 | +3.1 ¢ | 4 min |
+| primm | 2787 | 1222 | 2717 | 1332 | -555.95 $ | -2.0 % | 70 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -673.43 $ sur 31030 $ engagés (-2.2 %)**
+**Total réalisé : -683.43 $ sur 31040 $ engagés (-2.2 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 04:20 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Pittsburgh vs. California | Pittsburgh | 0.47 | 0.00 | -10.00 $ |
 | primm | Spread: California (-1.5) | Pittsburgh | 0.52 | 0.00 | -10.00 $ |
 | primm | Spread: Pittsburgh (-2.5) | Pittsburgh | 0.40 | 0.00 | -10.00 $ |
 | primm | Spread: Pittsburgh (-3.5) | Pittsburgh | 0.56 | 0.00 | -10.00 $ |
@@ -40,6 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 04:20 UTC** 
 | primm | Spread: Tennessee (-16.5) | Tennessee | 0.60 | 0.00 | -10.00 $ |
 | primm | Spread: Tennessee (-17.5) | Tennessee | 0.50 | 0.00 | -10.00 $ |
 | primm | Spread: Tennessee (-11.5) | Tennessee | 0.72 | 1.00 | +3.89 $ |
-| primm | Spread: Tennessee (-13.5) | Tennessee | 0.66 | 1.00 | +5.15 $ |
 
 Journal complet : `data/journal.csv`
