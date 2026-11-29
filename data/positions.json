@@ -779,6 +779,32 @@
    "parts": 21.2766,
    "montant": 10.0,
    "ouvert_le": "2026-11-29 17:50 UTC"
+  },
+  "BreakTheBank|92536335894986128009953320616642659941007538735769315047040654003909820949728": {
+   "date": "2026-11-29 17:55 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Titans vs. Jaguars: O/U 46.5",
+   "resultat": "Under",
+   "prix_trader": 0.48,
+   "retard_min": 3.0,
+   "token": "92536335894986128009953320616642659941007538735769315047040654003909820949728",
+   "prix_simule": 0.49,
+   "parts": 20.4082,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 17:55 UTC"
+  },
+  "BreakTheBank|2637662721642646137368566868029559507340951405467346625804247904428295126677": {
+   "date": "2026-11-29 17:55 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Titans vs. Jaguars: O/U 48.5",
+   "resultat": "Under",
+   "prix_trader": 0.55,
+   "retard_min": 2.9,
+   "token": "2637662721642646137368566868029559507340951405467346625804247904428295126677",
+   "prix_simule": 0.56,
+   "parts": 17.8571,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 17:55 UTC"
   }
  },
  "fermees": [
