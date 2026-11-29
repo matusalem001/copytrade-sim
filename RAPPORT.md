@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 20:15 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 20:20 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 390 | 625 | 360 | 181 | -39.53 $ | -1.1 % | 30 | +1.2 ¢ | 9 min |
-| primm | 2903 | 1319 | 2820 | 1395 | -262.50 $ | -0.9 % | 83 | +3.1 ¢ | 4 min |
+| BreakTheBank | 390 | 626 | 361 | 181 | -49.53 $ | -1.4 % | 29 | +1.2 ¢ | 9 min |
+| primm | 2904 | 1319 | 2820 | 1395 | -262.50 $ | -0.9 % | 84 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -374.97 $ sur 32080 $ engagés (-1.2 %)**
+**Total réalisé : -384.97 $ sur 32090 $ engagés (-1.2 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 20:15 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| BreakTheBank | Titans vs. Jaguars: O/U 46.5 | Under | 0.49 | 0.00 | -10.00 $ |
 | BreakTheBank | Will AFC Bournemouth win on 2026-11-29? | Yes | 0.40 | 1.00 | +15.00 $ |
 | primm | Spread: Hawai'i (-4.5) | Sacramento State | 0.57 | 1.00 | +7.54 $ |
 | primm | Spread: Hawai'i (-3.5) | Sacramento State | 0.52 | 1.00 | +9.23 $ |
@@ -40,6 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 20:15 UTC** 
 | primm | Spread: Utah State (-2.5) | Utah State | 0.46 | 1.00 | +11.74 $ |
 | primm | Oregon State vs. Fresno State: O/U 50.5 | Over | 0.58 | 0.00 | -10.00 $ |
 | primm | Spread: Fresno State (-5.5) | Oregon State | 0.66 | 1.00 | +5.15 $ |
-| primm | Spread: Fresno State (-3.5) | Oregon State | 0.58 | 1.00 | +7.24 $ |
 
 Journal complet : `data/journal.csv`

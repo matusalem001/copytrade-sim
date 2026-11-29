@@ -780,19 +780,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-11-29 17:50 UTC"
   },
-  "BreakTheBank|92536335894986128009953320616642659941007538735769315047040654003909820949728": {
-   "date": "2026-11-29 17:55 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Titans vs. Jaguars: O/U 46.5",
-   "resultat": "Under",
-   "prix_trader": 0.48,
-   "retard_min": 3.0,
-   "token": "92536335894986128009953320616642659941007538735769315047040654003909820949728",
-   "prix_simule": 0.49,
-   "parts": 20.4082,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-29 17:55 UTC"
-  },
   "BreakTheBank|2637662721642646137368566868029559507340951405467346625804247904428295126677": {
    "date": "2026-11-29 17:55 UTC",
    "trader": "BreakTheBank",
@@ -1468,6 +1455,19 @@
    "parts": 11.4943,
    "montant": 10.0,
    "ouvert_le": "2026-11-29 20:15 UTC"
+  },
+  "primm|48375819553009305476391113771532084324765994316019052362837576640860874815373": {
+   "date": "2026-11-29 20:20 UTC",
+   "trader": "primm",
+   "marche": "Ravens vs. Texans: O/U 48.5",
+   "resultat": "Under",
+   "prix_trader": 0.36,
+   "retard_min": 3.8,
+   "token": "48375819553009305476391113771532084324765994316019052362837576640860874815373",
+   "prix_simule": 0.42,
+   "parts": 23.8095,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 20:20 UTC"
   }
  },
  "fermees": [
@@ -56006,6 +56006,23 @@
    "pnl": 15.0,
    "ferme_le": "2026-11-29 16:25 UTC",
    "type": "gagné"
+  },
+  {
+   "date": "2026-11-29 17:55 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Titans vs. Jaguars: O/U 46.5",
+   "resultat": "Under",
+   "prix_trader": 0.48,
+   "retard_min": 3.0,
+   "token": "92536335894986128009953320616642659941007538735769315047040654003909820949728",
+   "prix_simule": 0.49,
+   "parts": 20.4082,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 17:55 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-11-29 20:20 UTC",
+   "type": "perdu"
   }
  ]
 }
