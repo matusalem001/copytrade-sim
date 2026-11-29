@@ -8504,3 +8504,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 20:55 UTC,primm,IGNORE,Spread: Ravens (-2.5),Texans,0.45,0.21,-24.0,4.6,,,,prix a trop chuté (match sans doute joué)
 2026-11-29 20:55 UTC,primm,REGLEMENT,Giants vs. Colts: O/U 54.5,Over,,0.72,,,13.8889,13.89,3.89,gagné
 2026-11-29 20:55 UTC,primm,REGLEMENT,Falcons vs. Vikings: O/U 40.5,Under,,0.47,,,21.2766,0.0,-10.0,perdu
+2026-11-29 21:00 UTC,BreakTheBank,ACHAT,Seahawks vs. 49ers: O/U 38.5,Under,0.43,0.44,1.0,5.5,22.7273,10.0,,
+2026-11-29 21:01 UTC,BreakTheBank,ACHAT,Spread: Lakers (-5.5),Grizzlies,0.53,0.53,-0.0,4.7,18.8679,10.0,,
