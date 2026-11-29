@@ -1325,6 +1325,19 @@
    "parts": 19.6078,
    "montant": 10.0,
    "ouvert_le": "2026-11-29 19:45 UTC"
+  },
+  "BreakTheBank|85950283731933994682282061396049926478670817100428423549552644750092884541497": {
+   "date": "2026-11-29 19:50 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Ravens vs. Texans",
+   "resultat": "Ravens",
+   "prix_trader": 0.61,
+   "retard_min": 6.7,
+   "token": "85950283731933994682282061396049926478670817100428423549552644750092884541497",
+   "prix_simule": 0.82,
+   "parts": 12.1951,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 19:50 UTC"
   }
  },
  "fermees": [
