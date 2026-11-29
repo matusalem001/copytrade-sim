@@ -8449,3 +8449,7 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 19:25 UTC,primm,IGNORE,Spread: Vikings (-6.5),Falcons,0.34,,,20.9,,,,vu trop tard
 2026-11-29 19:30 UTC,primm,ACHAT,Falcons vs. Vikings: O/U 40.5,Under,0.37,0.47,10.0,8.4,21.2766,10.0,,
 2026-11-29 19:30 UTC,primm,ACHAT,Spread: Vikings (-14.5),Falcons,0.69,0.76,7.0,8.4,13.1579,10.0,,
+2026-11-29 19:40 UTC,primm,ACHAT,Spread: Ravens (-6.5),Ravens,0.34,0.35,1.0,7.5,28.5714,10.0,,
+2026-11-29 19:40 UTC,primm,ACHAT,Spread: Bengals (-10.5),Bengals,0.45,0.53,8.0,2.2,18.8679,10.0,,
+2026-11-29 19:40 UTC,primm,ACHAT,Spread: Bengals (-9.5),Bengals,0.49,0.57,8.0,2.2,17.5439,10.0,,
+2026-11-29 19:40 UTC,primm,ACHAT,Spread: Bengals (-7.5),Bengals,0.57,0.66,9.0,2.2,15.1515,10.0,,
