@@ -7950,3 +7950,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 00:35 UTC,primm,REGLEMENT,Spread: North Texas (-7.5),UAB,,0.44,,,22.7273,0.0,-10.0,perdu
 2026-11-29 00:35 UTC,primm,REGLEMENT,Spread: North Texas (-13.5),UAB,,0.57,,,17.5439,0.0,-10.0,perdu
 2026-11-29 00:35 UTC,primm,REGLEMENT,Oklahoma vs. Missouri: O/U 61.5,Over,,0.67,,,14.9254,14.93,4.93,gagné
+2026-11-29 00:40 UTC,primm,ACHAT,Purdue vs. Indiana: O/U 37.5,Over,0.64,0.65,1.0,0.5,15.3846,10.0,,
