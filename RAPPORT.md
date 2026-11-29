@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 02:40 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 02:45 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 376 | 607 | 359 | 180 | -54.53 $ | -1.5 % | 17 | +1.1 ¢ | 9 min |
-| primm | 2759 | 1212 | 2653 | 1307 | -379.69 $ | -1.4 % | 106 | +3.1 ¢ | 4 min |
+| primm | 2762 | 1212 | 2655 | 1308 | -380.09 $ | -1.4 % | 107 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -507.17 $ sur 30400 $ engagés (-1.7 %)**
+**Total réalisé : -507.56 $ sur 30420 $ engagés (-1.7 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,8 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 02:40 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Kansas vs. Oklahoma State: O/U 67.5 | Under | 0.56 | 0.00 | -10.00 $ |
+| primm | Boise State vs. Colorado State: O/U 76.5 | Over | 0.51 | 1.00 | +9.61 $ |
 | primm | Kansas vs. Oklahoma State: O/U 63.5 | Under | 0.33 | 0.00 | -10.00 $ |
 | primm | Spread: Missouri (-1.5) | Oklahoma | 0.54 | 1.00 | +8.52 $ |
 | primm | Spread: Missouri (-3.5) | Missouri | 0.40 | 0.00 | -10.00 $ |
@@ -39,7 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 02:40 UTC** 
 | primm | Spread: North Texas (-5.5) | UAB | 0.44 | 0.00 | -10.00 $ |
 | primm | UAB vs. North Texas: O/U 37.5 | Under | 0.56 | 1.00 | +7.86 $ |
 | primm | Spread: North Texas (-2.5) | UAB | 0.51 | 0.00 | -10.00 $ |
-| primm | UAB vs. North Texas: O/U 43.5 | Under | 0.58 | 1.00 | +7.24 $ |
-| primm | Spread: North Texas (-6.5) | North Texas | 0.40 | 1.00 | +15.00 $ |
 
 Journal complet : `data/journal.csv`
