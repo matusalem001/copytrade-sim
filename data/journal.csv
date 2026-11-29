@@ -7996,3 +7996,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 01:25 UTC,primm,ACHAT,Spread: Texas State (-4.5),Utah State,0.43,0.44,1.0,3.4,22.7273,10.0,,
 2026-11-29 01:25 UTC,primm,ACHAT,Spread: Texas State (-3.5),Utah State,0.41,0.42,1.0,3.4,23.8095,10.0,,
 2026-11-29 01:25 UTC,primm,ACHAT,Texas State vs. Utah State,Utah State,0.29,0.29,0.0,3.4,34.4828,10.0,,
+2026-11-29 01:35 UTC,primm,ACHAT,Washington vs. Oregon: O/U 49.5,Under,0.59,0.79,20.0,3.7,12.6582,10.0,,
+2026-11-29 01:35 UTC,primm,ACHAT,Spread: Alabama (-1.5),Auburn,0.48,0.45,-3.0,1.0,22.2222,10.0,,
