@@ -8559,3 +8559,15 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 21:31 UTC,primm,REGLEMENT,Spread: Colts (-1.5),Giants,,0.68,,,14.7059,14.71,4.71,gagné
 2026-11-29 21:31 UTC,primm,REGLEMENT,Spread: Colts (-6.5),Colts,,0.51,,,19.6078,0.0,-10.0,perdu
 2026-11-29 21:31 UTC,primm,REGLEMENT,Spread: Colts (-7.5),Colts,,0.4,,,25.0,0.0,-10.0,perdu
+2026-11-29 21:35 UTC,primm,IGNORE,Spread: Vikings (-5.5),Falcons,0.57,,,106.0,,,,vu trop tard
+2026-11-29 21:35 UTC,primm,ACHAT,Patriots vs. Chargers: O/U 24.5,Over,0.73,0.91,18.0,5.9,10.989,10.0,,
+2026-11-29 21:35 UTC,primm,ACHAT,Spread: Chargers (-3.5),Chargers,0.38,0.44,6.0,4.1,22.7273,10.0,,
+2026-11-29 21:35 UTC,primm,ACHAT,Spread: Chargers (-2.5),Chargers,0.47,0.52,5.0,4.1,19.2308,10.0,,
+2026-11-29 21:35 UTC,primm,ACHAT,Commanders vs. Cardinals: O/U 40.5,Under,0.47,0.53,6.0,4.0,18.8679,10.0,,
+2026-11-29 21:35 UTC,primm,ACHAT,Patriots vs. Chargers: O/U 38.5,Over,0.45,0.46,1.0,3.1,21.7391,10.0,,
+2026-11-29 21:35 UTC,primm,ACHAT,Patriots vs. Chargers: O/U 40.5,Over,0.4,0.4,0.0,2.7,25.0,10.0,,
+2026-11-29 21:35 UTC,primm,ACHAT,Chargers Team Total: O/U 20.5,Over,0.46,0.46,-0.0,2.6,21.7391,10.0,,
+2026-11-29 21:35 UTC,primm,ACHAT,Spread: Chargers (-1.5),Chargers,0.54,0.55,1.0,2.0,18.1818,10.0,,
+2026-11-29 21:35 UTC,primm,REGLEMENT,Dolphins Team Total: O/U 10.5,Under,,0.28,,,35.7143,0.0,-10.0,perdu
+2026-11-29 21:35 UTC,primm,REGLEMENT,Jets vs. Dolphins: O/U 32.5,Over,,0.56,,,17.8571,17.86,7.86,gagné
+2026-11-29 21:35 UTC,primm,REGLEMENT,Dolphins Team Total: O/U 10.5,Over,,0.55,,,18.1818,18.18,8.18,gagné

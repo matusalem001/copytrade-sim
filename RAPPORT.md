@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 21:31 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 21:35 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 399 | 627 | 366 | 184 | -46.49 $ | -1.3 % | 33 | +1.2 ¢ | 9 min |
-| primm | 2914 | 1329 | 2867 | 1422 | -269.16 $ | -0.9 % | 47 | +3.1 ¢ | 4 min |
+| primm | 2922 | 1330 | 2870 | 1424 | -263.12 $ | -0.9 % | 52 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -388.59 $ sur 32610 $ engagés (-1.2 %)**
+**Total réalisé : -382.55 $ sur 32640 $ engagés (-1.2 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,9 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 21:31 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Dolphins Team Total: O/U 10.5 | Over | 0.55 | 1.00 | +8.18 $ |
+| primm | Jets vs. Dolphins: O/U 32.5 | Over | 0.56 | 1.00 | +7.86 $ |
+| primm | Dolphins Team Total: O/U 10.5 | Under | 0.28 | 0.00 | -10.00 $ |
 | primm | Spread: Colts (-7.5) | Colts | 0.40 | 0.00 | -10.00 $ |
 | primm | Spread: Colts (-6.5) | Colts | 0.51 | 0.00 | -10.00 $ |
 | primm | Spread: Colts (-1.5) | Giants | 0.68 | 1.00 | +4.71 $ |
@@ -38,8 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 21:31 UTC** 
 | primm | Spread: Jaguars (-20.5) | Titans | 0.66 | 1.00 | +5.15 $ |
 | primm | Spread: Jaguars (-17.5) | Titans | 0.58 | 1.00 | +7.24 $ |
 | primm | Spread: Jaguars (-10.5) | Titans | 0.63 | 0.00 | -10.00 $ |
-| primm | Spread: Jaguars (-9.5) | Titans | 0.57 | 0.00 | -10.00 $ |
-| BreakTheBank | Spread: Giants (-5.5) | Colts | 0.56 | 1.00 | +7.86 $ |
-| BreakTheBank | Spread: Giants (-3.5) | Colts | 0.50 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
