@@ -8337,3 +8337,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 16:00 UTC,primm,ACHAT,Spread: Patriots (-2.5),Chargers,0.43,0.44,1.0,5.1,22.7273,10.0,,
 2026-11-29 16:00 UTC,primm,ACHAT,Jets vs. Dolphins: O/U 40.5,Over,0.47,0.48,1.0,0.2,20.8333,10.0,,
 2026-11-29 16:00 UTC,primm,ACHAT,Jets vs. Dolphins: O/U 42.5,Over,0.41,0.42,1.0,0.2,23.8095,10.0,,
+2026-11-29 16:05 UTC,primm,IGNORE,Sacramento State vs. Hawai'i,Sacramento State,0.37,,,617.6,,,,vu trop tard
+2026-11-29 16:05 UTC,primm,IGNORE,Spread: Hawai'i (-3.5),Sacramento State,0.52,,,613.4,,,,vu trop tard
