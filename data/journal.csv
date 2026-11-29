@@ -8320,3 +8320,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 15:25 UTC,primm,ACHAT,Spread: Texans (-4.5),Ravens,0.44,0.45,1.0,6.4,22.2222,10.0,,
 2026-11-29 15:25 UTC,primm,ACHAT,Ravens vs. Texans: O/U 46.5,Over,0.54,0.54,0.0,6.4,18.5185,10.0,,
 2026-11-29 15:30 UTC,primm,IGNORE,Baylor vs. Houston: O/U 47.5,Over,0.69,,,628.0,,,,vu trop tard
+2026-11-29 15:35 UTC,primm,IGNORE,Spread: Sacramento State (-2.5),Sacramento State,0.3832,,,533.5,,,,vu trop tard
