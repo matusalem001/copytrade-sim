@@ -8484,3 +8484,6 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 20:25 UTC,primm,ACHAT,Spread: Colts (-9.5),Colts,0.298,0.35,5.2,0.5,28.5714,10.0,,
 2026-11-29 20:25 UTC,primm,ACHAT,Spread: Colts (-6.5),Colts,0.43,0.51,8.0,0.5,19.6078,10.0,,
 2026-11-29 20:25 UTC,primm,ACHAT,Spread: Colts (-7.5),Colts,0.3353,0.4,6.5,0.5,25.0,10.0,,
+2026-11-29 20:30 UTC,BreakTheBank,ACHAT,Heat vs. Cavaliers,Cavaliers,0.5,0.51,1.0,4.0,19.6078,10.0,,
+2026-11-29 20:30 UTC,BreakTheBank,ACHAT,Spread: Cavaliers (-2.5),Cavaliers,0.44,0.46,2.0,3.4,21.7391,10.0,,
+2026-11-29 20:30 UTC,primm,IGNORE,Saints vs. Bengals: O/U 50.5,Over,0.54,,,124.9,,,,vu trop tard
