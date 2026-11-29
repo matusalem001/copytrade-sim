@@ -8306,3 +8306,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 07:35 UTC,primm,REGLEMENT,Spread: Hawai'i (-4.5),Sacramento State,,0.57,,,17.5439,17.54,7.54,gagné
 2026-11-29 08:10 UTC,primm,ACHAT,Dolphins Team Total: O/U 10.5,Under,0.25,0.28,3.0,8.4,35.7143,10.0,,
 2026-11-29 09:20 UTC,primm,IGNORE,Sacramento State vs. Hawai'i: O/U 39.5,Over,0.58,,,211.6,,,,vu trop tard
+2026-11-29 09:25 UTC,primm,IGNORE,Sacramento State vs. Hawai'i: O/U 41.5,Over,0.44,,,213.8,,,,vu trop tard
