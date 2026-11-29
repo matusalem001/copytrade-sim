@@ -364,19 +364,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-11-29 16:00 UTC"
   },
-  "primm|43762143451417115515470643958061785961227150573607573618935721581598911201093": {
-   "date": "2026-11-29 16:00 UTC",
-   "trader": "primm",
-   "marche": "Patriots vs. Chargers: O/U 30.5",
-   "resultat": "Over",
-   "prix_trader": 0.68,
-   "retard_min": 5.1,
-   "token": "43762143451417115515470643958061785961227150573607573618935721581598911201093",
-   "prix_simule": 0.69,
-   "parts": 14.4928,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-29 16:00 UTC"
-  },
   "primm|34196013531365252881969528689997336131121150110288169981276168869750768879811": {
    "date": "2026-11-29 16:00 UTC",
    "trader": "primm",
@@ -1156,6 +1143,19 @@
    "parts": 66.6667,
    "montant": 10.0,
    "ouvert_le": "2026-11-29 23:10 UTC"
+  },
+  "BreakTheBank|106367877783314708317653955173742855379442960780353914799371079817569528671956": {
+   "date": "2026-11-29 23:20 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Counter-Strike: 100 Thieves vs PVISION (BO3) - PGL Major Singapore Stage 2",
+   "resultat": "PVISION",
+   "prix_trader": 0.51,
+   "retard_min": 4.8,
+   "token": "106367877783314708317653955173742855379442960780353914799371079817569528671956",
+   "prix_simule": 0.52,
+   "parts": 19.2308,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 23:20 UTC"
   }
  },
  "fermees": [
@@ -57155,6 +57155,23 @@
    "sortie": 1.0,
    "pnl": 0.989,
    "ferme_le": "2026-11-29 22:45 UTC",
+   "type": "gagné"
+  },
+  {
+   "date": "2026-11-29 16:00 UTC",
+   "trader": "primm",
+   "marche": "Patriots vs. Chargers: O/U 30.5",
+   "resultat": "Over",
+   "prix_trader": 0.68,
+   "retard_min": 5.1,
+   "token": "43762143451417115515470643958061785961227150573607573618935721581598911201093",
+   "prix_simule": 0.69,
+   "parts": 14.4928,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 16:00 UTC",
+   "sortie": 1.0,
+   "pnl": 4.4928,
+   "ferme_le": "2026-11-29 23:20 UTC",
    "type": "gagné"
   }
  ]

@@ -8659,3 +8659,6 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 23:10 UTC,primm,ACHAT,Spread: Seahawks (-13.5),Seahawks,0.49,0.52,3.0,3.0,19.2308,10.0,,
 2026-11-29 23:10 UTC,primm,ACHAT,Seahawks vs. 49ers: O/U 28.5,Under,0.15,0.15,0.0,2.7,66.6667,10.0,,
 2026-11-29 23:15 UTC,primm,IGNORE,Spread: Colts (-7.5),Colts,0.3353,,,170.5,,,,vu trop tard
+2026-11-29 23:20 UTC,BreakTheBank,ACHAT,Counter-Strike: 100 Thieves vs PVISION (BO3) - PGL Major Singapore Stage 2,PVISION,0.51,0.52,1.0,4.8,19.2308,10.0,,
+2026-11-29 23:20 UTC,primm,IGNORE,Spread: Texans (-1.5),Ravens,0.45,,,129.0,,,,vu trop tard
+2026-11-29 23:20 UTC,primm,REGLEMENT,Patriots vs. Chargers: O/U 30.5,Over,,0.69,,,14.4928,14.49,4.49,gagné
