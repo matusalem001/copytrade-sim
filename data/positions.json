@@ -337,6 +337,19 @@
    "parts": 35.7143,
    "montant": 10.0,
    "ouvert_le": "2026-11-29 08:10 UTC"
+  },
+  "BreakTheBank|113607117541541596297146754380457792838780011259137182226341557135903810259925": {
+   "date": "2026-11-29 14:00 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will AFC Bournemouth win on 2026-11-29?",
+   "resultat": "Yes",
+   "prix_trader": 0.39,
+   "retard_min": 3.0,
+   "token": "113607117541541596297146754380457792838780011259137182226341557135903810259925",
+   "prix_simule": 0.4,
+   "parts": 25.0,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 14:00 UTC"
   }
  },
  "fermees": [

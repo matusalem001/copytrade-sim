@@ -8309,3 +8309,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 09:25 UTC,primm,IGNORE,Sacramento State vs. Hawai'i: O/U 41.5,Over,0.44,,,213.8,,,,vu trop tard
 2026-11-29 13:05 UTC,primm,IGNORE,Spread: Houston (-3.5),Houston,0.36,,,465.8,,,,vu trop tard
 2026-11-29 13:05 UTC,primm,IGNORE,Spread: Baylor (-1.5),Baylor,0.39,,,452.5,,,,vu trop tard
+2026-11-29 14:00 UTC,BreakTheBank,ACHAT,Will AFC Bournemouth win on 2026-11-29?,Yes,0.39,0.4,1.0,3.0,25.0,10.0,,
