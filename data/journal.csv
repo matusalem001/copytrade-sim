@@ -8614,3 +8614,9 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 21:55 UTC,primm,REGLEMENT,Spread: Texans (-6.5),Ravens,,0.51,,,19.6078,19.61,9.61,gagné
 2026-11-29 21:55 UTC,BreakTheBank,REGLEMENT,Ravens vs. Texans,Ravens,,0.82,,,12.1951,0.0,-10.0,perdu
 2026-11-29 21:55 UTC,primm,REGLEMENT,Ravens vs. Texans,Texans,,0.66,,,15.1515,15.15,5.15,gagné
+2026-11-29 22:00 UTC,primm,IGNORE,Falcons vs. Vikings: O/U 42.5,Under,0.34,,,174.9,,,,vu trop tard
+2026-11-29 22:00 UTC,primm,ACHAT,Spread: Patriots (-7.5),Patriots,0.5,0.5,0.0,5.6,20.0,10.0,,
+2026-11-29 22:00 UTC,primm,ACHAT,Spread: Patriots (-9.5),Patriots,0.46,0.5,4.0,5.6,20.0,10.0,,
+2026-11-29 22:00 UTC,primm,ACHAT,Patriots vs. Chargers: O/U 48.5,Over,0.45,0.54,9.0,4.2,18.5185,10.0,,
+2026-11-29 22:00 UTC,primm,ACHAT,Patriots vs. Chargers: O/U 42.5,Over,0.7,0.78,8.0,1.5,12.8205,10.0,,
+2026-11-29 22:00 UTC,primm,ACHAT,Patriots vs. Chargers: O/U 54.5,Over,0.27,0.38,11.0,1.5,26.3158,10.0,,
