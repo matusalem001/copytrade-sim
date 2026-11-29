@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 04:50 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 04:55 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 376 | 607 | 359 | 180 | -54.53 $ | -1.5 % | 17 | +1.1 ¢ | 9 min |
-| primm | 2802 | 1231 | 2739 | 1347 | -396.09 $ | -1.4 % | 63 | +3.1 ¢ | 4 min |
+| primm | 2802 | 1232 | 2753 | 1360 | -251.93 $ | -0.9 % | 49 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -523.57 $ sur 31260 $ engagés (-1.7 %)**
+**Total réalisé : -379.41 $ sur 31400 $ engagés (-1.2 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,20 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 04:50 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Spread: Washington (-4.5) | Washington | 0.40 | 1.00 | +15.00 $ |
+| primm | Spread: Washington (-1.5) | Washington | 0.51 | 1.00 | +9.61 $ |
+| primm | Spread: Oregon (-1.5) | Washington | 0.47 | 1.00 | +11.28 $ |
+| primm | Spread: Oregon (-2.5) | Washington | 0.47 | 1.00 | +11.28 $ |
+| primm | Spread: Oregon (-3.5) | Washington | 0.58 | 1.00 | +7.24 $ |
+| primm | Washington vs. Oregon: O/U 49.5 | Under | 0.79 | 0.00 | -10.00 $ |
+| primm | Spread: Oregon (-4.5) | Washington | 0.38 | 1.00 | +16.32 $ |
+| primm | Spread: Oregon (-6.5) | Washington | 0.41 | 1.00 | +14.39 $ |
+| primm | Spread: Oregon (-13.5) | Washington | 0.59 | 1.00 | +6.95 $ |
+| primm | Spread: Oregon (-12.5) | Washington | 0.48 | 1.00 | +10.83 $ |
+| primm | Spread: Oregon (-7.5) | Washington | 0.40 | 1.00 | +15.00 $ |
+| primm | Spread: Oregon (-10.5) | Washington | 0.46 | 1.00 | +11.74 $ |
+| primm | Spread: Oregon (-9.5) | Washington | 0.43 | 1.00 | +13.26 $ |
+| primm | Spread: Oregon (-11.5) | Washington | 0.47 | 1.00 | +11.28 $ |
 | primm | Washington vs. Oregon | Oregon | 0.15 | 0.00 | -10.00 $ |
 | primm | Washington vs. Oregon: O/U 51.5 | Under | 0.66 | 0.00 | -10.00 $ |
 | primm | Spread: Oregon (-5.5) | Washington | 0.61 | 1.00 | +6.39 $ |
@@ -27,19 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 04:50 UTC** 
 | primm | Auburn vs. Alabama: O/U 63.5 | Over | 0.67 | 0.00 | -10.00 $ |
 | primm | Auburn vs. Alabama: O/U 57.5 | Over | 0.74 | 0.00 | -10.00 $ |
 | primm | Spread: Alabama (-3.5) | Auburn | 0.56 | 1.00 | +7.86 $ |
-| primm | Spread: Alabama (-1.5) | Auburn | 0.45 | 1.00 | +12.22 $ |
-| primm | Spread: Alabama (-5.5) | Auburn | 0.51 | 1.00 | +9.61 $ |
-| primm | Spread: Alabama (-2.5) | Auburn | 0.40 | 1.00 | +15.00 $ |
-| primm | Spread: Alabama (-10.5) | Auburn | 0.63 | 1.00 | +5.87 $ |
-| primm | Spread: Alabama (-6.5) | Auburn | 0.49 | 1.00 | +10.41 $ |
-| primm | Auburn vs. Alabama | Auburn | 0.18 | 1.00 | +45.56 $ |
-| primm | Auburn vs. Alabama: O/U 53.5 | Over | 0.47 | 0.00 | -10.00 $ |
-| primm | Auburn vs. Alabama: O/U 49.5 | Over | 0.56 | 1.00 | +7.86 $ |
-| primm | Spread: Alabama (-9.5) | Auburn | 0.39 | 1.00 | +15.64 $ |
-| primm | Spread: Alabama (-11.5) | Auburn | 0.45 | 1.00 | +12.22 $ |
-| primm | Spread: Alabama (-13.5) | Auburn | 0.47 | 1.00 | +11.28 $ |
-| primm | Pittsburgh vs. California | Pittsburgh | 0.47 | 0.00 | -10.00 $ |
-| primm | Spread: California (-1.5) | Pittsburgh | 0.52 | 0.00 | -10.00 $ |
-| primm | Spread: Pittsburgh (-2.5) | Pittsburgh | 0.40 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
