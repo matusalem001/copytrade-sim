@@ -689,19 +689,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-11-29 04:45 UTC"
   },
-  "primm|11487884681862688360320060049772705870311258603132087696405818850935230495300": {
-   "date": "2026-11-29 04:45 UTC",
-   "trader": "primm",
-   "marche": "Texas State vs. Utah State: O/U 48.5",
-   "resultat": "Over",
-   "prix_trader": 0.49,
-   "retard_min": 4.1,
-   "token": "11487884681862688360320060049772705870311258603132087696405818850935230495300",
-   "prix_simule": 0.5,
-   "parts": 20.0,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-29 04:45 UTC"
-  },
   "primm|43274371363039338403050030181335473415005257212125272501896791738012914989802": {
    "date": "2026-11-29 04:45 UTC",
    "trader": "primm",
@@ -54449,6 +54436,23 @@
    "sortie": 1.0,
    "pnl": 3.3333,
    "ferme_le": "2026-11-29 05:40 UTC",
+   "type": "gagné"
+  },
+  {
+   "date": "2026-11-29 04:45 UTC",
+   "trader": "primm",
+   "marche": "Texas State vs. Utah State: O/U 48.5",
+   "resultat": "Over",
+   "prix_trader": 0.49,
+   "retard_min": 4.1,
+   "token": "11487884681862688360320060049772705870311258603132087696405818850935230495300",
+   "prix_simule": 0.5,
+   "parts": 20.0,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 04:45 UTC",
+   "sortie": 1.0,
+   "pnl": 10.0,
+   "ferme_le": "2026-11-29 05:55 UTC",
    "type": "gagné"
   }
  ]

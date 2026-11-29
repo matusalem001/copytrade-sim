@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 05:50 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 05:55 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 376 | 607 | 359 | 180 | -54.53 $ | -1.5 % | 17 | +1.1 ¢ | 9 min |
-| primm | 2817 | 1249 | 2757 | 1361 | -278.60 $ | -1.0 % | 60 | +3.1 ¢ | 4 min |
+| primm | 2817 | 1249 | 2758 | 1362 | -268.60 $ | -1.0 % | 59 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -406.07 $ sur 31440 $ engagés (-1.3 %)**
+**Total réalisé : -396.07 $ sur 31450 $ engagés (-1.3 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 05:50 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Texas State vs. Utah State: O/U 48.5 | Over | 0.50 | 1.00 | +10.00 $ |
 | primm | Texas State vs. Utah State: O/U 42.5 | Over | 0.75 | 1.00 | +3.33 $ |
 | primm | Nevada vs. UNLV | Nevada | 0.38 | 0.00 | -10.00 $ |
 | primm | Spread: UNLV (-1.5) | Nevada | 0.39 | 0.00 | -10.00 $ |
@@ -40,6 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 05:50 UTC** 
 | primm | Washington vs. Oregon | Washington | 0.18 | 1.00 | +45.56 $ |
 | primm | Spread: Alabama (-7.5) | Auburn | 0.50 | 1.00 | +10.00 $ |
 | primm | Auburn vs. Alabama: O/U 75.5 | Over | 0.28 | 0.00 | -10.00 $ |
-| primm | Spread: Alabama (-4.5) | Auburn | 0.41 | 1.00 | +14.39 $ |
 
 Journal complet : `data/journal.csv`
