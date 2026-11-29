@@ -8509,3 +8509,21 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 21:05 UTC,BreakTheBank,ACHAT,Spread: Seahawks (-1.5),49ers,0.51,0.52,1.0,1.9,19.2308,10.0,,
 2026-11-29 21:10 UTC,primm,ACHAT,Ravens vs. Texans,Texans,0.55,0.66,11.0,3.3,15.1515,10.0,,
 2026-11-29 21:10 UTC,primm,REGLEMENT,Giants vs. Colts: O/U 60.5,Over,,0.43,,,23.2558,23.26,13.26,gagné
+2026-11-29 21:20 UTC,BreakTheBank,ACHAT,Seahawks vs. 49ers: O/U 40.5,Under,0.51,0.52,1.0,4.0,19.2308,10.0,,
+2026-11-29 21:20 UTC,primm,IGNORE,Giants vs. Colts: O/U 60.5,Over,0.73,,,122.3,,,,vu trop tard
+2026-11-29 21:20 UTC,primm,ACHAT,Patriots vs. Chargers,Chargers,0.34,0.34,0.0,0.7,29.4118,10.0,,
+2026-11-29 21:20 UTC,primm,REGLEMENT,Spread: Vikings (-6.5),Vikings,,0.5,,,20.0,20.0,10.0,gagné
+2026-11-29 21:20 UTC,primm,REGLEMENT,Spread: Vikings (-7.5),Vikings,,0.44,,,22.7273,22.73,12.73,gagné
+2026-11-29 21:20 UTC,primm,REGLEMENT,Falcons vs. Vikings: O/U 48.5,Under,,0.6,,,16.6667,16.67,6.67,gagné
+2026-11-29 21:20 UTC,primm,REGLEMENT,Falcons vs. Vikings: O/U 44.5,Under,,0.52,,,19.2308,19.23,9.23,gagné
+2026-11-29 21:20 UTC,primm,REGLEMENT,Falcons vs. Vikings: O/U 42.5,Under,,0.44,,,22.7273,22.73,12.73,gagné
+2026-11-29 21:20 UTC,primm,REGLEMENT,Falcons vs. Vikings,Falcons,,0.14,,,71.4286,0.0,-10.0,perdu
+2026-11-29 21:20 UTC,primm,REGLEMENT,Jets vs. Dolphins: O/U 26.5,Over,,0.58,,,17.2414,17.24,7.24,gagné
+2026-11-29 21:20 UTC,primm,REGLEMENT,Spread: Vikings (-14.5),Falcons,,0.76,,,13.1579,13.16,3.16,gagné
+2026-11-29 21:20 UTC,primm,REGLEMENT,Spread: Vikings (-5.5),Falcons,,0.51,,,19.6078,0.0,-10.0,perdu
+2026-11-29 21:20 UTC,primm,REGLEMENT,Spread: Vikings (-1.5),Falcons,,0.36,,,27.7778,0.0,-10.0,perdu
+2026-11-29 21:20 UTC,primm,REGLEMENT,Spread: Falcons (-1.5),Vikings,,0.63,,,15.873,15.87,5.87,gagné
+2026-11-29 21:20 UTC,primm,REGLEMENT,Spread: Vikings (-1.5),Vikings,,0.57,,,17.5439,17.54,7.54,gagné
+2026-11-29 21:20 UTC,primm,REGLEMENT,Spread: Vikings (-2.5),Vikings,,0.55,,,18.1818,18.18,8.18,gagné
+2026-11-29 21:20 UTC,primm,REGLEMENT,Spread: Vikings (-5.5),Vikings,,0.92,,,10.8696,10.87,0.87,gagné
+2026-11-29 21:20 UTC,primm,REGLEMENT,Spread: Vikings (-13.5),Vikings,,0.56,,,17.8571,17.86,7.86,gagné
