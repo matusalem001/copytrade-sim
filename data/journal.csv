@@ -8006,3 +8006,6 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 01:45 UTC,primm,ACHAT,Pittsburgh vs. California: O/U 39.5,Over,0.45,0.44,-1.0,3.8,22.7273,10.0,,
 2026-11-29 01:50 UTC,primm,ACHAT,Spread: Alabama (-3.5),Auburn,0.51,0.56,5.0,2.9,17.8571,10.0,,
 2026-11-29 01:50 UTC,primm,ACHAT,Spread: Oklahoma State (-10.5),Kansas,0.56,0.58,2.0,1.9,17.2414,10.0,,
+2026-11-29 01:55 UTC,primm,ACHAT,Spread: Washington (-1.5),Washington,0.47,0.51,4.0,3.5,19.6078,10.0,,
+2026-11-29 01:55 UTC,primm,ACHAT,Spread: Washington (-4.5),Washington,0.34,0.4,6.0,3.5,25.0,10.0,,
+2026-11-29 01:55 UTC,primm,ACHAT,Washington vs. Oregon: O/U 41.5,Under,0.36,0.34,-2.0,2.7,29.4118,10.0,,
