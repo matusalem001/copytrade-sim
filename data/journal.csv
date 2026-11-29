@@ -8116,3 +8116,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 04:05 UTC,primm,ACHAT,Spread: Fresno State (-3.5),Oregon State,0.58,0.58,0.0,1.7,17.2414,10.0,,
 2026-11-29 04:10 UTC,primm,ACHAT,Spread: Fresno State (-5.5),Oregon State,0.57,0.66,9.0,3.8,15.1515,10.0,,
 2026-11-29 04:10 UTC,primm,ACHAT,Oregon State vs. Fresno State: O/U 50.5,Over,0.6,0.58,-2.0,2.1,17.2414,10.0,,
+2026-11-29 04:15 UTC,primm,IGNORE,Tennessee vs. Vanderbilt: O/U 39.5,Under,0.52,,,133.0,,,,vu trop tard
