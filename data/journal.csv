@@ -8053,3 +8053,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 03:10 UTC,primm,REGLEMENT,Purdue vs. Indiana: O/U 37.5,Over,,0.65,,,15.3846,15.38,5.38,gagné
 2026-11-29 03:20 UTC,primm,ACHAT,Pittsburgh vs. California,Pittsburgh,0.45,0.47,2.0,4.3,21.2766,10.0,,
 2026-11-29 03:20 UTC,primm,ACHAT,Pittsburgh vs. California: O/U 47.5,Over,0.38,0.4,2.0,1.4,25.0,10.0,,
+2026-11-29 03:30 UTC,primm,ACHAT,Baylor vs. Houston: O/U 57.5,Over,0.5899,0.73,14.0,5.5,13.6986,10.0,,
+2026-11-29 03:30 UTC,primm,REGLEMENT,Purdue vs. Indiana: O/U 43.5,Over,,0.44,,,22.7273,22.73,12.73,gagné

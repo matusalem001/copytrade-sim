@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 03:25 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 03:30 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 376 | 607 | 359 | 180 | -54.53 $ | -1.5 % | 17 | +1.1 ¢ | 9 min |
-| primm | 2771 | 1212 | 2671 | 1316 | -404.18 $ | -1.5 % | 100 | +3.1 ¢ | 4 min |
+| primm | 2772 | 1212 | 2672 | 1317 | -391.46 $ | -1.5 % | 100 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -531.66 $ sur 30580 $ engagés (-1.7 %)**
+**Total réalisé : -518.93 $ sur 30590 $ engagés (-1.7 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 03:25 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Purdue vs. Indiana: O/U 43.5 | Over | 0.44 | 1.00 | +12.73 $ |
 | primm | Purdue vs. Indiana: O/U 37.5 | Over | 0.65 | 1.00 | +5.38 $ |
 | primm | Spread: Boise State (-21.5) | Colorado State | 0.64 | 1.00 | +5.62 $ |
 | primm | Spread: Boise State (-23.5) | Colorado State | 0.68 | 1.00 | +4.71 $ |
@@ -40,6 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 03:25 UTC** 
 | primm | Spread: Rutgers (-6.5) | Michigan State | 0.44 | 1.00 | +12.73 $ |
 | primm | Spread: Rutgers (-7.5) | Michigan State | 0.67 | 1.00 | +4.93 $ |
 | primm | Spread: Michigan State (-1.5) | Michigan State | 0.48 | 1.00 | +10.83 $ |
-| primm | Spread: Rutgers (-4.5) | Michigan State | 0.68 | 1.00 | +4.71 $ |
 
 Journal complet : `data/journal.csv`
