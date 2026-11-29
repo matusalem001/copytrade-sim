@@ -8668,3 +8668,6 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 23:30 UTC,primm,ACHAT,Spread: Seahawks (-7.5),49ers,0.31,0.37,6.0,0.6,27.027,10.0,,
 2026-11-29 23:30 UTC,BreakTheBank,REGLEMENT,Heat vs. Cavaliers,Cavaliers,,0.51,,,19.6078,0.0,-10.0,perdu
 2026-11-29 23:30 UTC,BreakTheBank,REGLEMENT,Spread: Cavaliers (-2.5),Cavaliers,,0.46,,,21.7391,0.0,-10.0,perdu
+2026-11-29 23:35 UTC,primm,ACHAT,Spread: Seahawks (-10.5),49ers,0.53,0.61,8.0,2.8,16.3934,10.0,,
+2026-11-29 23:35 UTC,primm,ACHAT,Spread: Seahawks (-9.5),49ers,0.46,0.52,6.0,2.8,19.2308,10.0,,
+2026-11-29 23:35 UTC,primm,ACHAT,Spread: Commanders (-9.5),Commanders,0.26,0.24,-2.0,2.6,41.6667,10.0,,
