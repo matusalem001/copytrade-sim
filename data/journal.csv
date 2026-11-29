@@ -8028,3 +8028,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 02:45 UTC,primm,ACHAT,Pittsburgh vs. California: O/U 45.5,Over,0.54,0.55,1.0,4.3,18.1818,10.0,,
 2026-11-29 02:45 UTC,primm,REGLEMENT,Boise State vs. Colorado State: O/U 76.5,Over,,0.51,,,19.6078,19.61,9.61,gagné
 2026-11-29 02:45 UTC,primm,REGLEMENT,Kansas vs. Oklahoma State: O/U 67.5,Under,,0.56,,,17.8571,0.0,-10.0,perdu
+2026-11-29 02:50 UTC,primm,ACHAT,Spread: Oregon (-5.5),Washington,0.51,0.61,10.0,4.7,16.3934,10.0,,
+2026-11-29 02:50 UTC,primm,ACHAT,Washington vs. Oregon: O/U 51.5,Under,0.6,0.66,6.0,3.6,15.1515,10.0,,
