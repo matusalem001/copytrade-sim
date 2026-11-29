@@ -8009,3 +8009,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 01:55 UTC,primm,ACHAT,Spread: Washington (-1.5),Washington,0.47,0.51,4.0,3.5,19.6078,10.0,,
 2026-11-29 01:55 UTC,primm,ACHAT,Spread: Washington (-4.5),Washington,0.34,0.4,6.0,3.5,25.0,10.0,,
 2026-11-29 01:55 UTC,primm,ACHAT,Washington vs. Oregon: O/U 41.5,Under,0.36,0.34,-2.0,2.7,29.4118,10.0,,
+2026-11-29 02:00 UTC,primm,ACHAT,Auburn vs. Alabama: O/U 57.5,Over,0.74,0.74,0.0,2.8,13.5135,10.0,,
