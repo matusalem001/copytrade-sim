@@ -8316,3 +8316,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 14:40 UTC,primm,ACHAT,Spread: Giants (-2.5),Colts,0.37,0.38,1.0,6.5,26.3158,10.0,,
 2026-11-29 14:45 UTC,primm,IGNORE,Baylor vs. Houston,Houston,0.53,,,552.6,,,,vu trop tard
 2026-11-29 15:15 UTC,primm,IGNORE,Spread: Hawai'i (-1.5),Sacramento State,0.48,,,619.1,,,,vu trop tard
+2026-11-29 15:20 UTC,primm,ACHAT,Spread: Colts (-1.5),Colts,0.29,0.3,1.0,7.5,33.3333,10.0,,
