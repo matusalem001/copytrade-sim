@@ -8648,3 +8648,6 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 22:45 UTC,primm,ACHAT,Spread: Seahawks (-16.5),Seahawks,0.36,0.63,27.0,3.7,15.873,10.0,,
 2026-11-29 22:45 UTC,primm,ACHAT,Commanders vs. Cardinals: O/U 34.5,Over,0.51,0.51,0.0,2.7,19.6078,10.0,,
 2026-11-29 22:45 UTC,primm,REGLEMENT,Patriots vs. Chargers: O/U 24.5,Over,,0.91,,,10.989,10.99,0.99,gagné
+2026-11-29 22:50 UTC,BreakTheBank,ACHAT,Spread: Trail Blazers (-13.5),Pelicans,0.55,0.56,1.0,2.8,17.8571,10.0,,
+2026-11-29 22:50 UTC,primm,ACHAT,Spread: Commanders (-4.5),Commanders,0.47,0.48,1.0,2.4,20.8333,10.0,,
+2026-11-29 22:50 UTC,primm,ACHAT,Seahawks vs. 49ers: O/U 34.5,Under,0.37,0.38,1.0,0.7,26.3158,10.0,,
