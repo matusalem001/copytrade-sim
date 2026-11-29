@@ -8427,3 +8427,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 19:00 UTC,primm,ACHAT,Giants vs. Colts: O/U 60.5,Over,0.42,0.43,1.0,1.0,23.2558,10.0,,
 2026-11-29 19:00 UTC,primm,ACHAT,Giants vs. Colts,Giants,0.84,0.85,1.0,1.0,11.7647,10.0,,
 2026-11-29 19:05 UTC,primm,IGNORE,Spread: Bengals (-9.5),Saints,0.52,,,40.0,,,,vu trop tard
+2026-11-29 19:10 UTC,primm,IGNORE,Spread: Vikings (-6.5),Falcons,0.34,0.27,-7.0,6.1,,,,prix a trop chuté (match sans doute joué)
+2026-11-29 19:10 UTC,primm,ACHAT,Dolphins Team Total: O/U 10.5,Over,0.48,0.55,7.0,4.7,18.1818,10.0,,
