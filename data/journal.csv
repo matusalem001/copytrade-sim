@@ -8254,3 +8254,6 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 06:30 UTC,primm,REGLEMENT,Baylor vs. Houston,Houston,,0.6,,,16.6667,16.67,6.67,gagné
 2026-11-29 06:30 UTC,primm,REGLEMENT,Spread: Houston (-3.5),Houston,,0.38,,,26.3158,0.0,-10.0,perdu
 2026-11-29 06:35 UTC,primm,IGNORE,Baylor vs. Houston: O/U 47.5,Over,0.66,,,95.8,,,,vu trop tard
+2026-11-29 06:45 UTC,primm,IGNORE,Baylor vs. Houston,Houston,0.53,,,72.6,,,,vu trop tard
+2026-11-29 06:45 UTC,primm,IGNORE,Spread: Sacramento State (-2.5),Sacramento State,0.3832,0.33,-5.3,3.6,,,,prix a trop chuté (match sans doute joué)
+2026-11-29 06:45 UTC,primm,IGNORE,Spread: Sacramento State (-3.5),Sacramento State,0.31,0.17,-14.0,3.6,,,,prix a trop chuté (match sans doute joué)
