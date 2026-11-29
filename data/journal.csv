@@ -8457,3 +8457,16 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 19:50 UTC,BreakTheBank,ACHAT,Ravens vs. Texans,Ravens,0.61,0.82,21.0,6.7,12.1951,10.0,,
 2026-11-29 19:50 UTC,primm,IGNORE,Spread: Bengals (-9.5),Saints,0.57,,,83.6,,,,vu trop tard
 2026-11-29 19:55 UTC,primm,ACHAT,Spread: Vikings (-1.5),Falcons,0.35,0.36,1.0,2.7,27.7778,10.0,,
+2026-11-29 20:00 UTC,BreakTheBank,ACHAT,Will Javokhir Sindarov win the 2026 World Chess Championship?,No,0.11,0.12,1.0,6.2,83.3333,10.0,,
+2026-11-29 20:00 UTC,BreakTheBank,ACHAT,Spread: Lakers (-4.5),Grizzlies,0.49,0.5,1.0,4.9,20.0,10.0,,
+2026-11-29 20:00 UTC,BreakTheBank,ACHAT,Spread: Lakers (-3.5),Grizzlies,0.45,0.46,1.0,4.6,21.7391,10.0,,
+2026-11-29 20:00 UTC,primm,IGNORE,Spread: Colts (-6.5),Colts,0.36,0.16,-20.0,6.6,,,,prix a trop chuté (match sans doute joué)
+2026-11-29 20:00 UTC,primm,IGNORE,Spread: Colts (-7.5),Colts,0.291,0.106,-18.5,6.6,,,,prix a trop chuté (match sans doute joué)
+2026-11-29 20:00 UTC,primm,IGNORE,Spread: Colts (-5.5),Colts,0.42,0.21,-21.0,6.6,,,,prix a trop chuté (match sans doute joué)
+2026-11-29 20:00 UTC,primm,IGNORE,Spread: Colts (-4.5),Colts,0.46,0.22,-24.0,6.6,,,,prix a trop chuté (match sans doute joué)
+2026-11-29 20:00 UTC,primm,IGNORE,Spread: Colts (-6.5),Colts,0.35,0.16,-19.0,5.6,,,,prix a trop chuté (match sans doute joué)
+2026-11-29 20:00 UTC,primm,IGNORE,Spread: Colts (-5.5),Colts,0.42,0.21,-21.0,5.7,,,,prix a trop chuté (match sans doute joué)
+2026-11-29 20:00 UTC,primm,IGNORE,Spread: Colts (-4.5),Colts,0.45,0.22,-23.0,5.7,,,,prix a trop chuté (match sans doute joué)
+2026-11-29 20:00 UTC,primm,ACHAT,Spread: Falcons (-1.5),Vikings,0.59,0.63,4.0,3.3,15.873,10.0,,
+2026-11-29 20:00 UTC,primm,ACHAT,Spread: Vikings (-1.5),Vikings,0.51,0.57,6.0,3.2,17.5439,10.0,,
+2026-11-29 20:00 UTC,primm,ACHAT,Spread: Vikings (-2.5),Vikings,0.5,0.55,5.0,3.2,18.1818,10.0,,
