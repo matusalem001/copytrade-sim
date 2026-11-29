@@ -1429,6 +1429,19 @@
    "parts": 18.1818,
    "montant": 10.0,
    "ouvert_le": "2026-11-29 20:00 UTC"
+  },
+  "BreakTheBank|60641349867183720267298466904491976961088431345702496356832647471116677990012": {
+   "date": "2026-11-29 20:05 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Spurs (-4.5)",
+   "resultat": "Spurs",
+   "prix_trader": 0.47,
+   "retard_min": 8.0,
+   "token": "60641349867183720267298466904491976961088431345702496356832647471116677990012",
+   "prix_simule": 0.48,
+   "parts": 20.8333,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 20:05 UTC"
   }
  },
  "fermees": [
