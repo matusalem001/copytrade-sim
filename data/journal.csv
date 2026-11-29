@@ -8344,3 +8344,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 16:25 UTC,primm,IGNORE,Spread: Hawai'i (-1.5),Sacramento State,0.39,,,637.9,,,,vu trop tard
 2026-11-29 16:25 UTC,BreakTheBank,REGLEMENT,Will AFC Bournemouth win on 2026-11-29?,Yes,,0.4,,,25.0,25.0,15.0,gagné
 2026-11-29 16:40 UTC,primm,IGNORE,Spread: Hawai'i (-1.5),Sacramento State,0.39,,,664.2,,,,vu trop tard
+2026-11-29 16:45 UTC,primm,ACHAT,Spread: Texans (-2.5),Ravens,0.33,0.34,1.0,5.1,29.4118,10.0,,
