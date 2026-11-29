@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 20:45 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 20:51 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 393 | 627 | 362 | 181 | -59.53 $ | -1.6 % | 31 | +1.2 ¢ | 9 min |
-| primm | 2911 | 1326 | 2822 | 1396 | -262.09 $ | -0.9 % | 89 | +3.1 ¢ | 4 min |
+| BreakTheBank | 394 | 627 | 362 | 181 | -59.53 $ | -1.6 % | 32 | +1.2 ¢ | 9 min |
+| primm | 2911 | 1326 | 2823 | 1397 | -256.21 $ | -0.9 % | 88 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -394.56 $ sur 32120 $ engagés (-1.2 %)**
+**Total réalisé : -388.69 $ sur 32130 $ engagés (-1.2 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 20:45 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Giants vs. Colts: O/U 48.5 | Over | 0.63 | 1.00 | +5.87 $ |
 | primm | Giants vs. Colts: O/U 44.5 | Under | 0.49 | 0.00 | -10.00 $ |
 | BreakTheBank | Titans vs. Jaguars: O/U 48.5 | Under | 0.56 | 0.00 | -10.00 $ |
 | primm | Ravens Team Total: O/U 20.5 | Over | 0.49 | 1.00 | +10.41 $ |
@@ -40,6 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 20:45 UTC** 
 | primm | Spread: Utah State (-9.5) | Texas State | 0.40 | 1.00 | +15.00 $ |
 | primm | Spread: Oregon State (-5.5) | Fresno State | 0.30 | 0.00 | -10.00 $ |
 | primm | Spread: Oregon State (-6.5) | Fresno State | 0.32 | 0.00 | -10.00 $ |
-| primm | Oregon State vs. Fresno State: O/U 62.5 | Over | 0.35 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`

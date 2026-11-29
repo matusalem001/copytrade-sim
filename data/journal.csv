@@ -8498,3 +8498,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 20:40 UTC,BreakTheBank,REGLEMENT,Titans vs. Jaguars: O/U 48.5,Under,,0.56,,,17.8571,0.0,-10.0,perdu
 2026-11-29 20:45 UTC,BreakTheBank,IGNORE,Titans vs. Jaguars: O/U 46.5,Under,0.48,,,168.5,,,,vu trop tard
 2026-11-29 20:45 UTC,primm,REGLEMENT,Giants vs. Colts: O/U 44.5,Under,,0.49,,,20.4082,0.0,-10.0,perdu
+2026-11-29 20:50 UTC,BreakTheBank,ACHAT,Spread: Spurs (-3.5),Spurs,0.5,0.51,1.0,1.2,19.6078,10.0,,
+2026-11-29 20:50 UTC,primm,REGLEMENT,Giants vs. Colts: O/U 48.5,Over,,0.63,,,15.873,15.87,5.87,gagné
