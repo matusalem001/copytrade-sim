@@ -8223,3 +8223,7 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 05:40 UTC,primm,ACHAT,Texas State vs. Utah State: O/U 60.5,Under,0.357,0.48,12.3,3.9,20.8333,10.0,,
 2026-11-29 05:40 UTC,primm,REGLEMENT,Texas State vs. Utah State: O/U 42.5,Over,,0.75,,,13.3333,13.33,3.33,gagné
 2026-11-29 05:55 UTC,primm,REGLEMENT,Texas State vs. Utah State: O/U 48.5,Over,,0.5,,,20.0,20.0,10.0,gagné
+2026-11-29 06:00 UTC,primm,ACHAT,Spread: Utah State (-9.5),Texas State,0.4,0.4,0.0,5.4,25.0,10.0,,
+2026-11-29 06:00 UTC,primm,IGNORE,Texas State vs. Utah State: O/U 66.5,Over,0.739,0.957,,5.4,,,,prix trop haut
+2026-11-29 06:00 UTC,primm,ACHAT,Spread: Houston (-1.5),Baylor,0.4883,0.44,-4.8,1.8,22.7273,10.0,,
+2026-11-29 06:00 UTC,primm,REGLEMENT,Texas State vs. Utah State: O/U 52.5,Under,,0.49,,,20.4082,0.0,-10.0,perdu
