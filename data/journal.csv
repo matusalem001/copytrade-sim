@@ -8283,3 +8283,7 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 07:00 UTC,primm,ACHAT,Giants vs. Colts,Colts,0.31,0.31,0.0,6.6,32.2581,10.0,,
 2026-11-29 07:00 UTC,primm,ACHAT,Ravens vs. Texans: O/U 48.5,Over,0.47,0.47,0.0,0.5,21.2766,10.0,,
 2026-11-29 07:00 UTC,primm,ACHAT,Ravens Team Total: O/U 20.5,Over,0.48,0.49,1.0,0.5,20.4082,10.0,,
+2026-11-29 07:10 UTC,primm,ACHAT,Ravens vs. Texans,Ravens,0.27,0.28,1.0,4.7,35.7143,10.0,,
+2026-11-29 07:10 UTC,primm,ACHAT,Spread: Jets (-6.5),Jets,0.48,0.49,1.0,4.3,20.4082,10.0,,
+2026-11-29 07:10 UTC,primm,ACHAT,Spread: Jets (-7.5),Jets,0.41,0.42,1.0,4.3,23.8095,10.0,,
+2026-11-29 07:10 UTC,primm,ACHAT,Spread: Jets (-10.5),Jets,0.33,0.34,1.0,4.3,29.4118,10.0,,
