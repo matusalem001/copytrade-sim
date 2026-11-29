@@ -8381,3 +8381,11 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 17:55 UTC,BreakTheBank,ACHAT,Titans vs. Jaguars: O/U 48.5,Under,0.55,0.56,1.0,2.9,17.8571,10.0,,
 2026-11-29 18:10 UTC,primm,ACHAT,Falcons vs. Vikings: O/U 48.5,Under,0.53,0.6,7.0,3.3,16.6667,10.0,,
 2026-11-29 18:10 UTC,primm,ACHAT,Spread: Colts (-3.5),Colts,0.42,0.43,1.0,1.2,23.2558,10.0,,
+2026-11-29 18:15 UTC,primm,IGNORE,Sacramento State vs. Hawai'i: O/U 39.5,Over,0.57,,,760.9,,,,vu trop tard
+2026-11-29 18:15 UTC,primm,ACHAT,Falcons vs. Vikings: O/U 44.5,Under,0.45,0.52,7.0,4.3,19.2308,10.0,,
+2026-11-29 18:15 UTC,primm,ACHAT,Falcons vs. Vikings: O/U 42.5,Under,0.37,0.44,7.0,4.3,22.7273,10.0,,
+2026-11-29 18:15 UTC,primm,ACHAT,Spread: Colts (-2.5),Colts,0.5,0.45,-5.0,3.9,22.2222,10.0,,
+2026-11-29 18:15 UTC,primm,IGNORE,Spread: Colts (-5.5),Colts,0.38,0.32,-6.0,3.6,,,,prix a trop chuté (match sans doute joué)
+2026-11-29 18:15 UTC,primm,ACHAT,Ravens vs. Texans: O/U 54.5,Over,0.32,0.33,1.0,3.2,30.303,10.0,,
+2026-11-29 18:15 UTC,primm,ACHAT,Spread: Jets (-6.5),Dolphins,0.51,0.48,-3.0,3.0,20.8333,10.0,,
+2026-11-29 18:15 UTC,primm,ACHAT,Spread: Jaguars (-9.5),Titans,0.51,0.57,6.0,2.1,17.5439,10.0,,
