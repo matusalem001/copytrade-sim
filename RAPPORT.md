@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 00:15 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 00:20 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 376 | 607 | 359 | 180 | -54.53 $ | -1.5 % | 17 | +1.1 ¢ | 9 min |
-| primm | 2702 | 1202 | 2605 | 1277 | -496.03 $ | -1.9 % | 97 | +3.1 ¢ | 4 min |
+| primm | 2702 | 1202 | 2611 | 1279 | -512.89 $ | -2.0 % | 91 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -623.50 $ sur 29920 $ engagés (-2.1 %)**
+**Total réalisé : -640.37 $ sur 29980 $ engagés (-2.1 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,12 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 00:15 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | SMU vs. Stanford: O/U 63.5 | Over | 0.49 | 1.00 | +10.41 $ |
+| primm | Spread: BYU (-23.5) | Cincinnati | 0.59 | 0.00 | -10.00 $ |
+| primm | Spread: BYU (-24.5) | Cincinnati | 0.61 | 0.00 | -10.00 $ |
+| primm | Spread: SMU (-7.5) | Stanford | 0.44 | 1.00 | +12.73 $ |
+| primm | Michigan State vs. Rutgers: O/U 37.5 | Under | 0.54 | 0.00 | -10.00 $ |
+| primm | Spread: Maryland (-14.5) | Maryland | 0.45 | 0.00 | -10.00 $ |
 | primm | Duke vs. Wake Forest: O/U 47.5 | Under | 0.59 | 1.00 | +6.95 $ |
 | primm | Spread: Wake Forest (-30.5) | Duke | 0.72 | 1.00 | +3.93 $ |
 | primm | Spread: Wake Forest (-27.5) | Duke | 0.67 | 1.00 | +4.99 $ |
@@ -35,11 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 00:15 UTC** 
 | primm | Spread: Penn State (-6.5) | Maryland | 0.62 | 1.00 | +6.13 $ |
 | primm | Spread: Penn State (-4.5) | Maryland | 0.57 | 1.00 | +7.54 $ |
 | primm | Penn State vs. Maryland | Maryland | 0.37 | 0.00 | -10.00 $ |
-| primm | USC vs. UCLA | UCLA | 0.33 | 0.00 | -10.00 $ |
-| primm | Cincinnati vs. BYU: O/U 55.5 | Under | 0.54 | 1.00 | +8.52 $ |
-| primm | Cincinnati vs. BYU: O/U 53.5 | Under | 0.48 | 1.00 | +10.83 $ |
-| primm | Spread: South Carolina (-5.5) | South Carolina | 0.16 | 0.00 | -10.00 $ |
-| primm | Spread: South Carolina (-4.5) | South Carolina | 0.29 | 0.00 | -10.00 $ |
-| primm | Duke vs. Wake Forest: O/U 53.5 | Under | 0.79 | 1.00 | +2.66 $ |
 
 Journal complet : `data/journal.csv`
