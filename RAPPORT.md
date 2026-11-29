@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 00:45 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 00:50 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 376 | 607 | 359 | 180 | -54.53 $ | -1.5 % | 17 | +1.1 ¢ | 9 min |
-| primm | 2708 | 1205 | 2639 | 1298 | -406.66 $ | -1.5 % | 69 | +3.1 ¢ | 4 min |
+| primm | 2714 | 1205 | 2640 | 1298 | -416.66 $ | -1.6 % | 74 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -534.13 $ sur 30260 $ engagés (-1.8 %)**
+**Total réalisé : -544.13 $ sur 30270 $ engagés (-1.8 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 00:45 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Michigan State vs. Rutgers: O/U 43.5 | Under | 0.73 | 0.00 | -10.00 $ |
 | primm | Oklahoma vs. Missouri: O/U 61.5 | Over | 0.67 | 1.00 | +4.93 $ |
 | primm | Spread: North Texas (-13.5) | UAB | 0.57 | 0.00 | -10.00 $ |
 | primm | Spread: North Texas (-7.5) | UAB | 0.44 | 0.00 | -10.00 $ |
@@ -40,6 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 00:45 UTC** 
 | primm | Spread: SMU (-3.5) | Stanford | 0.57 | 1.00 | +7.54 $ |
 | primm | Spread: SMU (-4.5) | Stanford | 0.59 | 1.00 | +6.95 $ |
 | primm | SMU vs. Stanford: O/U 63.5 | Under | 0.49 | 0.00 | -10.00 $ |
-| primm | SMU vs. Stanford: O/U 67.5 | Under | 0.60 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
