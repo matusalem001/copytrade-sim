@@ -8671,3 +8671,10 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 23:35 UTC,primm,ACHAT,Spread: Seahawks (-10.5),49ers,0.53,0.61,8.0,2.8,16.3934,10.0,,
 2026-11-29 23:35 UTC,primm,ACHAT,Spread: Seahawks (-9.5),49ers,0.46,0.52,6.0,2.8,19.2308,10.0,,
 2026-11-29 23:35 UTC,primm,ACHAT,Spread: Commanders (-9.5),Commanders,0.26,0.24,-2.0,2.6,41.6667,10.0,,
+2026-11-29 23:40 UTC,BreakTheBank,REGLEMENT,Spread: Lakers (-4.5),Grizzlies,,0.5,,,20.0,0.0,-10.0,perdu
+2026-11-29 23:40 UTC,BreakTheBank,REGLEMENT,Spread: Lakers (-3.5),Grizzlies,,0.46,,,21.7391,0.0,-10.0,perdu
+2026-11-29 23:40 UTC,BreakTheBank,REGLEMENT,Lakers vs. Grizzlies,Grizzlies,,0.36,,,27.7778,0.0,-10.0,perdu
+2026-11-29 23:40 UTC,BreakTheBank,REGLEMENT,Spread: Lakers (-5.5),Grizzlies,,0.53,,,18.8679,0.0,-10.0,perdu
+2026-11-29 23:40 UTC,primm,REGLEMENT,Patriots vs. Chargers: O/U 38.5,Over,,0.46,,,21.7391,21.74,11.74,gagné
+2026-11-29 23:40 UTC,primm,REGLEMENT,Patriots vs. Chargers: O/U 40.5,Over,,0.4,,,25.0,25.0,15.0,gagné
+2026-11-29 23:40 UTC,primm,REGLEMENT,Patriots vs. Chargers: O/U 42.5,Over,,0.78,,,12.8205,12.82,2.82,gagné
