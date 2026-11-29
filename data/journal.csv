@@ -7930,3 +7930,23 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 00:30 UTC,primm,ACHAT,Spread: Indiana (-17.5),Purdue,0.42,0.44,2.0,6.9,22.7273,10.0,,
 2026-11-29 00:30 UTC,primm,IGNORE,Oklahoma vs. Missouri: O/U 67.5,Under,0.45,0.97,,6.1,,,,prix trop haut
 2026-11-29 00:30 UTC,primm,ACHAT,Spread: Boise State (-14.5),Colorado State,0.44,0.43,-1.0,4.7,23.2558,10.0,,
+2026-11-29 00:35 UTC,primm,IGNORE,Spread: Wake Forest (-21.5),Duke,0.5,,,116.2,,,,vu trop tard
+2026-11-29 00:35 UTC,primm,IGNORE,Spread: BYU (-21.5),Cincinnati,0.69,,,102.9,,,,vu trop tard
+2026-11-29 00:35 UTC,primm,REGLEMENT,Spread: North Texas (-3.5),North Texas,,0.43,,,23.2558,23.26,13.26,gagné
+2026-11-29 00:35 UTC,primm,REGLEMENT,Spread: North Texas (-2.5),North Texas,,0.53,,,18.8679,18.87,8.87,gagné
+2026-11-29 00:35 UTC,primm,REGLEMENT,Spread: North Texas (-1.5),North Texas,,0.55,,,18.1818,18.18,8.18,gagné
+2026-11-29 00:35 UTC,primm,REGLEMENT,Spread: UAB (-1.5),North Texas,,0.6,,,16.6667,16.67,6.67,gagné
+2026-11-29 00:35 UTC,primm,REGLEMENT,Spread: North Texas (-5.5),North Texas,,0.42,,,23.8095,23.81,13.81,gagné
+2026-11-29 00:35 UTC,primm,REGLEMENT,UAB vs. North Texas,North Texas,,0.57,,,17.5439,17.54,7.54,gagné
+2026-11-29 00:35 UTC,primm,REGLEMENT,Spread: North Texas (-4.5),North Texas,,0.44,,,22.7273,22.73,12.73,gagné
+2026-11-29 00:35 UTC,primm,REGLEMENT,Spread: North Texas (-6.5),North Texas,,0.4,,,25.0,25.0,15.0,gagné
+2026-11-29 00:35 UTC,primm,REGLEMENT,UAB vs. North Texas: O/U 43.5,Under,,0.58,,,17.2414,17.24,7.24,gagné
+2026-11-29 00:35 UTC,primm,REGLEMENT,Spread: North Texas (-2.5),UAB,,0.51,,,19.6078,0.0,-10.0,perdu
+2026-11-29 00:35 UTC,primm,REGLEMENT,UAB vs. North Texas: O/U 37.5,Under,,0.56,,,17.8571,17.86,7.86,gagné
+2026-11-29 00:35 UTC,primm,REGLEMENT,Spread: North Texas (-5.5),UAB,,0.44,,,22.7273,0.0,-10.0,perdu
+2026-11-29 00:35 UTC,primm,REGLEMENT,Spread: North Texas (-10.5),UAB,,0.55,,,18.1818,0.0,-10.0,perdu
+2026-11-29 00:35 UTC,primm,REGLEMENT,Spread: North Texas (-6.5),UAB,,0.37,,,27.027,0.0,-10.0,perdu
+2026-11-29 00:35 UTC,primm,REGLEMENT,UAB vs. North Texas,UAB,,0.17,,,58.8235,0.0,-10.0,perdu
+2026-11-29 00:35 UTC,primm,REGLEMENT,Spread: North Texas (-7.5),UAB,,0.44,,,22.7273,0.0,-10.0,perdu
+2026-11-29 00:35 UTC,primm,REGLEMENT,Spread: North Texas (-13.5),UAB,,0.57,,,17.5439,0.0,-10.0,perdu
+2026-11-29 00:35 UTC,primm,REGLEMENT,Oklahoma vs. Missouri: O/U 61.5,Over,,0.67,,,14.9254,14.93,4.93,gagné
