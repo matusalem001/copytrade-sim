@@ -8070,3 +8070,30 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 03:45 UTC,primm,REGLEMENT,Spread: Indiana (-13.5),Purdue,,0.47,,,21.2766,0.0,-10.0,perdu
 2026-11-29 03:45 UTC,primm,REGLEMENT,Spread: Indiana (-10.5),Purdue,,0.41,,,24.3902,0.0,-10.0,perdu
 2026-11-29 03:45 UTC,primm,REGLEMENT,Spread: Indiana (-11.5),Purdue,,0.44,,,22.7273,0.0,-10.0,perdu
+2026-11-29 03:50 UTC,primm,ACHAT,Oregon State vs. Fresno State: O/U 54.5,Over,0.56,0.7,14.0,9.4,14.2857,10.0,,
+2026-11-29 03:50 UTC,primm,IGNORE,Auburn vs. Alabama,Alabama,0.57,0.33,-24.0,5.5,,,,prix a trop chuté (match sans doute joué)
+2026-11-29 03:50 UTC,primm,IGNORE,Spread: Alabama (-1.5),Alabama,0.55,0.28,-27.0,5.5,,,,prix a trop chuté (match sans doute joué)
+2026-11-29 03:50 UTC,primm,IGNORE,Spread: Alabama (-2.5),Alabama,0.45,0.23,-22.0,4.3,,,,prix a trop chuté (match sans doute joué)
+2026-11-29 03:50 UTC,primm,IGNORE,Spread: Alabama (-2.5),Alabama,0.45,0.23,-22.0,4.1,,,,prix a trop chuté (match sans doute joué)
+2026-11-29 03:50 UTC,primm,IGNORE,Washington vs. Oregon: O/U 53.5,Over,0.7,0.63,-7.0,3.4,,,,prix a trop chuté (match sans doute joué)
+2026-11-29 03:50 UTC,primm,REGLEMENT,Spread: Tennessee (-11.5),Vanderbilt,,0.46,,,21.7391,0.0,-10.0,perdu
+2026-11-29 03:50 UTC,primm,REGLEMENT,Tennessee vs. Vanderbilt: O/U 43.5,Under,,0.51,,,19.6078,19.61,9.61,gagné
+2026-11-29 03:50 UTC,primm,REGLEMENT,Spread: Oklahoma State (-7.5),Oklahoma State,,0.42,,,23.8095,0.0,-10.0,perdu
+2026-11-29 03:50 UTC,primm,REGLEMENT,Spread: Oklahoma State (-6.5),Oklahoma State,,0.48,,,20.8333,0.0,-10.0,perdu
+2026-11-29 03:50 UTC,primm,REGLEMENT,Spread: Indiana (-23.5),Purdue,,0.6,,,16.6667,0.0,-10.0,perdu
+2026-11-29 03:50 UTC,primm,REGLEMENT,Spread: Indiana (-20.5),Purdue,,0.56,,,17.8571,0.0,-10.0,perdu
+2026-11-29 03:50 UTC,primm,REGLEMENT,Kansas vs. Oklahoma State: O/U 69.5,Under,,0.52,,,19.2308,0.0,-10.0,perdu
+2026-11-29 03:50 UTC,primm,REGLEMENT,Kansas vs. Oklahoma State: O/U 71.5,Under,,0.55,,,18.1818,0.0,-10.0,perdu
+2026-11-29 03:50 UTC,primm,REGLEMENT,Kansas vs. Oklahoma State: O/U 75.5,Over,,0.6,,,16.6667,16.67,6.67,gagné
+2026-11-29 03:50 UTC,primm,REGLEMENT,Spread: Tennessee (-14.5),Tennessee,,0.61,,,16.3934,0.0,-10.0,perdu
+2026-11-29 03:50 UTC,primm,REGLEMENT,Spread: Tennessee (-13.5),Tennessee,,0.66,,,15.1515,15.15,5.15,gagné
+2026-11-29 03:50 UTC,primm,REGLEMENT,Spread: Tennessee (-11.5),Tennessee,,0.72,,,13.8889,13.89,3.89,gagné
+2026-11-29 03:50 UTC,primm,REGLEMENT,Spread: Tennessee (-17.5),Tennessee,,0.5,,,20.0,0.0,-10.0,perdu
+2026-11-29 03:50 UTC,primm,REGLEMENT,Spread: Tennessee (-16.5),Tennessee,,0.6,,,16.6667,0.0,-10.0,perdu
+2026-11-29 03:50 UTC,primm,REGLEMENT,Pittsburgh vs. California: O/U 39.5,Over,,0.44,,,22.7273,22.73,12.73,gagné
+2026-11-29 03:50 UTC,primm,REGLEMENT,Spread: Oklahoma State (-10.5),Kansas,,0.58,,,17.2414,17.24,7.24,gagné
+2026-11-29 03:50 UTC,primm,REGLEMENT,Spread: Oklahoma State (-2.5),Kansas,,0.27,,,37.037,37.04,27.04,gagné
+2026-11-29 03:50 UTC,primm,REGLEMENT,Spread: Kansas (-2.5),Oklahoma State,,0.58,,,17.2414,17.24,7.24,gagné
+2026-11-29 03:50 UTC,primm,REGLEMENT,Spread: Kansas (-1.5),Oklahoma State,,0.54,,,18.5185,18.52,8.52,gagné
+2026-11-29 03:50 UTC,primm,REGLEMENT,Spread: Kansas (-3.5),Oklahoma State,,0.88,,,11.3636,11.36,1.36,gagné
+2026-11-29 03:50 UTC,primm,REGLEMENT,Spread: Oklahoma State (-1.5),Kansas,,0.52,,,19.2308,0.0,-10.0,perdu

@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 03:45 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 03:50 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 376 | 607 | 359 | 180 | -54.53 $ | -1.5 % | 17 | +1.1 ¢ | 9 min |
-| primm | 2776 | 1214 | 2681 | 1320 | -428.58 $ | -1.6 % | 95 | +3.1 ¢ | 4 min |
+| primm | 2777 | 1219 | 2702 | 1330 | -449.14 $ | -1.7 % | 75 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -556.05 $ sur 30680 $ engagés (-1.8 %)**
+**Total réalisé : -576.61 $ sur 30890 $ engagés (-1.9 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,30 +16,30 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 03:45 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Spread: Oklahoma State (-1.5) | Kansas | 0.52 | 0.00 | -10.00 $ |
+| primm | Spread: Kansas (-3.5) | Oklahoma State | 0.88 | 1.00 | +1.36 $ |
+| primm | Spread: Kansas (-1.5) | Oklahoma State | 0.54 | 1.00 | +8.52 $ |
+| primm | Spread: Kansas (-2.5) | Oklahoma State | 0.58 | 1.00 | +7.24 $ |
+| primm | Spread: Oklahoma State (-2.5) | Kansas | 0.27 | 1.00 | +27.04 $ |
+| primm | Spread: Oklahoma State (-10.5) | Kansas | 0.58 | 1.00 | +7.24 $ |
+| primm | Pittsburgh vs. California: O/U 39.5 | Over | 0.44 | 1.00 | +12.73 $ |
+| primm | Spread: Tennessee (-16.5) | Tennessee | 0.60 | 0.00 | -10.00 $ |
+| primm | Spread: Tennessee (-17.5) | Tennessee | 0.50 | 0.00 | -10.00 $ |
+| primm | Spread: Tennessee (-11.5) | Tennessee | 0.72 | 1.00 | +3.89 $ |
+| primm | Spread: Tennessee (-13.5) | Tennessee | 0.66 | 1.00 | +5.15 $ |
+| primm | Spread: Tennessee (-14.5) | Tennessee | 0.61 | 0.00 | -10.00 $ |
+| primm | Kansas vs. Oklahoma State: O/U 75.5 | Over | 0.60 | 1.00 | +6.67 $ |
+| primm | Kansas vs. Oklahoma State: O/U 71.5 | Under | 0.55 | 0.00 | -10.00 $ |
+| primm | Kansas vs. Oklahoma State: O/U 69.5 | Under | 0.52 | 0.00 | -10.00 $ |
+| primm | Spread: Indiana (-20.5) | Purdue | 0.56 | 0.00 | -10.00 $ |
+| primm | Spread: Indiana (-23.5) | Purdue | 0.60 | 0.00 | -10.00 $ |
+| primm | Spread: Oklahoma State (-6.5) | Oklahoma State | 0.48 | 0.00 | -10.00 $ |
+| primm | Spread: Oklahoma State (-7.5) | Oklahoma State | 0.42 | 0.00 | -10.00 $ |
+| primm | Tennessee vs. Vanderbilt: O/U 43.5 | Under | 0.51 | 1.00 | +9.61 $ |
+| primm | Spread: Tennessee (-11.5) | Vanderbilt | 0.46 | 0.00 | -10.00 $ |
 | primm | Spread: Indiana (-11.5) | Purdue | 0.44 | 0.00 | -10.00 $ |
 | primm | Spread: Indiana (-10.5) | Purdue | 0.41 | 0.00 | -10.00 $ |
 | primm | Spread: Indiana (-13.5) | Purdue | 0.47 | 0.00 | -10.00 $ |
 | primm | Spread: Indiana (-9.5) | Purdue | 0.37 | 0.00 | -10.00 $ |
-| primm | Spread: Indiana (-17.5) | Purdue | 0.44 | 0.00 | -10.00 $ |
-| primm | Spread: Indiana (-27.5) | Purdue | 0.70 | 1.00 | +4.29 $ |
-| primm | Spread: Indiana (-21.5) | Purdue | 0.45 | 0.00 | -10.00 $ |
-| primm | Purdue vs. Indiana: O/U 51.5 | Over | 0.55 | 1.00 | +8.18 $ |
-| primm | Purdue vs. Indiana: O/U 53.5 | Over | 0.49 | 1.00 | +10.41 $ |
-| primm | Purdue vs. Indiana: O/U 43.5 | Over | 0.44 | 1.00 | +12.73 $ |
-| primm | Purdue vs. Indiana: O/U 37.5 | Over | 0.65 | 1.00 | +5.38 $ |
-| primm | Spread: Boise State (-21.5) | Colorado State | 0.64 | 1.00 | +5.62 $ |
-| primm | Spread: Boise State (-23.5) | Colorado State | 0.68 | 1.00 | +4.71 $ |
-| primm | Spread: Boise State (-14.5) | Colorado State | 0.43 | 0.00 | -10.00 $ |
-| primm | Spread: Boise State (-13.5) | Colorado State | 0.36 | 0.00 | -10.00 $ |
-| primm | Boise State vs. Colorado State: O/U 96.5 | Under | 0.55 | 1.00 | +8.18 $ |
-| primm | Spread: Boise State (-13.5) | Boise State | 0.52 | 1.00 | +9.23 $ |
-| primm | Spread: Boise State (-7.5) | Boise State | 0.64 | 1.00 | +5.62 $ |
-| primm | Spread: Boise State (-14.5) | Boise State | 0.47 | 1.00 | +11.28 $ |
-| primm | Spread: Boise State (-5.5) | Boise State | 0.63 | 1.00 | +5.87 $ |
-| primm | Boise State vs. Colorado State: O/U 96.5 | Over | 0.29 | 0.00 | -10.00 $ |
-| primm | Boise State vs. Colorado State: O/U 90.5 | Over | 0.54 | 0.00 | -10.00 $ |
-| primm | Boise State vs. Colorado State: O/U 84.5 | Over | 0.59 | 0.00 | -10.00 $ |
-| primm | Spread: Boise State (-21.5) | Boise State | 0.49 | 0.00 | -10.00 $ |
-| primm | Boise State vs. Colorado State: O/U 78.5 | Over | 0.48 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
