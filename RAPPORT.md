@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 04:45 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 04:50 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 376 | 607 | 359 | 180 | -54.53 $ | -1.5 % | 17 | +1.1 ¢ | 9 min |
-| primm | 2797 | 1230 | 2735 | 1345 | -428.04 $ | -1.6 % | 62 | +3.1 ¢ | 4 min |
+| primm | 2802 | 1231 | 2739 | 1347 | -396.09 $ | -1.4 % | 63 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -555.52 $ sur 31220 $ engagés (-1.8 %)**
+**Total réalisé : -523.57 $ sur 31260 $ engagés (-1.7 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,10 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 04:45 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Washington vs. Oregon | Oregon | 0.15 | 0.00 | -10.00 $ |
+| primm | Washington vs. Oregon: O/U 51.5 | Under | 0.66 | 0.00 | -10.00 $ |
+| primm | Spread: Oregon (-5.5) | Washington | 0.61 | 1.00 | +6.39 $ |
+| primm | Washington vs. Oregon | Washington | 0.18 | 1.00 | +45.56 $ |
 | primm | Spread: Alabama (-7.5) | Auburn | 0.50 | 1.00 | +10.00 $ |
 | primm | Auburn vs. Alabama: O/U 75.5 | Over | 0.28 | 0.00 | -10.00 $ |
 | primm | Spread: Alabama (-4.5) | Auburn | 0.41 | 1.00 | +14.39 $ |
@@ -37,9 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 04:45 UTC** 
 | primm | Pittsburgh vs. California | Pittsburgh | 0.47 | 0.00 | -10.00 $ |
 | primm | Spread: California (-1.5) | Pittsburgh | 0.52 | 0.00 | -10.00 $ |
 | primm | Spread: Pittsburgh (-2.5) | Pittsburgh | 0.40 | 0.00 | -10.00 $ |
-| primm | Spread: Pittsburgh (-3.5) | Pittsburgh | 0.56 | 0.00 | -10.00 $ |
-| primm | Spread: Pittsburgh (-6.5) | Pittsburgh | 0.45 | 0.00 | -10.00 $ |
-| primm | Spread: Pittsburgh (-9.5) | Pittsburgh | 0.42 | 0.00 | -10.00 $ |
-| primm | Pittsburgh vs. California: O/U 47.5 | Over | 0.40 | 1.00 | +15.00 $ |
 
 Journal complet : `data/journal.csv`
