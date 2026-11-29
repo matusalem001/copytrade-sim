@@ -8097,3 +8097,9 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 03:50 UTC,primm,REGLEMENT,Spread: Kansas (-1.5),Oklahoma State,,0.54,,,18.5185,18.52,8.52,gagné
 2026-11-29 03:50 UTC,primm,REGLEMENT,Spread: Kansas (-3.5),Oklahoma State,,0.88,,,11.3636,11.36,1.36,gagné
 2026-11-29 03:50 UTC,primm,REGLEMENT,Spread: Oklahoma State (-1.5),Kansas,,0.52,,,19.2308,0.0,-10.0,perdu
+2026-11-29 03:55 UTC,primm,ACHAT,Sacramento State vs. Hawai'i: O/U 39.5,Under,0.47,0.48,1.0,5.8,20.8333,10.0,,
+2026-11-29 03:55 UTC,primm,IGNORE,Spread: Washington (-6.5),Washington,0.13,0.06,-7.0,4.0,,,,prix a trop chuté (match sans doute joué)
+2026-11-29 03:55 UTC,primm,ACHAT,Spread: Texas State (-2.5),Utah State,0.36,0.51,15.0,3.4,19.6078,10.0,,
+2026-11-29 03:55 UTC,primm,REGLEMENT,Spread: Tennessee (-13.5),Vanderbilt,,0.5,,,20.0,0.0,-10.0,perdu
+2026-11-29 03:55 UTC,primm,REGLEMENT,Spread: Oklahoma State (-5.5),Oklahoma State,,0.5,,,20.0,0.0,-10.0,perdu
+2026-11-29 03:55 UTC,primm,REGLEMENT,Kansas vs. Oklahoma State,Kansas,,0.66,,,15.1515,0.0,-10.0,perdu

@@ -468,19 +468,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-11-28 22:25 UTC"
   },
-  "primm|38083768346587700104192318203906933702260439362583808332975966650897021082521": {
-   "date": "2026-11-28 22:25 UTC",
-   "trader": "primm",
-   "marche": "Spread: Tennessee (-13.5)",
-   "resultat": "Vanderbilt",
-   "prix_trader": 0.49,
-   "retard_min": 1.3,
-   "token": "38083768346587700104192318203906933702260439362583808332975966650897021082521",
-   "prix_simule": 0.5,
-   "parts": 20.0,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-28 22:25 UTC"
-  },
   "primm|114010099553721408022136292202225457927119352785552596364731076538067813162630": {
    "date": "2026-11-28 22:25 UTC",
    "trader": "primm",
@@ -491,19 +478,6 @@
    "token": "114010099553721408022136292202225457927119352785552596364731076538067813162630",
    "prix_simule": 0.38,
    "parts": 26.3158,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-28 22:25 UTC"
-  },
-  "primm|11131514236612889981873687363499823231990923274288018521981567392438474871190": {
-   "date": "2026-11-28 22:25 UTC",
-   "trader": "primm",
-   "marche": "Spread: Oklahoma State (-5.5)",
-   "resultat": "Oklahoma State",
-   "prix_trader": 0.5,
-   "retard_min": 0.9,
-   "token": "11131514236612889981873687363499823231990923274288018521981567392438474871190",
-   "prix_simule": 0.5,
-   "parts": 20.0,
    "montant": 10.0,
    "ouvert_le": "2026-11-28 22:25 UTC"
   },
@@ -1040,19 +1014,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-11-29 02:50 UTC"
   },
-  "primm|60974250696087334719916133597379170493307206024580116556663755298024872214629": {
-   "date": "2026-11-29 02:55 UTC",
-   "trader": "primm",
-   "marche": "Kansas vs. Oklahoma State",
-   "resultat": "Kansas",
-   "prix_trader": 0.58,
-   "retard_min": 3.5,
-   "token": "60974250696087334719916133597379170493307206024580116556663755298024872214629",
-   "prix_simule": 0.66,
-   "parts": 15.1515,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-29 02:55 UTC"
-  },
   "primm|95043375678499844691990970990600438364506766254971865343063812070659871543616": {
    "date": "2026-11-29 02:55 UTC",
    "trader": "primm",
@@ -1195,6 +1156,32 @@
    "parts": 14.2857,
    "montant": 10.0,
    "ouvert_le": "2026-11-29 03:50 UTC"
+  },
+  "primm|80945406578395133357550197448687930965814355763714210938788636270244234177095": {
+   "date": "2026-11-29 03:55 UTC",
+   "trader": "primm",
+   "marche": "Sacramento State vs. Hawai'i: O/U 39.5",
+   "resultat": "Under",
+   "prix_trader": 0.47,
+   "retard_min": 5.8,
+   "token": "80945406578395133357550197448687930965814355763714210938788636270244234177095",
+   "prix_simule": 0.48,
+   "parts": 20.8333,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 03:55 UTC"
+  },
+  "primm|82592517701489261339990370671310757787312835110813835761621522721244980534431": {
+   "date": "2026-11-29 03:55 UTC",
+   "trader": "primm",
+   "marche": "Spread: Texas State (-2.5)",
+   "resultat": "Utah State",
+   "prix_trader": 0.36,
+   "retard_min": 3.4,
+   "token": "82592517701489261339990370671310757787312835110813835761621522721244980534431",
+   "prix_simule": 0.51,
+   "parts": 19.6078,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 03:55 UTC"
   }
  },
  "fermees": [
@@ -53709,6 +53696,57 @@
    "sortie": 0.0,
    "pnl": -10.0,
    "ferme_le": "2026-11-29 03:50 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-11-28 22:25 UTC",
+   "trader": "primm",
+   "marche": "Spread: Tennessee (-13.5)",
+   "resultat": "Vanderbilt",
+   "prix_trader": 0.49,
+   "retard_min": 1.3,
+   "token": "38083768346587700104192318203906933702260439362583808332975966650897021082521",
+   "prix_simule": 0.5,
+   "parts": 20.0,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 22:25 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-11-29 03:55 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-11-28 22:25 UTC",
+   "trader": "primm",
+   "marche": "Spread: Oklahoma State (-5.5)",
+   "resultat": "Oklahoma State",
+   "prix_trader": 0.5,
+   "retard_min": 0.9,
+   "token": "11131514236612889981873687363499823231990923274288018521981567392438474871190",
+   "prix_simule": 0.5,
+   "parts": 20.0,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 22:25 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-11-29 03:55 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-11-29 02:55 UTC",
+   "trader": "primm",
+   "marche": "Kansas vs. Oklahoma State",
+   "resultat": "Kansas",
+   "prix_trader": 0.58,
+   "retard_min": 3.5,
+   "token": "60974250696087334719916133597379170493307206024580116556663755298024872214629",
+   "prix_simule": 0.66,
+   "parts": 15.1515,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 02:55 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-11-29 03:55 UTC",
    "type": "perdu"
   }
  ]

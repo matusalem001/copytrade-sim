@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 03:50 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 03:55 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 376 | 607 | 359 | 180 | -54.53 $ | -1.5 % | 17 | +1.1 ¢ | 9 min |
-| primm | 2777 | 1219 | 2702 | 1330 | -449.14 $ | -1.7 % | 75 | +3.1 ¢ | 4 min |
+| primm | 2779 | 1220 | 2705 | 1330 | -479.14 $ | -1.8 % | 74 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -576.61 $ sur 30890 $ engagés (-1.9 %)**
+**Total réalisé : -606.61 $ sur 30920 $ engagés (-2.0 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,9 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 03:50 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Kansas vs. Oklahoma State | Kansas | 0.66 | 0.00 | -10.00 $ |
+| primm | Spread: Oklahoma State (-5.5) | Oklahoma State | 0.50 | 0.00 | -10.00 $ |
+| primm | Spread: Tennessee (-13.5) | Vanderbilt | 0.50 | 0.00 | -10.00 $ |
 | primm | Spread: Oklahoma State (-1.5) | Kansas | 0.52 | 0.00 | -10.00 $ |
 | primm | Spread: Kansas (-3.5) | Oklahoma State | 0.88 | 1.00 | +1.36 $ |
 | primm | Spread: Kansas (-1.5) | Oklahoma State | 0.54 | 1.00 | +8.52 $ |
@@ -38,8 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 03:50 UTC** 
 | primm | Tennessee vs. Vanderbilt: O/U 43.5 | Under | 0.51 | 1.00 | +9.61 $ |
 | primm | Spread: Tennessee (-11.5) | Vanderbilt | 0.46 | 0.00 | -10.00 $ |
 | primm | Spread: Indiana (-11.5) | Purdue | 0.44 | 0.00 | -10.00 $ |
-| primm | Spread: Indiana (-10.5) | Purdue | 0.41 | 0.00 | -10.00 $ |
-| primm | Spread: Indiana (-13.5) | Purdue | 0.47 | 0.00 | -10.00 $ |
-| primm | Spread: Indiana (-9.5) | Purdue | 0.37 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
