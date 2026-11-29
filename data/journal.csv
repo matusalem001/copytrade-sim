@@ -8016,3 +8016,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 02:15 UTC,primm,ACHAT,Auburn vs. Alabama: O/U 63.5,Over,0.5,0.67,17.0,7.7,14.9254,10.0,,
 2026-11-29 02:15 UTC,primm,ACHAT,Spread: Oklahoma State (-2.5),Kansas,0.27,0.27,0.0,3.2,37.037,10.0,,
 2026-11-29 02:25 UTC,primm,REGLEMENT,Kansas vs. Oklahoma State: O/U 63.5,Under,,0.33,,,30.303,0.0,-10.0,perdu
+2026-11-29 02:30 UTC,primm,ACHAT,Spread: Houston (-3.5),Baylor,0.51,0.51,0.0,3.3,19.6078,10.0,,
