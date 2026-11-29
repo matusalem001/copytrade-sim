@@ -8507,3 +8507,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 21:00 UTC,BreakTheBank,ACHAT,Seahawks vs. 49ers: O/U 38.5,Under,0.43,0.44,1.0,5.5,22.7273,10.0,,
 2026-11-29 21:01 UTC,BreakTheBank,ACHAT,Spread: Lakers (-5.5),Grizzlies,0.53,0.53,-0.0,4.7,18.8679,10.0,,
 2026-11-29 21:05 UTC,BreakTheBank,ACHAT,Spread: Seahawks (-1.5),49ers,0.51,0.52,1.0,1.9,19.2308,10.0,,
+2026-11-29 21:10 UTC,primm,ACHAT,Ravens vs. Texans,Texans,0.55,0.66,11.0,3.3,15.1515,10.0,,
+2026-11-29 21:10 UTC,primm,REGLEMENT,Giants vs. Colts: O/U 60.5,Over,,0.43,,,23.2558,23.26,13.26,gagné
