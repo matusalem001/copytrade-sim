@@ -7847,3 +7847,9 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 00:01 UTC,primm,REGLEMENT,South Carolina vs. Clemson: O/U 37.5,Under,,0.53,,,18.8679,0.0,-10.0,perdu
 2026-11-29 00:01 UTC,primm,REGLEMENT,South Carolina vs. Clemson: O/U 37.5,Over,,0.48,,,20.8333,20.83,10.83,gagné
 2026-11-29 00:01 UTC,primm,REGLEMENT,USC vs. UCLA: O/U 51.5,Under,,0.43,,,23.2558,0.0,-10.0,perdu
+2026-11-29 00:05 UTC,primm,ACHAT,Oklahoma vs. Missouri: O/U 61.5,Over,0.19,0.67,48.0,5.2,14.9254,10.0,,
+2026-11-29 00:05 UTC,primm,ACHAT,Spread: Boise State (-14.5),Boise State,0.36,0.47,11.0,4.6,21.2766,10.0,,
+2026-11-29 00:05 UTC,primm,ACHAT,Spread: Boise State (-7.5),Boise State,0.56,0.64,8.0,4.6,15.625,10.0,,
+2026-11-29 00:05 UTC,primm,ACHAT,Spread: Boise State (-13.5),Boise State,0.44,0.52,8.0,4.4,19.2308,10.0,,
+2026-11-29 00:05 UTC,primm,REGLEMENT,Virginia vs. Virginia Tech,Virginia,,0.5,,,20.0,20.0,10.0,gagné
+2026-11-29 00:05 UTC,primm,REGLEMENT,Spread: South Carolina (-16.5),South Carolina,,0.873,,,11.4548,0.0,-10.0,perdu

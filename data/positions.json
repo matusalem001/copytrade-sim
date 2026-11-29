@@ -780,19 +780,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-11-28 20:10 UTC"
   },
-  "primm|75328452569159470544338421496323223648050021806033129313799164679938686151441": {
-   "date": "2026-11-28 20:30 UTC",
-   "trader": "primm",
-   "marche": "Virginia vs. Virginia Tech",
-   "resultat": "Virginia",
-   "prix_trader": 0.52,
-   "retard_min": 5.9,
-   "token": "75328452569159470544338421496323223648050021806033129313799164679938686151441",
-   "prix_simule": 0.5,
-   "parts": 20.0,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-28 20:30 UTC"
-  },
   "primm|68595328498203606119241098559587164960709804372526620228483392038719042907516": {
    "date": "2026-11-28 20:40 UTC",
    "trader": "primm",
@@ -1443,19 +1430,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-11-28 22:20 UTC"
   },
-  "primm|54579097984574598433058679920633968114142011888435442373166497333640179705879": {
-   "date": "2026-11-28 22:20 UTC",
-   "trader": "primm",
-   "marche": "Spread: South Carolina (-16.5)",
-   "resultat": "South Carolina",
-   "prix_trader": 0.338,
-   "retard_min": 4.8,
-   "token": "54579097984574598433058679920633968114142011888435442373166497333640179705879",
-   "prix_simule": 0.873,
-   "parts": 11.4548,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-28 22:20 UTC"
-  },
   "primm|17534062142773173766613418278985507678991105381504983975171511382795647416587": {
    "date": "2026-11-28 22:20 UTC",
    "trader": "primm",
@@ -2014,6 +1988,58 @@
    "parts": 15.873,
    "montant": 10.0,
    "ouvert_le": "2026-11-28 23:30 UTC"
+  },
+  "primm|78749396581959105625565777127881249004776963831965865701709410643083137451669": {
+   "date": "2026-11-29 00:05 UTC",
+   "trader": "primm",
+   "marche": "Oklahoma vs. Missouri: O/U 61.5",
+   "resultat": "Over",
+   "prix_trader": 0.19,
+   "retard_min": 5.2,
+   "token": "78749396581959105625565777127881249004776963831965865701709410643083137451669",
+   "prix_simule": 0.67,
+   "parts": 14.9254,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 00:05 UTC"
+  },
+  "primm|77962243505471441645594500314123880796419488276739602990137940283676568449230": {
+   "date": "2026-11-29 00:05 UTC",
+   "trader": "primm",
+   "marche": "Spread: Boise State (-14.5)",
+   "resultat": "Boise State",
+   "prix_trader": 0.36,
+   "retard_min": 4.6,
+   "token": "77962243505471441645594500314123880796419488276739602990137940283676568449230",
+   "prix_simule": 0.47,
+   "parts": 21.2766,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 00:05 UTC"
+  },
+  "primm|69289315509085410149016329425837225633393547806366608507018704663557319351350": {
+   "date": "2026-11-29 00:05 UTC",
+   "trader": "primm",
+   "marche": "Spread: Boise State (-7.5)",
+   "resultat": "Boise State",
+   "prix_trader": 0.56,
+   "retard_min": 4.6,
+   "token": "69289315509085410149016329425837225633393547806366608507018704663557319351350",
+   "prix_simule": 0.64,
+   "parts": 15.625,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 00:05 UTC"
+  },
+  "primm|60793735067904187333620677644991284577752424605473626323948702728052474441066": {
+   "date": "2026-11-29 00:05 UTC",
+   "trader": "primm",
+   "marche": "Spread: Boise State (-13.5)",
+   "resultat": "Boise State",
+   "prix_trader": 0.44,
+   "retard_min": 4.4,
+   "token": "60793735067904187333620677644991284577752424605473626323948702728052474441066",
+   "prix_simule": 0.52,
+   "parts": 19.2308,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 00:05 UTC"
   }
  },
  "fermees": [
@@ -52012,6 +52038,40 @@
    "sortie": 0.0,
    "pnl": -10.0,
    "ferme_le": "2026-11-29 00:01 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-11-28 20:30 UTC",
+   "trader": "primm",
+   "marche": "Virginia vs. Virginia Tech",
+   "resultat": "Virginia",
+   "prix_trader": 0.52,
+   "retard_min": 5.9,
+   "token": "75328452569159470544338421496323223648050021806033129313799164679938686151441",
+   "prix_simule": 0.5,
+   "parts": 20.0,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 20:30 UTC",
+   "sortie": 1.0,
+   "pnl": 10.0,
+   "ferme_le": "2026-11-29 00:05 UTC",
+   "type": "gagné"
+  },
+  {
+   "date": "2026-11-28 22:20 UTC",
+   "trader": "primm",
+   "marche": "Spread: South Carolina (-16.5)",
+   "resultat": "South Carolina",
+   "prix_trader": 0.338,
+   "retard_min": 4.8,
+   "token": "54579097984574598433058679920633968114142011888435442373166497333640179705879",
+   "prix_simule": 0.873,
+   "parts": 11.4548,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 22:20 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-11-29 00:05 UTC",
    "type": "perdu"
   }
  ]
