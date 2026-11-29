@@ -8310,3 +8310,6 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 13:05 UTC,primm,IGNORE,Spread: Houston (-3.5),Houston,0.36,,,465.8,,,,vu trop tard
 2026-11-29 13:05 UTC,primm,IGNORE,Spread: Baylor (-1.5),Baylor,0.39,,,452.5,,,,vu trop tard
 2026-11-29 14:00 UTC,BreakTheBank,ACHAT,Will AFC Bournemouth win on 2026-11-29?,Yes,0.39,0.4,1.0,3.0,25.0,10.0,,
+2026-11-29 14:10 UTC,BreakTheBank,IGNORE,Spread: Broncos (-5.5),Broncos,0.49,,,2530.8,,,,vu trop tard
+2026-11-29 14:10 UTC,BreakTheBank,IGNORE,Spread: Broncos (-5.5),Broncos,0.49,,,2530.8,,,,vu trop tard
+2026-11-29 14:10 UTC,BreakTheBank,IGNORE,Spread: 76ers (-3.5),Pacers,0.49,,,2261.1,,,,vu trop tard
