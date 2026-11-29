@@ -7924,3 +7924,9 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 00:25 UTC,primm,REGLEMENT,Spread: SMU (-2.5),Stanford,,0.48,,,20.8333,20.83,10.83,gagné
 2026-11-29 00:25 UTC,primm,REGLEMENT,Spread: SMU (-1.5),Stanford,,0.46,,,21.7391,21.74,11.74,gagné
 2026-11-29 00:25 UTC,primm,REGLEMENT,SMU vs. Stanford: O/U 73.5,Under,,0.76,,,13.1579,13.16,3.16,gagné
+2026-11-29 00:30 UTC,primm,ACHAT,Spread: Indiana (-27.5),Purdue,0.57,0.7,13.0,10.2,14.2857,10.0,,
+2026-11-29 00:30 UTC,primm,ACHAT,Boise State vs. Colorado State: O/U 96.5,Under,0.46,0.55,9.0,9.0,18.1818,10.0,,
+2026-11-29 00:30 UTC,primm,ACHAT,Spread: Boise State (-13.5),Colorado State,0.32,0.36,4.0,7.7,27.7778,10.0,,
+2026-11-29 00:30 UTC,primm,ACHAT,Spread: Indiana (-17.5),Purdue,0.42,0.44,2.0,6.9,22.7273,10.0,,
+2026-11-29 00:30 UTC,primm,IGNORE,Oklahoma vs. Missouri: O/U 67.5,Under,0.45,0.97,,6.1,,,,prix trop haut
+2026-11-29 00:30 UTC,primm,ACHAT,Spread: Boise State (-14.5),Colorado State,0.44,0.43,-1.0,4.7,23.2558,10.0,,
