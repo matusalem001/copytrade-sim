@@ -1442,6 +1442,32 @@
    "parts": 20.8333,
    "montant": 10.0,
    "ouvert_le": "2026-11-29 20:05 UTC"
+  },
+  "BreakTheBank|30033774999256034670215044089378310558605787656516791568171317236374424044785": {
+   "date": "2026-11-29 20:15 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Lakers vs. Grizzlies",
+   "resultat": "Grizzlies",
+   "prix_trader": 0.35,
+   "retard_min": 6.6,
+   "token": "30033774999256034670215044089378310558605787656516791568171317236374424044785",
+   "prix_simule": 0.36,
+   "parts": 27.7778,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 20:15 UTC"
+  },
+  "primm|89245343426263370878696437913255046633172112942079674197311448170272853145137": {
+   "date": "2026-11-29 20:15 UTC",
+   "trader": "primm",
+   "marche": "Saints vs. Bengals: O/U 30.5",
+   "resultat": "Under",
+   "prix_trader": 0.82,
+   "retard_min": 4.1,
+   "token": "89245343426263370878696437913255046633172112942079674197311448170272853145137",
+   "prix_simule": 0.87,
+   "parts": 11.4943,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 20:15 UTC"
   }
  },
  "fermees": [
