@@ -8653,3 +8653,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 22:50 UTC,primm,ACHAT,Seahawks vs. 49ers: O/U 34.5,Under,0.37,0.38,1.0,0.7,26.3158,10.0,,
 2026-11-29 22:55 UTC,BreakTheBank,ACHAT,Spread: Trail Blazers (-12.5),Pelicans,0.51,0.52,1.0,6.0,19.2308,10.0,,
 2026-11-29 22:55 UTC,primm,IGNORE,Spread: Colts (-6.5),Colts,0.46,,,147.3,,,,vu trop tard
+2026-11-29 23:05 UTC,BreakTheBank,ACHAT,Counter-Strike: Liquid vs MIBR (BO3) - PGL Major Singapore Stage 2,MIBR,0.5,0.53,3.0,2.6,18.8679,10.0,,

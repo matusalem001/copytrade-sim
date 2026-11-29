@@ -1117,6 +1117,19 @@
    "parts": 19.2308,
    "montant": 10.0,
    "ouvert_le": "2026-11-29 22:55 UTC"
+  },
+  "BreakTheBank|112161380589319149221838861761113561345269527688502402637104511177190972451686": {
+   "date": "2026-11-29 23:05 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Counter-Strike: Liquid vs MIBR (BO3) - PGL Major Singapore Stage 2",
+   "resultat": "MIBR",
+   "prix_trader": 0.5,
+   "retard_min": 2.6,
+   "token": "112161380589319149221838861761113561345269527688502402637104511177190972451686",
+   "prix_simule": 0.53,
+   "parts": 18.8679,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 23:05 UTC"
   }
  },
  "fermees": [
