@@ -1572,6 +1572,19 @@
    "parts": 18.8679,
    "montant": 10.0,
    "ouvert_le": "2026-11-29 21:01 UTC"
+  },
+  "BreakTheBank|63071603246924110803715986915944204289823531875452344203870231820620648341200": {
+   "date": "2026-11-29 21:05 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Seahawks (-1.5)",
+   "resultat": "49ers",
+   "prix_trader": 0.51,
+   "retard_min": 1.9,
+   "token": "63071603246924110803715986915944204289823531875452344203870231820620648341200",
+   "prix_simule": 0.52,
+   "parts": 19.2308,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 21:05 UTC"
   }
  },
  "fermees": [
