@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 20:51 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 20:55 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 394 | 627 | 362 | 181 | -59.53 $ | -1.6 % | 32 | +1.2 ¢ | 9 min |
-| primm | 2911 | 1326 | 2823 | 1397 | -256.21 $ | -0.9 % | 88 | +3.1 ¢ | 4 min |
+| BreakTheBank | 395 | 627 | 362 | 181 | -59.53 $ | -1.6 % | 33 | +1.2 ¢ | 9 min |
+| primm | 2911 | 1327 | 2825 | 1398 | -262.33 $ | -0.9 % | 86 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -388.69 $ sur 32130 $ engagés (-1.2 %)**
+**Total réalisé : -394.80 $ sur 32150 $ engagés (-1.2 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,8 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 20:51 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Falcons vs. Vikings: O/U 40.5 | Under | 0.47 | 0.00 | -10.00 $ |
+| primm | Giants vs. Colts: O/U 54.5 | Over | 0.72 | 1.00 | +3.89 $ |
 | primm | Giants vs. Colts: O/U 48.5 | Over | 0.63 | 1.00 | +5.87 $ |
 | primm | Giants vs. Colts: O/U 44.5 | Under | 0.49 | 0.00 | -10.00 $ |
 | BreakTheBank | Titans vs. Jaguars: O/U 48.5 | Under | 0.56 | 0.00 | -10.00 $ |
@@ -39,7 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 20:51 UTC** 
 | primm | Spread: Hawai'i (-11.5) | Sacramento State | 0.48 | 1.00 | +10.83 $ |
 | primm | Texas State vs. Utah State | Texas State | 0.07 | 0.00 | -10.00 $ |
 | primm | Spread: Utah State (-9.5) | Texas State | 0.40 | 1.00 | +15.00 $ |
-| primm | Spread: Oregon State (-5.5) | Fresno State | 0.30 | 0.00 | -10.00 $ |
-| primm | Spread: Oregon State (-6.5) | Fresno State | 0.32 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
