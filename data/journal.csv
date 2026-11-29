@@ -8456,3 +8456,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 19:45 UTC,primm,ACHAT,Spread: Vikings (-5.5),Falcons,0.49,0.51,2.0,1.0,19.6078,10.0,,
 2026-11-29 19:50 UTC,BreakTheBank,ACHAT,Ravens vs. Texans,Ravens,0.61,0.82,21.0,6.7,12.1951,10.0,,
 2026-11-29 19:50 UTC,primm,IGNORE,Spread: Bengals (-9.5),Saints,0.57,,,83.6,,,,vu trop tard
+2026-11-29 19:55 UTC,primm,ACHAT,Spread: Vikings (-1.5),Falcons,0.35,0.36,1.0,2.7,27.7778,10.0,,
