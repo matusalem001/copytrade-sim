@@ -8288,3 +8288,19 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 07:10 UTC,primm,ACHAT,Spread: Jets (-7.5),Jets,0.41,0.42,1.0,4.3,23.8095,10.0,,
 2026-11-29 07:10 UTC,primm,ACHAT,Spread: Jets (-10.5),Jets,0.33,0.34,1.0,4.3,29.4118,10.0,,
 2026-11-29 07:25 UTC,primm,IGNORE,Baylor vs. Houston,Baylor,0.41,,,112.4,,,,vu trop tard
+2026-11-29 07:35 UTC,primm,ACHAT,Spread: Giants (-1.5),Colts,0.34,0.35,1.0,1.3,28.5714,10.0,,
+2026-11-29 07:35 UTC,primm,REGLEMENT,Spread: Hawai'i (-11.5),Sacramento State,,0.48,,,20.8333,20.83,10.83,gagné
+2026-11-29 07:35 UTC,primm,REGLEMENT,Sacramento State vs. Hawai'i: O/U 39.5,Under,,0.48,,,20.8333,20.83,10.83,gagné
+2026-11-29 07:35 UTC,primm,REGLEMENT,Spread: Hawai'i (-13.5),Sacramento State,,0.52,,,19.2308,19.23,9.23,gagné
+2026-11-29 07:35 UTC,primm,REGLEMENT,Sacramento State vs. Hawai'i,Sacramento State,,0.38,,,26.3158,0.0,-10.0,perdu
+2026-11-29 07:35 UTC,primm,REGLEMENT,Sacramento State vs. Hawai'i: O/U 41.5,Over,,0.57,,,17.5439,0.0,-10.0,perdu
+2026-11-29 07:35 UTC,primm,REGLEMENT,Sacramento State vs. Hawai'i: O/U 45.5,Over,,0.5,,,20.0,0.0,-10.0,perdu
+2026-11-29 07:35 UTC,primm,REGLEMENT,Spread: Hawai'i (-9.5),Sacramento State,,0.62,,,16.129,16.13,6.13,gagné
+2026-11-29 07:35 UTC,primm,REGLEMENT,Spread: Hawai'i (-7.5),Sacramento State,,0.59,,,16.9492,16.95,6.95,gagné
+2026-11-29 07:35 UTC,primm,REGLEMENT,Spread: Hawai'i (-5.5),Sacramento State,,0.61,,,16.3934,16.39,6.39,gagné
+2026-11-29 07:35 UTC,primm,REGLEMENT,Spread: Hawai'i (-2.5),Sacramento State,,0.45,,,22.2222,0.0,-10.0,perdu
+2026-11-29 07:35 UTC,primm,REGLEMENT,Spread: Sacramento State (-1.5),Sacramento State,,0.37,,,27.027,0.0,-10.0,perdu
+2026-11-29 07:35 UTC,primm,REGLEMENT,Spread: Hawai'i (-1.5),Sacramento State,,0.44,,,22.7273,0.0,-10.0,perdu
+2026-11-29 07:35 UTC,primm,REGLEMENT,Sacramento State vs. Hawai'i: O/U 39.5,Over,,0.55,,,18.1818,0.0,-10.0,perdu
+2026-11-29 07:35 UTC,primm,REGLEMENT,Spread: Hawai'i (-3.5),Sacramento State,,0.52,,,19.2308,19.23,9.23,gagné
+2026-11-29 07:35 UTC,primm,REGLEMENT,Spread: Hawai'i (-4.5),Sacramento State,,0.57,,,17.5439,17.54,7.54,gagné
