@@ -1130,6 +1130,19 @@
    "parts": 66.6667,
    "montant": 10.0,
    "ouvert_le": "2026-11-29 04:20 UTC"
+  },
+  "primm|79037445185828893494464277093945597739572524319093053645489899237975942418756": {
+   "date": "2026-11-29 04:30 UTC",
+   "trader": "primm",
+   "marche": "Sacramento State vs. Hawai'i",
+   "resultat": "Sacramento State",
+   "prix_trader": 0.39,
+   "retard_min": 2.9,
+   "token": "79037445185828893494464277093945597739572524319093053645489899237975942418756",
+   "prix_simule": 0.38,
+   "parts": 26.3158,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 04:30 UTC"
   }
  },
  "fermees": [
