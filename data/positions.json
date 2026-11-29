@@ -338,19 +338,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-11-29 08:10 UTC"
   },
-  "BreakTheBank|113607117541541596297146754380457792838780011259137182226341557135903810259925": {
-   "date": "2026-11-29 14:00 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Will AFC Bournemouth win on 2026-11-29?",
-   "resultat": "Yes",
-   "prix_trader": 0.39,
-   "retard_min": 3.0,
-   "token": "113607117541541596297146754380457792838780011259137182226341557135903810259925",
-   "prix_simule": 0.4,
-   "parts": 25.0,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-29 14:00 UTC"
-  },
   "primm|48975159610434774032877693300492801470498125262546344356623000752243304753290": {
    "date": "2026-11-29 14:40 UTC",
    "trader": "primm",
@@ -55117,6 +55104,23 @@
    "sortie": 1.0,
    "pnl": 7.5439,
    "ferme_le": "2026-11-29 07:35 UTC",
+   "type": "gagné"
+  },
+  {
+   "date": "2026-11-29 14:00 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will AFC Bournemouth win on 2026-11-29?",
+   "resultat": "Yes",
+   "prix_trader": 0.39,
+   "retard_min": 3.0,
+   "token": "113607117541541596297146754380457792838780011259137182226341557135903810259925",
+   "prix_simule": 0.4,
+   "parts": 25.0,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 14:00 UTC",
+   "sortie": 1.0,
+   "pnl": 15.0,
+   "ferme_le": "2026-11-29 16:25 UTC",
    "type": "gagné"
   }
  ]
