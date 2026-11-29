@@ -8439,3 +8439,10 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 19:15 UTC,primm,IGNORE,Spread: Jets (-5.5),Dolphins,0.47,0.38,-9.0,4.2,,,,prix a trop chuté (match sans doute joué)
 2026-11-29 19:15 UTC,primm,IGNORE,Spread: Jets (-7.5),Dolphins,0.61,0.51,-10.0,4.2,,,,prix a trop chuté (match sans doute joué)
 2026-11-29 19:15 UTC,primm,IGNORE,Spread: Jets (-4.5),Dolphins,0.45,0.35,-10.0,4.2,,,,prix a trop chuté (match sans doute joué)
+2026-11-29 19:20 UTC,primm,IGNORE,Saints vs. Bengals: O/U 50.5,Over,0.47,,,55.1,,,,vu trop tard
+2026-11-29 19:20 UTC,primm,ACHAT,Spread: Texans (-1.5),Ravens,0.62,0.65,3.0,5.9,15.3846,10.0,,
+2026-11-29 19:20 UTC,primm,ACHAT,Spread: Giants (-3.5),Giants,0.46,0.47,1.0,2.4,21.2766,10.0,,
+2026-11-29 19:20 UTC,primm,ACHAT,Spread: Colts (-1.5),Giants,0.65,0.68,3.0,2.4,14.7059,10.0,,
+2026-11-29 19:20 UTC,primm,ACHAT,Spread: Giants (-1.5),Giants,0.59,0.62,3.0,2.4,16.129,10.0,,
+2026-11-29 19:20 UTC,primm,ACHAT,Spread: Giants (-4.5),Giants,0.41,0.43,2.0,2.3,23.2558,10.0,,
+2026-11-29 19:20 UTC,primm,ACHAT,Spread: Giants (-5.5),Giants,0.39,0.41,2.0,2.3,24.3902,10.0,,
