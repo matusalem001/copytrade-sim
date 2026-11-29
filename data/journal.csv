@@ -8063,3 +8063,10 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 03:40 UTC,primm,ACHAT,Oregon State vs. Fresno State: O/U 58.5,Over,0.49,0.46,-3.0,2.2,21.7391,10.0,,
 2026-11-29 03:40 UTC,primm,REGLEMENT,Purdue vs. Indiana: O/U 53.5,Over,,0.49,,,20.4082,20.41,10.41,gagné
 2026-11-29 03:40 UTC,primm,REGLEMENT,Purdue vs. Indiana: O/U 51.5,Over,,0.55,,,18.1818,18.18,8.18,gagné
+2026-11-29 03:45 UTC,primm,REGLEMENT,Spread: Indiana (-21.5),Purdue,,0.45,,,22.2222,0.0,-10.0,perdu
+2026-11-29 03:45 UTC,primm,REGLEMENT,Spread: Indiana (-27.5),Purdue,,0.7,,,14.2857,14.29,4.29,gagné
+2026-11-29 03:45 UTC,primm,REGLEMENT,Spread: Indiana (-17.5),Purdue,,0.44,,,22.7273,0.0,-10.0,perdu
+2026-11-29 03:45 UTC,primm,REGLEMENT,Spread: Indiana (-9.5),Purdue,,0.37,,,27.027,0.0,-10.0,perdu
+2026-11-29 03:45 UTC,primm,REGLEMENT,Spread: Indiana (-13.5),Purdue,,0.47,,,21.2766,0.0,-10.0,perdu
+2026-11-29 03:45 UTC,primm,REGLEMENT,Spread: Indiana (-10.5),Purdue,,0.41,,,24.3902,0.0,-10.0,perdu
+2026-11-29 03:45 UTC,primm,REGLEMENT,Spread: Indiana (-11.5),Purdue,,0.44,,,22.7273,0.0,-10.0,perdu

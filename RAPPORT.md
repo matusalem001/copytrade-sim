@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 03:40 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 03:45 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 376 | 607 | 359 | 180 | -54.53 $ | -1.5 % | 17 | +1.1 ¢ | 9 min |
-| primm | 2776 | 1214 | 2674 | 1319 | -372.87 $ | -1.4 % | 102 | +3.1 ¢ | 4 min |
+| primm | 2776 | 1214 | 2681 | 1320 | -428.58 $ | -1.6 % | 95 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -500.34 $ sur 30610 $ engagés (-1.6 %)**
+**Total réalisé : -556.05 $ sur 30680 $ engagés (-1.8 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,13 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 03:40 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Spread: Indiana (-11.5) | Purdue | 0.44 | 0.00 | -10.00 $ |
+| primm | Spread: Indiana (-10.5) | Purdue | 0.41 | 0.00 | -10.00 $ |
+| primm | Spread: Indiana (-13.5) | Purdue | 0.47 | 0.00 | -10.00 $ |
+| primm | Spread: Indiana (-9.5) | Purdue | 0.37 | 0.00 | -10.00 $ |
+| primm | Spread: Indiana (-17.5) | Purdue | 0.44 | 0.00 | -10.00 $ |
+| primm | Spread: Indiana (-27.5) | Purdue | 0.70 | 1.00 | +4.29 $ |
+| primm | Spread: Indiana (-21.5) | Purdue | 0.45 | 0.00 | -10.00 $ |
 | primm | Purdue vs. Indiana: O/U 51.5 | Over | 0.55 | 1.00 | +8.18 $ |
 | primm | Purdue vs. Indiana: O/U 53.5 | Over | 0.49 | 1.00 | +10.41 $ |
 | primm | Purdue vs. Indiana: O/U 43.5 | Over | 0.44 | 1.00 | +12.73 $ |
@@ -34,12 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 03:40 UTC** 
 | primm | Boise State vs. Colorado State: O/U 84.5 | Over | 0.59 | 0.00 | -10.00 $ |
 | primm | Spread: Boise State (-21.5) | Boise State | 0.49 | 0.00 | -10.00 $ |
 | primm | Boise State vs. Colorado State: O/U 78.5 | Over | 0.48 | 0.00 | -10.00 $ |
-| primm | Spread: Boise State (-30.5) | Boise State | 0.32 | 0.00 | -10.00 $ |
-| primm | Kansas vs. Oklahoma State: O/U 67.5 | Under | 0.56 | 0.00 | -10.00 $ |
-| primm | Boise State vs. Colorado State: O/U 76.5 | Over | 0.51 | 1.00 | +9.61 $ |
-| primm | Kansas vs. Oklahoma State: O/U 63.5 | Under | 0.33 | 0.00 | -10.00 $ |
-| primm | Spread: Missouri (-1.5) | Oklahoma | 0.54 | 1.00 | +8.52 $ |
-| primm | Spread: Missouri (-3.5) | Missouri | 0.40 | 0.00 | -10.00 $ |
-| primm | Spread: Rutgers (-6.5) | Michigan State | 0.44 | 1.00 | +12.73 $ |
 
 Journal complet : `data/journal.csv`
