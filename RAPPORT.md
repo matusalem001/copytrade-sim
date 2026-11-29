@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 23:40 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 23:45 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 404 | 627 | 374 | 185 | -105.21 $ | -2.8 % | 30 | +1.2 ¢ | 9 min |
+| BreakTheBank | 404 | 627 | 376 | 187 | -84.77 $ | -2.3 % | 28 | +1.2 ¢ | 9 min |
 | primm | 2958 | 1355 | 2903 | 1443 | -213.40 $ | -0.7 % | 55 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -391.56 $ sur 33050 $ engagés (-1.2 %)**
+**Total réalisé : -371.12 $ sur 33070 $ engagés (-1.1 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,8 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 23:40 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| BreakTheBank | Spread: Spurs (-3.5) | Spurs | 0.51 | 1.00 | +9.61 $ |
+| BreakTheBank | Spread: Spurs (-4.5) | Spurs | 0.48 | 1.00 | +10.83 $ |
 | primm | Patriots vs. Chargers: O/U 42.5 | Over | 0.78 | 1.00 | +2.82 $ |
 | primm | Patriots vs. Chargers: O/U 40.5 | Over | 0.40 | 1.00 | +15.00 $ |
 | primm | Patriots vs. Chargers: O/U 38.5 | Over | 0.46 | 1.00 | +11.74 $ |
@@ -39,7 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 23:40 UTC** 
 | primm | Spread: Ravens (-1.5) | Ravens | 0.44 | 0.00 | -10.00 $ |
 | primm | Spread: Ravens (-4.5) | Ravens | 0.31 | 0.00 | -10.00 $ |
 | primm | Spread: Ravens (-3.5) | Ravens | 0.35 | 0.00 | -10.00 $ |
-| primm | Ravens vs. Texans: O/U 54.5 | Over | 0.33 | 0.00 | -10.00 $ |
-| primm | Texans Team Total: O/U 26.5 | Under | 0.47 | 1.00 | +11.28 $ |
 
 Journal complet : `data/journal.csv`
