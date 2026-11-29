@@ -8426,3 +8426,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 19:00 UTC,primm,ACHAT,Spread: Ravens (-5.5),Ravens,0.36,0.36,0.0,10.4,27.7778,10.0,,
 2026-11-29 19:00 UTC,primm,ACHAT,Giants vs. Colts: O/U 60.5,Over,0.42,0.43,1.0,1.0,23.2558,10.0,,
 2026-11-29 19:00 UTC,primm,ACHAT,Giants vs. Colts,Giants,0.84,0.85,1.0,1.0,11.7647,10.0,,
+2026-11-29 19:05 UTC,primm,IGNORE,Spread: Bengals (-9.5),Saints,0.52,,,40.0,,,,vu trop tard
