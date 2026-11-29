@@ -338,19 +338,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-11-28 15:30 UTC"
   },
-  "primm|66808834201089053159323489521440506483956645401057534092204199206102877004039": {
-   "date": "2026-11-28 15:30 UTC",
-   "trader": "primm",
-   "marche": "Pittsburgh vs. California: O/U 45.5",
-   "resultat": "Under",
-   "prix_trader": 0.45,
-   "retard_min": 2.9,
-   "token": "66808834201089053159323489521440506483956645401057534092204199206102877004039",
-   "prix_simule": 0.46,
-   "parts": 21.7391,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-28 15:30 UTC"
-  },
   "primm|98725639775297234926336890505683682695020926579928195797807694436753782649952": {
    "date": "2026-11-28 15:35 UTC",
    "trader": "primm",
@@ -452,19 +439,6 @@
    "token": "62797643919020576881425705444826024012471773148155560503427954562796875920438",
    "prix_simule": 0.48,
    "parts": 20.8333,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-28 22:25 UTC"
-  },
-  "primm|4702572468909662107285529462235911093197174826453670599912810566654672473046": {
-   "date": "2026-11-28 22:25 UTC",
-   "trader": "primm",
-   "marche": "Pittsburgh vs. California: O/U 47.5",
-   "resultat": "Under",
-   "prix_trader": 0.51,
-   "retard_min": 2.4,
-   "token": "4702572468909662107285529462235911093197174826453670599912810566654672473046",
-   "prix_simule": 0.51,
-   "parts": 19.6078,
    "montant": 10.0,
    "ouvert_le": "2026-11-28 22:25 UTC"
   },
@@ -623,19 +597,6 @@
    "parts": 19.6078,
    "montant": 10.0,
    "ouvert_le": "2026-11-29 01:00 UTC"
-  },
-  "primm|69859254757131776170366832734774032441349793344319063566991485244202292267081": {
-   "date": "2026-11-29 01:20 UTC",
-   "trader": "primm",
-   "marche": "Washington vs. Oregon: O/U 47.5",
-   "resultat": "Under",
-   "prix_trader": 0.49,
-   "retard_min": 4.1,
-   "token": "69859254757131776170366832734774032441349793344319063566991485244202292267081",
-   "prix_simule": 0.59,
-   "parts": 16.9492,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-29 01:20 UTC"
   },
   "primm|101011343073099354490411651474189240705044940598297959015014841748929385197947": {
    "date": "2026-11-29 01:25 UTC",
@@ -845,19 +806,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-11-29 01:55 UTC"
   },
-  "primm|16806908301680411500191936255973233509237913661659394984326175285521364121817": {
-   "date": "2026-11-29 01:55 UTC",
-   "trader": "primm",
-   "marche": "Washington vs. Oregon: O/U 41.5",
-   "resultat": "Under",
-   "prix_trader": 0.36,
-   "retard_min": 2.7,
-   "token": "16806908301680411500191936255973233509237913661659394984326175285521364121817",
-   "prix_simule": 0.34,
-   "parts": 29.4118,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-29 01:55 UTC"
-  },
   "primm|96044155695265410504920947011283030482870094617413102468243291275669166273469": {
    "date": "2026-11-29 02:00 UTC",
    "trader": "primm",
@@ -975,19 +923,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-11-29 02:45 UTC"
   },
-  "primm|86233181082460505887605469975399269446318153415707163213732086111583171062798": {
-   "date": "2026-11-29 02:45 UTC",
-   "trader": "primm",
-   "marche": "Pittsburgh vs. California: O/U 45.5",
-   "resultat": "Over",
-   "prix_trader": 0.54,
-   "retard_min": 4.3,
-   "token": "86233181082460505887605469975399269446318153415707163213732086111583171062798",
-   "prix_simule": 0.55,
-   "parts": 18.1818,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-29 02:45 UTC"
-  },
   "primm|57242034001432545736463289693453137910157427152662499438867543489656181183531": {
    "date": "2026-11-29 02:50 UTC",
    "trader": "primm",
@@ -1063,19 +998,6 @@
    "token": "5497159253686441250656847948326310470770814449676206668406699353004357907174",
    "prix_simule": 0.47,
    "parts": 21.2766,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-29 03:20 UTC"
-  },
-  "primm|35671407502506658212454837129624581358748488872045095866074446325657190636774": {
-   "date": "2026-11-29 03:20 UTC",
-   "trader": "primm",
-   "marche": "Pittsburgh vs. California: O/U 47.5",
-   "resultat": "Over",
-   "prix_trader": 0.38,
-   "retard_min": 1.4,
-   "token": "35671407502506658212454837129624581358748488872045095866074446325657190636774",
-   "prix_simule": 0.4,
-   "parts": 25.0,
    "montant": 10.0,
    "ouvert_le": "2026-11-29 03:20 UTC"
   },
@@ -1182,6 +1104,19 @@
    "parts": 19.6078,
    "montant": 10.0,
    "ouvert_le": "2026-11-29 03:55 UTC"
+  },
+  "primm|85426628344265498032707725752194292105701860515474585537332846342006592664661": {
+   "date": "2026-11-29 04:00 UTC",
+   "trader": "primm",
+   "marche": "Spread: Hawai'i (-13.5)",
+   "resultat": "Sacramento State",
+   "prix_trader": 0.5,
+   "retard_min": 6.3,
+   "token": "85426628344265498032707725752194292105701860515474585537332846342006592664661",
+   "prix_simule": 0.52,
+   "parts": 19.2308,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 04:00 UTC"
   }
  },
  "fermees": [
@@ -53748,6 +53683,108 @@
    "pnl": -10.0,
    "ferme_le": "2026-11-29 03:55 UTC",
    "type": "perdu"
+  },
+  {
+   "date": "2026-11-28 15:30 UTC",
+   "trader": "primm",
+   "marche": "Pittsburgh vs. California: O/U 45.5",
+   "resultat": "Under",
+   "prix_trader": 0.45,
+   "retard_min": 2.9,
+   "token": "66808834201089053159323489521440506483956645401057534092204199206102877004039",
+   "prix_simule": 0.46,
+   "parts": 21.7391,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 15:30 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-11-29 04:01 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-11-28 22:25 UTC",
+   "trader": "primm",
+   "marche": "Pittsburgh vs. California: O/U 47.5",
+   "resultat": "Under",
+   "prix_trader": 0.51,
+   "retard_min": 2.4,
+   "token": "4702572468909662107285529462235911093197174826453670599912810566654672473046",
+   "prix_simule": 0.51,
+   "parts": 19.6078,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-28 22:25 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-11-29 04:01 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-11-29 01:20 UTC",
+   "trader": "primm",
+   "marche": "Washington vs. Oregon: O/U 47.5",
+   "resultat": "Under",
+   "prix_trader": 0.49,
+   "retard_min": 4.1,
+   "token": "69859254757131776170366832734774032441349793344319063566991485244202292267081",
+   "prix_simule": 0.59,
+   "parts": 16.9492,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 01:20 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-11-29 04:01 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-11-29 01:55 UTC",
+   "trader": "primm",
+   "marche": "Washington vs. Oregon: O/U 41.5",
+   "resultat": "Under",
+   "prix_trader": 0.36,
+   "retard_min": 2.7,
+   "token": "16806908301680411500191936255973233509237913661659394984326175285521364121817",
+   "prix_simule": 0.34,
+   "parts": 29.4118,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 01:55 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-11-29 04:01 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-11-29 02:45 UTC",
+   "trader": "primm",
+   "marche": "Pittsburgh vs. California: O/U 45.5",
+   "resultat": "Over",
+   "prix_trader": 0.54,
+   "retard_min": 4.3,
+   "token": "86233181082460505887605469975399269446318153415707163213732086111583171062798",
+   "prix_simule": 0.55,
+   "parts": 18.1818,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 02:45 UTC",
+   "sortie": 1.0,
+   "pnl": 8.1818,
+   "ferme_le": "2026-11-29 04:01 UTC",
+   "type": "gagné"
+  },
+  {
+   "date": "2026-11-29 03:20 UTC",
+   "trader": "primm",
+   "marche": "Pittsburgh vs. California: O/U 47.5",
+   "resultat": "Over",
+   "prix_trader": 0.38,
+   "retard_min": 1.4,
+   "token": "35671407502506658212454837129624581358748488872045095866074446325657190636774",
+   "prix_simule": 0.4,
+   "parts": 25.0,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 03:20 UTC",
+   "sortie": 1.0,
+   "pnl": 15.0,
+   "ferme_le": "2026-11-29 04:01 UTC",
+   "type": "gagné"
   }
  ]
 }

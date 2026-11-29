@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 03:55 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 04:01 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 376 | 607 | 359 | 180 | -54.53 $ | -1.5 % | 17 | +1.1 ¢ | 9 min |
-| primm | 2779 | 1220 | 2705 | 1330 | -479.14 $ | -1.8 % | 74 | +3.1 ¢ | 4 min |
+| primm | 2780 | 1220 | 2711 | 1332 | -495.95 $ | -1.8 % | 69 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -606.61 $ sur 30920 $ engagés (-2.0 %)**
+**Total réalisé : -623.43 $ sur 30980 $ engagés (-2.0 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,12 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 03:55 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Pittsburgh vs. California: O/U 47.5 | Over | 0.40 | 1.00 | +15.00 $ |
+| primm | Pittsburgh vs. California: O/U 45.5 | Over | 0.55 | 1.00 | +8.18 $ |
+| primm | Washington vs. Oregon: O/U 41.5 | Under | 0.34 | 0.00 | -10.00 $ |
+| primm | Washington vs. Oregon: O/U 47.5 | Under | 0.59 | 0.00 | -10.00 $ |
+| primm | Pittsburgh vs. California: O/U 47.5 | Under | 0.51 | 0.00 | -10.00 $ |
+| primm | Pittsburgh vs. California: O/U 45.5 | Under | 0.46 | 0.00 | -10.00 $ |
 | primm | Kansas vs. Oklahoma State | Kansas | 0.66 | 0.00 | -10.00 $ |
 | primm | Spread: Oklahoma State (-5.5) | Oklahoma State | 0.50 | 0.00 | -10.00 $ |
 | primm | Spread: Tennessee (-13.5) | Vanderbilt | 0.50 | 0.00 | -10.00 $ |
@@ -35,11 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 03:55 UTC** 
 | primm | Kansas vs. Oklahoma State: O/U 71.5 | Under | 0.55 | 0.00 | -10.00 $ |
 | primm | Kansas vs. Oklahoma State: O/U 69.5 | Under | 0.52 | 0.00 | -10.00 $ |
 | primm | Spread: Indiana (-20.5) | Purdue | 0.56 | 0.00 | -10.00 $ |
-| primm | Spread: Indiana (-23.5) | Purdue | 0.60 | 0.00 | -10.00 $ |
-| primm | Spread: Oklahoma State (-6.5) | Oklahoma State | 0.48 | 0.00 | -10.00 $ |
-| primm | Spread: Oklahoma State (-7.5) | Oklahoma State | 0.42 | 0.00 | -10.00 $ |
-| primm | Tennessee vs. Vanderbilt: O/U 43.5 | Under | 0.51 | 1.00 | +9.61 $ |
-| primm | Spread: Tennessee (-11.5) | Vanderbilt | 0.46 | 0.00 | -10.00 $ |
-| primm | Spread: Indiana (-11.5) | Purdue | 0.44 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
