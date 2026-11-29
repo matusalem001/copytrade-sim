@@ -8654,3 +8654,7 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 22:55 UTC,BreakTheBank,ACHAT,Spread: Trail Blazers (-12.5),Pelicans,0.51,0.52,1.0,6.0,19.2308,10.0,,
 2026-11-29 22:55 UTC,primm,IGNORE,Spread: Colts (-6.5),Colts,0.46,,,147.3,,,,vu trop tard
 2026-11-29 23:05 UTC,BreakTheBank,ACHAT,Counter-Strike: Liquid vs MIBR (BO3) - PGL Major Singapore Stage 2,MIBR,0.5,0.53,3.0,2.6,18.8679,10.0,,
+2026-11-29 23:10 UTC,primm,IGNORE,Spread: Cardinals (-3.5),Cardinals,0.25,0.15,-10.0,4.6,,,,prix a trop chuté (match sans doute joué)
+2026-11-29 23:10 UTC,primm,IGNORE,Spread: Commanders (-1.5),Cardinals,0.47,0.33,-14.0,4.6,,,,prix a trop chuté (match sans doute joué)
+2026-11-29 23:10 UTC,primm,ACHAT,Spread: Seahawks (-13.5),Seahawks,0.49,0.52,3.0,3.0,19.2308,10.0,,
+2026-11-29 23:10 UTC,primm,ACHAT,Seahawks vs. 49ers: O/U 28.5,Under,0.15,0.15,0.0,2.7,66.6667,10.0,,
