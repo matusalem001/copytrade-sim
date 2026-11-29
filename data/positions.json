@@ -598,19 +598,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-11-29 01:00 UTC"
   },
-  "primm|101011343073099354490411651474189240705044940598297959015014841748929385197947": {
-   "date": "2026-11-29 01:25 UTC",
-   "trader": "primm",
-   "marche": "Spread: Pittsburgh (-9.5)",
-   "resultat": "Pittsburgh",
-   "prix_trader": 0.4,
-   "retard_min": 4.5,
-   "token": "101011343073099354490411651474189240705044940598297959015014841748929385197947",
-   "prix_simule": 0.42,
-   "parts": 23.8095,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-29 01:25 UTC"
-  },
   "primm|11510941008554438469509480061629331783216655042374514708720295523607739126662": {
    "date": "2026-11-29 01:25 UTC",
    "trader": "primm",
@@ -702,19 +689,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-11-29 01:35 UTC"
   },
-  "primm|64782065458280471324049704815286655078603266364040301798839414252092085225318": {
-   "date": "2026-11-29 01:45 UTC",
-   "trader": "primm",
-   "marche": "Spread: Pittsburgh (-6.5)",
-   "resultat": "Pittsburgh",
-   "prix_trader": 0.4995,
-   "retard_min": 9.6,
-   "token": "64782065458280471324049704815286655078603266364040301798839414252092085225318",
-   "prix_simule": 0.45,
-   "parts": 22.2222,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-29 01:45 UTC"
-  },
   "primm|38197882526813832951476685619771746796583884625232174923791758483427064635681": {
    "date": "2026-11-29 01:45 UTC",
    "trader": "primm",
@@ -751,19 +725,6 @@
    "token": "21328036012471716073241630959380857677935043747583663553802105992338936796278",
    "prix_simule": 0.47,
    "parts": 21.2766,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-29 01:45 UTC"
-  },
-  "primm|57959546502463911299413716431347529272149421312070323465734045020478569297987": {
-   "date": "2026-11-29 01:45 UTC",
-   "trader": "primm",
-   "marche": "Spread: Pittsburgh (-3.5)",
-   "resultat": "Pittsburgh",
-   "prix_trader": 0.59,
-   "retard_min": 3.8,
-   "token": "57959546502463911299413716431347529272149421312070323465734045020478569297987",
-   "prix_simule": 0.56,
-   "parts": 17.8571,
    "montant": 10.0,
    "ouvert_le": "2026-11-29 01:45 UTC"
   },
@@ -818,32 +779,6 @@
    "parts": 13.5135,
    "montant": 10.0,
    "ouvert_le": "2026-11-29 02:00 UTC"
-  },
-  "primm|3510505290536495858288232524219335341329824207216161459424742595363043354391": {
-   "date": "2026-11-29 02:10 UTC",
-   "trader": "primm",
-   "marche": "Spread: Pittsburgh (-2.5)",
-   "resultat": "Pittsburgh",
-   "prix_trader": 0.38,
-   "retard_min": 7.0,
-   "token": "3510505290536495858288232524219335341329824207216161459424742595363043354391",
-   "prix_simule": 0.4,
-   "parts": 25.0,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-29 02:10 UTC"
-  },
-  "primm|100980152119745992971090888188332502926952983220520533601742079139604409261553": {
-   "date": "2026-11-29 02:10 UTC",
-   "trader": "primm",
-   "marche": "Spread: California (-1.5)",
-   "resultat": "Pittsburgh",
-   "prix_trader": 0.5,
-   "retard_min": 7.0,
-   "token": "100980152119745992971090888188332502926952983220520533601742079139604409261553",
-   "prix_simule": 0.52,
-   "parts": 19.2308,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-29 02:10 UTC"
   },
   "primm|113809559454405343395345431688509096854686210658795296809633633540400995572923": {
    "date": "2026-11-29 02:15 UTC",
@@ -1195,6 +1130,19 @@
    "parts": 17.2414,
    "montant": 10.0,
    "ouvert_le": "2026-11-29 04:10 UTC"
+  },
+  "primm|87940973315824629378810222992071642391786447431519849148022690057112717410797": {
+   "date": "2026-11-29 04:20 UTC",
+   "trader": "primm",
+   "marche": "Washington vs. Oregon",
+   "resultat": "Oregon",
+   "prix_trader": 0.14,
+   "retard_min": 0.6,
+   "token": "87940973315824629378810222992071642391786447431519849148022690057112717410797",
+   "prix_simule": 0.15,
+   "parts": 66.6667,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 04:20 UTC"
   }
  },
  "fermees": [
@@ -53863,6 +53811,91 @@
    "pnl": 15.0,
    "ferme_le": "2026-11-29 04:01 UTC",
    "type": "gagné"
+  },
+  {
+   "date": "2026-11-29 01:25 UTC",
+   "trader": "primm",
+   "marche": "Spread: Pittsburgh (-9.5)",
+   "resultat": "Pittsburgh",
+   "prix_trader": 0.4,
+   "retard_min": 4.5,
+   "token": "101011343073099354490411651474189240705044940598297959015014841748929385197947",
+   "prix_simule": 0.42,
+   "parts": 23.8095,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 01:25 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-11-29 04:20 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-11-29 01:45 UTC",
+   "trader": "primm",
+   "marche": "Spread: Pittsburgh (-6.5)",
+   "resultat": "Pittsburgh",
+   "prix_trader": 0.4995,
+   "retard_min": 9.6,
+   "token": "64782065458280471324049704815286655078603266364040301798839414252092085225318",
+   "prix_simule": 0.45,
+   "parts": 22.2222,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 01:45 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-11-29 04:20 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-11-29 01:45 UTC",
+   "trader": "primm",
+   "marche": "Spread: Pittsburgh (-3.5)",
+   "resultat": "Pittsburgh",
+   "prix_trader": 0.59,
+   "retard_min": 3.8,
+   "token": "57959546502463911299413716431347529272149421312070323465734045020478569297987",
+   "prix_simule": 0.56,
+   "parts": 17.8571,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 01:45 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-11-29 04:20 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-11-29 02:10 UTC",
+   "trader": "primm",
+   "marche": "Spread: Pittsburgh (-2.5)",
+   "resultat": "Pittsburgh",
+   "prix_trader": 0.38,
+   "retard_min": 7.0,
+   "token": "3510505290536495858288232524219335341329824207216161459424742595363043354391",
+   "prix_simule": 0.4,
+   "parts": 25.0,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 02:10 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-11-29 04:20 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-11-29 02:10 UTC",
+   "trader": "primm",
+   "marche": "Spread: California (-1.5)",
+   "resultat": "Pittsburgh",
+   "prix_trader": 0.5,
+   "retard_min": 7.0,
+   "token": "100980152119745992971090888188332502926952983220520533601742079139604409261553",
+   "prix_simule": 0.52,
+   "parts": 19.2308,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 02:10 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-11-29 04:20 UTC",
+   "type": "perdu"
   }
  ]
 }

@@ -8117,3 +8117,10 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 04:10 UTC,primm,ACHAT,Spread: Fresno State (-5.5),Oregon State,0.57,0.66,9.0,3.8,15.1515,10.0,,
 2026-11-29 04:10 UTC,primm,ACHAT,Oregon State vs. Fresno State: O/U 50.5,Over,0.6,0.58,-2.0,2.1,17.2414,10.0,,
 2026-11-29 04:15 UTC,primm,IGNORE,Tennessee vs. Vanderbilt: O/U 39.5,Under,0.52,,,133.0,,,,vu trop tard
+2026-11-29 04:20 UTC,primm,IGNORE,Spread: Oklahoma State (-1.5),Kansas,0.56,,,74.3,,,,vu trop tard
+2026-11-29 04:20 UTC,primm,ACHAT,Washington vs. Oregon,Oregon,0.14,0.15,1.0,0.6,66.6667,10.0,,
+2026-11-29 04:20 UTC,primm,REGLEMENT,Spread: Pittsburgh (-9.5),Pittsburgh,,0.42,,,23.8095,0.0,-10.0,perdu
+2026-11-29 04:20 UTC,primm,REGLEMENT,Spread: Pittsburgh (-6.5),Pittsburgh,,0.45,,,22.2222,0.0,-10.0,perdu
+2026-11-29 04:20 UTC,primm,REGLEMENT,Spread: Pittsburgh (-3.5),Pittsburgh,,0.56,,,17.8571,0.0,-10.0,perdu
+2026-11-29 04:20 UTC,primm,REGLEMENT,Spread: Pittsburgh (-2.5),Pittsburgh,,0.4,,,25.0,0.0,-10.0,perdu
+2026-11-29 04:20 UTC,primm,REGLEMENT,Spread: California (-1.5),Pittsburgh,,0.52,,,19.2308,0.0,-10.0,perdu
