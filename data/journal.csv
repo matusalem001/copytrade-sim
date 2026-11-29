@@ -8663,3 +8663,8 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 23:21 UTC,primm,IGNORE,Spread: Texans (-1.5),Ravens,0.45,,,129.5,,,,vu trop tard
 2026-11-29 23:21 UTC,primm,REGLEMENT,Patriots vs. Chargers: O/U 30.5,Over,,0.69,,,14.4928,14.49,4.49,gagné
 2026-11-29 23:25 UTC,primm,REGLEMENT,Patriots vs. Chargers: O/U 36.5,Over,,0.51,,,19.6078,19.61,9.61,gagné
+2026-11-29 23:30 UTC,primm,ACHAT,Spread: Browns (-3.5),Raiders,0.42,0.43,1.0,6.0,23.2558,10.0,,
+2026-11-29 23:30 UTC,primm,ACHAT,Raiders vs. Browns: O/U 34.5,Under,0.41,0.42,1.0,4.6,23.8095,10.0,,
+2026-11-29 23:30 UTC,primm,ACHAT,Spread: Seahawks (-7.5),49ers,0.31,0.37,6.0,0.6,27.027,10.0,,
+2026-11-29 23:30 UTC,BreakTheBank,REGLEMENT,Heat vs. Cavaliers,Cavaliers,,0.51,,,19.6078,0.0,-10.0,perdu
+2026-11-29 23:30 UTC,BreakTheBank,REGLEMENT,Spread: Cavaliers (-2.5),Cavaliers,,0.46,,,21.7391,0.0,-10.0,perdu

@@ -455,32 +455,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-11-29 20:15 UTC"
   },
-  "BreakTheBank|63086340633867374166296916716767345159121388286341018941116828465599669741959": {
-   "date": "2026-11-29 20:30 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Heat vs. Cavaliers",
-   "resultat": "Cavaliers",
-   "prix_trader": 0.5,
-   "retard_min": 4.0,
-   "token": "63086340633867374166296916716767345159121388286341018941116828465599669741959",
-   "prix_simule": 0.51,
-   "parts": 19.6078,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-29 20:30 UTC"
-  },
-  "BreakTheBank|25661418471780264777148159972141922799578426054373683555026715692547231664511": {
-   "date": "2026-11-29 20:30 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Spread: Cavaliers (-2.5)",
-   "resultat": "Cavaliers",
-   "prix_trader": 0.44,
-   "retard_min": 3.4,
-   "token": "25661418471780264777148159972141922799578426054373683555026715692547231664511",
-   "prix_simule": 0.46,
-   "parts": 21.7391,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-29 20:30 UTC"
-  },
   "BreakTheBank|13057864097725041021348674776849103139666406395773658257455457625675269236889": {
    "date": "2026-11-29 20:35 UTC",
    "trader": "BreakTheBank",
@@ -1143,6 +1117,45 @@
    "parts": 19.2308,
    "montant": 10.0,
    "ouvert_le": "2026-11-29 23:21 UTC"
+  },
+  "primm|32224823123004235967183498443107713189897636945311839522022332885924883165086": {
+   "date": "2026-11-29 23:30 UTC",
+   "trader": "primm",
+   "marche": "Spread: Browns (-3.5)",
+   "resultat": "Raiders",
+   "prix_trader": 0.42,
+   "retard_min": 6.0,
+   "token": "32224823123004235967183498443107713189897636945311839522022332885924883165086",
+   "prix_simule": 0.43,
+   "parts": 23.2558,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 23:30 UTC"
+  },
+  "primm|74347130302867836804598046006303362264840635138163786841185454265922331725546": {
+   "date": "2026-11-29 23:30 UTC",
+   "trader": "primm",
+   "marche": "Raiders vs. Browns: O/U 34.5",
+   "resultat": "Under",
+   "prix_trader": 0.41,
+   "retard_min": 4.6,
+   "token": "74347130302867836804598046006303362264840635138163786841185454265922331725546",
+   "prix_simule": 0.42,
+   "parts": 23.8095,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 23:30 UTC"
+  },
+  "primm|21649784914178077561758904024688234127910105351200175700022231203184936588229": {
+   "date": "2026-11-29 23:30 UTC",
+   "trader": "primm",
+   "marche": "Spread: Seahawks (-7.5)",
+   "resultat": "49ers",
+   "prix_trader": 0.31,
+   "retard_min": 0.6,
+   "token": "21649784914178077561758904024688234127910105351200175700022231203184936588229",
+   "prix_simule": 0.37,
+   "parts": 27.027,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 23:30 UTC"
   }
  },
  "fermees": [
@@ -57177,6 +57190,40 @@
    "pnl": 9.6078,
    "ferme_le": "2026-11-29 23:25 UTC",
    "type": "gagné"
+  },
+  {
+   "date": "2026-11-29 20:30 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Heat vs. Cavaliers",
+   "resultat": "Cavaliers",
+   "prix_trader": 0.5,
+   "retard_min": 4.0,
+   "token": "63086340633867374166296916716767345159121388286341018941116828465599669741959",
+   "prix_simule": 0.51,
+   "parts": 19.6078,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 20:30 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-11-29 23:30 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-11-29 20:30 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Cavaliers (-2.5)",
+   "resultat": "Cavaliers",
+   "prix_trader": 0.44,
+   "retard_min": 3.4,
+   "token": "25661418471780264777148159972141922799578426054373683555026715692547231664511",
+   "prix_simule": 0.46,
+   "parts": 21.7391,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 20:30 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-11-29 23:30 UTC",
+   "type": "perdu"
   }
  ]
 }
