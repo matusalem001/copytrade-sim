@@ -7977,3 +7977,10 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-29 00:55 UTC,primm,REGLEMENT,Spread: Michigan State (-1.5),Michigan State,,0.48,,,20.8333,20.83,10.83,gagné
 2026-11-29 00:55 UTC,primm,REGLEMENT,Spread: Rutgers (-7.5),Michigan State,,0.67,,,14.9254,14.93,4.93,gagné
 2026-11-29 00:55 UTC,primm,REGLEMENT,Spread: Rutgers (-6.5),Michigan State,,0.44,,,22.7273,22.73,12.73,gagné
+2026-11-29 01:00 UTC,primm,IGNORE,Spread: BYU (-23.5),Cincinnati,0.59,,,117.0,,,,vu trop tard
+2026-11-29 01:00 UTC,primm,IGNORE,Spread: BYU (-24.5),Cincinnati,0.51,,,111.8,,,,vu trop tard
+2026-11-29 01:00 UTC,primm,ACHAT,Spread: Alabama (-2.5),Auburn,0.35,0.4,5.0,5.5,25.0,10.0,,
+2026-11-29 01:00 UTC,primm,ACHAT,Spread: Alabama (-5.5),Auburn,0.47,0.51,4.0,5.0,19.6078,10.0,,
+2026-11-29 01:00 UTC,primm,ACHAT,Spread: Boise State (-21.5),Colorado State,0.63,0.64,1.0,0.3,15.625,10.0,,
+2026-11-29 01:01 UTC,primm,REGLEMENT,Spread: Missouri (-3.5),Missouri,,0.4,,,25.0,0.0,-10.0,perdu
+2026-11-29 01:01 UTC,primm,REGLEMENT,Spread: Missouri (-1.5),Oklahoma,,0.54,,,18.5185,18.52,8.52,gagné

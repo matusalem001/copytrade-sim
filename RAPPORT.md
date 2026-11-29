@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 00:55 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 01:01 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 376 | 607 | 359 | 180 | -54.53 $ | -1.5 % | 17 | +1.1 ¢ | 9 min |
-| primm | 2720 | 1208 | 2650 | 1306 | -368.21 $ | -1.4 % | 70 | +3.1 ¢ | 4 min |
+| primm | 2723 | 1210 | 2652 | 1307 | -369.69 $ | -1.4 % | 71 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -495.69 $ sur 30370 $ engagés (-1.6 %)**
+**Total réalisé : -497.17 $ sur 30390 $ engagés (-1.6 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,8 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 00:55 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Spread: Missouri (-1.5) | Oklahoma | 0.54 | 1.00 | +8.52 $ |
+| primm | Spread: Missouri (-3.5) | Missouri | 0.40 | 0.00 | -10.00 $ |
 | primm | Spread: Rutgers (-6.5) | Michigan State | 0.44 | 1.00 | +12.73 $ |
 | primm | Spread: Rutgers (-7.5) | Michigan State | 0.67 | 1.00 | +4.93 $ |
 | primm | Spread: Michigan State (-1.5) | Michigan State | 0.48 | 1.00 | +10.83 $ |
@@ -39,7 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-29 00:55 UTC** 
 | primm | UAB vs. North Texas: O/U 43.5 | Under | 0.58 | 1.00 | +7.24 $ |
 | primm | Spread: North Texas (-6.5) | North Texas | 0.40 | 1.00 | +15.00 $ |
 | primm | Spread: North Texas (-4.5) | North Texas | 0.44 | 1.00 | +12.73 $ |
-| primm | UAB vs. North Texas | North Texas | 0.57 | 1.00 | +7.54 $ |
-| primm | Spread: North Texas (-5.5) | North Texas | 0.42 | 1.00 | +13.81 $ |
 
 Journal complet : `data/journal.csv`
