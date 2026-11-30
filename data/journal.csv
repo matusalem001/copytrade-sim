@@ -8789,3 +8789,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-30 03:40 UTC,primm,IGNORE,Spread: Seahawks (-10.5),49ers,0.54,,,247.5,,,,vu trop tard
 2026-11-30 03:40 UTC,primm,ACHAT,Spread: Browns (-2.5),Raiders,0.43,0.4,-3.0,8.3,25.0,10.0,,
 2026-11-30 03:40 UTC,primm,ACHAT,Raiders vs. Browns: O/U 38.5,Over,0.34,0.34,0.0,0.5,29.4118,10.0,,
+2026-11-30 03:45 UTC,primm,IGNORE,Spread: Commanders (-7.5),Commanders,0.3,,,302.4,,,,vu trop tard
