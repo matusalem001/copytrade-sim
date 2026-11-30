@@ -234,19 +234,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-11-29 20:00 UTC"
   },
-  "BreakTheBank|112161380589319149221838861761113561345269527688502402637104511177190972451686": {
-   "date": "2026-11-29 23:05 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Counter-Strike: Liquid vs MIBR (BO3) - PGL Major Singapore Stage 2",
-   "resultat": "MIBR",
-   "prix_trader": 0.5,
-   "retard_min": 2.6,
-   "token": "112161380589319149221838861761113561345269527688502402637104511177190972451686",
-   "prix_simule": 0.53,
-   "parts": 18.8679,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-29 23:05 UTC"
-  },
   "BreakTheBank|106367877783314708317653955173742855379442960780353914799371079817569528671956": {
    "date": "2026-11-29 23:21 UTC",
    "trader": "BreakTheBank",
@@ -57908,6 +57895,23 @@
    "pnl": -10.0,
    "ferme_le": "2026-11-30 04:45 UTC",
    "type": "perdu"
+  },
+  {
+   "date": "2026-11-29 23:05 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Counter-Strike: Liquid vs MIBR (BO3) - PGL Major Singapore Stage 2",
+   "resultat": "MIBR",
+   "prix_trader": 0.5,
+   "retard_min": 2.6,
+   "token": "112161380589319149221838861761113561345269527688502402637104511177190972451686",
+   "prix_simule": 0.53,
+   "parts": 18.8679,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 23:05 UTC",
+   "sortie": 1.0,
+   "pnl": 8.8679,
+   "ferme_le": "2026-11-30 08:15 UTC",
+   "type": "gagné"
   }
  ]
 }
