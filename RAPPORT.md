@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-30 19:30 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-30 19:35 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 411 | 647 | 387 | 195 | -35.48 $ | -0.9 % | 24 | +1.2 ¢ | 9 min |
+| BreakTheBank | 411 | 647 | 390 | 197 | +18.65 $ | +0.5 % | 21 | +1.2 ¢ | 9 min |
 | primm | 2978 | 1385 | 2978 | 1478 | -197.04 $ | -0.7 % | 0 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -305.46 $ sur 33930 $ engagés (-0.9 %)**
+**Total réalisé : -251.33 $ sur 33960 $ engagés (-0.7 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,9 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-30 19:30 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| BreakTheBank | Will Javokhir Sindarov win on 2026-11-30 at FIDE World Chess Championship 2026? | Yes | 0.18 | 1.00 | +45.56 $ |
+| BreakTheBank | Will Gukesh Dommaraju win on 2026-11-30 at FIDE World Chess Championship 2026? | Yes | 0.18 | 0.00 | -10.00 $ |
+| BreakTheBank | Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-11-30? | No | 0.35 | 1.00 | +18.57 $ |
 | BreakTheBank | Counter-Strike: 100 Thieves vs PVISION (BO3) - PGL Major Singapore Stage 2 | PVISION | 0.52 | 0.00 | -10.00 $ |
 | BreakTheBank | Counter-Strike: Liquid vs MIBR (BO3) - PGL Major Singapore Stage 2 | MIBR | 0.53 | 1.00 | +8.87 $ |
 | primm | Raiders vs. Browns: O/U 34.5 | Over | 0.67 | 0.00 | -10.00 $ |
@@ -38,8 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-30 19:30 UTC** 
 | BreakTheBank | Spread: Browns (-7.5) | Browns | 0.44 | 0.00 | -10.00 $ |
 | primm | Raiders vs. Browns: O/U 34.5 | Under | 0.42 | 1.00 | +13.81 $ |
 | primm | Spread: Browns (-3.5) | Raiders | 0.43 | 1.00 | +13.26 $ |
-| primm | Raiders vs. Browns: O/U 40.5 | Under | 0.58 | 1.00 | +7.24 $ |
-| primm | Raiders vs. Browns: O/U 28.5 | Under | 0.44 | 0.00 | -10.00 $ |
-| primm | Raiders vs. Browns: O/U 28.5 | Over | 0.62 | 1.00 | +6.13 $ |
 
 Journal complet : `data/journal.csv`

@@ -8843,3 +8843,6 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-30 17:45 UTC,BreakTheBank,IGNORE,Pelicans vs. Trail Blazers,Pelicans,0.17,,,1131.5,,,,vu trop tard
 2026-11-30 18:20 UTC,BreakTheBank,ACHAT,Nuggets vs. Pistons,Pistons,0.55,0.56,1.0,1.7,17.8571,10.0,,
 2026-11-30 18:40 UTC,BreakTheBank,IGNORE,Counter-Strike: 100 Thieves vs PVISION (BO3) - PGL Major Singapore Stage 2,PVISION,0.53,,,497.0,,,,vu trop tard
+2026-11-30 19:35 UTC,BreakTheBank,REGLEMENT,Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-11-30?,No,,0.35,,,28.5714,28.57,18.57,gagné
+2026-11-30 19:35 UTC,BreakTheBank,REGLEMENT,Will Gukesh Dommaraju win on 2026-11-30 at FIDE World Chess Championship 2026?,Yes,,0.18,,,55.5556,0.0,-10.0,perdu
+2026-11-30 19:35 UTC,BreakTheBank,REGLEMENT,Will Javokhir Sindarov win on 2026-11-30 at FIDE World Chess Championship 2026?,Yes,,0.18,,,55.5556,55.56,45.56,gagné
