@@ -8766,3 +8766,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-30 01:55 UTC,primm,IGNORE,Spread: 49ers (-2.5),Seahawks,0.425,,,109.8,,,,vu trop tard
 2026-11-30 02:10 UTC,primm,ACHAT,Spread: Browns (-1.5),Raiders,0.34,0.35,1.0,0.1,28.5714,10.0,,
 2026-11-30 02:10 UTC,BreakTheBank,REGLEMENT,Spread: Trail Blazers (-13.5),Pelicans,,0.56,,,17.8571,17.86,7.86,gagné
+2026-11-30 02:15 UTC,BreakTheBank,REGLEMENT,Pelicans vs. Trail Blazers,Pelicans,,0.18,,,55.5556,0.0,-10.0,perdu
+2026-11-30 02:15 UTC,BreakTheBank,REGLEMENT,Spread: Trail Blazers (-12.5),Pelicans,,0.52,,,19.2308,19.23,9.23,gagné

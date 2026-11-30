@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-30 02:10 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-30 02:15 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 405 | 627 | 382 | 193 | -23.58 $ | -0.6 % | 23 | +1.2 ¢ | 9 min |
+| BreakTheBank | 405 | 627 | 384 | 194 | -24.35 $ | -0.6 % | 21 | +1.2 ¢ | 9 min |
 | primm | 2966 | 1374 | 2955 | 1463 | -289.40 $ | -1.0 % | 11 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -385.92 $ sur 33650 $ engagés (-1.1 %)**
+**Total réalisé : -386.69 $ sur 33670 $ engagés (-1.1 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,8 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-30 02:10 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| BreakTheBank | Spread: Trail Blazers (-12.5) | Pelicans | 0.52 | 1.00 | +9.23 $ |
+| BreakTheBank | Pelicans vs. Trail Blazers | Pelicans | 0.18 | 0.00 | -10.00 $ |
 | BreakTheBank | Spread: Trail Blazers (-13.5) | Pelicans | 0.56 | 1.00 | +7.86 $ |
 | primm | Seahawks vs. 49ers | Seahawks | 0.46 | 0.00 | -10.00 $ |
 | primm | Seahawks vs. 49ers: O/U 40.5 | Over | 0.52 | 0.00 | -10.00 $ |
@@ -39,7 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-30 02:10 UTC** 
 | BreakTheBank | Seahawks vs. 49ers: O/U 40.5 | Under | 0.52 | 1.00 | +9.23 $ |
 | BreakTheBank | Spread: Seahawks (-1.5) | 49ers | 0.52 | 1.00 | +9.23 $ |
 | BreakTheBank | Seahawks vs. 49ers: O/U 38.5 | Under | 0.44 | 1.00 | +12.73 $ |
-| BreakTheBank | Seahawks vs. 49ers | 49ers | 0.49 | 1.00 | +10.41 $ |
-| primm | Spread: Seahawks (-2.5) | Seahawks | 0.48 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
