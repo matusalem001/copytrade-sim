@@ -376,6 +376,19 @@
    "parts": 25.0,
    "montant": 10.0,
    "ouvert_le": "2026-11-30 23:35 UTC"
+  },
+  "BreakTheBank|13868447952996565963308906141662013270038128799078258871903087875894354772056": {
+   "date": "2026-11-30 23:50 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Pistons (-1.5)",
+   "resultat": "Pistons",
+   "prix_trader": 0.61,
+   "retard_min": 6.0,
+   "token": "13868447952996565963308906141662013270038128799078258871903087875894354772056",
+   "prix_simule": 0.62,
+   "parts": 16.129,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-30 23:50 UTC"
   }
  },
  "fermees": [
