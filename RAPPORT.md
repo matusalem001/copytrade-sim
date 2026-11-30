@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-30 00:30 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-30 00:35 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 404 | 627 | 376 | 187 | -84.77 $ | -2.3 % | 28 | +1.2 ¢ | 9 min |
-| primm | 2959 | 1368 | 2922 | 1452 | -185.03 $ | -0.6 % | 37 | +3.1 ¢ | 4 min |
+| primm | 2959 | 1368 | 2925 | 1453 | -194.63 $ | -0.7 % | 34 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -342.75 $ sur 33260 $ engagés (-1.0 %)**
+**Total réalisé : -352.34 $ sur 33290 $ engagés (-1.1 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,9 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-30 00:30 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Seahawks vs. 49ers: O/U 34.5 | Under | 0.38 | 0.00 | -10.00 $ |
+| primm | Commanders vs. Cardinals: O/U 40.5 | Under | 0.53 | 0.00 | -10.00 $ |
+| primm | Commanders vs. Cardinals: O/U 42.5 | Over | 0.49 | 1.00 | +10.41 $ |
 | primm | Spread: Chargers (-1.5) | Chargers | 0.55 | 0.00 | -10.00 $ |
 | primm | Spread: Patriots (-2.5) | Chargers | 0.44 | 0.00 | -10.00 $ |
 | primm | Commanders vs. Cardinals: O/U 34.5 | Over | 0.51 | 1.00 | +9.61 $ |
@@ -38,8 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-30 00:30 UTC** 
 | BreakTheBank | Spread: Spurs (-3.5) | Spurs | 0.51 | 1.00 | +9.61 $ |
 | BreakTheBank | Spread: Spurs (-4.5) | Spurs | 0.48 | 1.00 | +10.83 $ |
 | primm | Patriots vs. Chargers: O/U 42.5 | Over | 0.78 | 1.00 | +2.82 $ |
-| primm | Patriots vs. Chargers: O/U 40.5 | Over | 0.40 | 1.00 | +15.00 $ |
-| primm | Patriots vs. Chargers: O/U 38.5 | Over | 0.46 | 1.00 | +11.74 $ |
-| BreakTheBank | Spread: Lakers (-5.5) | Grizzlies | 0.53 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`

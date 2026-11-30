@@ -8713,3 +8713,6 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-30 00:30 UTC,primm,IGNORE,Spread: 49ers (-4.5),49ers,0.373,0.056,-31.7,16.7,,,,prix a trop chuté (match sans doute joué)
 2026-11-30 00:30 UTC,primm,REGLEMENT,Spread: Patriots (-2.5),Chargers,,0.44,,,22.7273,0.0,-10.0,perdu
 2026-11-30 00:30 UTC,primm,REGLEMENT,Spread: Chargers (-1.5),Chargers,,0.55,,,18.1818,0.0,-10.0,perdu
+2026-11-30 00:35 UTC,primm,REGLEMENT,Commanders vs. Cardinals: O/U 42.5,Over,,0.49,,,20.4082,20.41,10.41,gagné
+2026-11-30 00:35 UTC,primm,REGLEMENT,Commanders vs. Cardinals: O/U 40.5,Under,,0.53,,,18.8679,0.0,-10.0,perdu
+2026-11-30 00:35 UTC,primm,REGLEMENT,Seahawks vs. 49ers: O/U 34.5,Under,,0.38,,,26.3158,0.0,-10.0,perdu
