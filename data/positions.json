@@ -273,19 +273,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-11-29 22:40 UTC"
   },
-  "BreakTheBank|93755807514637792224175437039676559133404846469226392429657087039071029288736": {
-   "date": "2026-11-29 22:50 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Spread: Trail Blazers (-13.5)",
-   "resultat": "Pelicans",
-   "prix_trader": 0.55,
-   "retard_min": 2.8,
-   "token": "93755807514637792224175437039676559133404846469226392429657087039071029288736",
-   "prix_simule": 0.56,
-   "parts": 17.8571,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-29 22:50 UTC"
-  },
   "BreakTheBank|10393132068414594892413926873060954988591682007458734902989356469817798665154": {
    "date": "2026-11-29 22:55 UTC",
    "trader": "BreakTheBank",
@@ -441,6 +428,19 @@
    "parts": 22.7273,
    "montant": 10.0,
    "ouvert_le": "2026-11-30 01:50 UTC"
+  },
+  "primm|97703200208280183970761205153834819621377988760158959998048845350189875840912": {
+   "date": "2026-11-30 02:10 UTC",
+   "trader": "primm",
+   "marche": "Spread: Browns (-1.5)",
+   "resultat": "Raiders",
+   "prix_trader": 0.34,
+   "retard_min": 0.1,
+   "token": "97703200208280183970761205153834819621377988760158959998048845350189875840912",
+   "prix_simule": 0.35,
+   "parts": 28.5714,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-30 02:10 UTC"
   }
  },
  "fermees": [
@@ -57631,6 +57631,23 @@
    "pnl": -10.0,
    "ferme_le": "2026-11-30 01:00 UTC",
    "type": "perdu"
+  },
+  {
+   "date": "2026-11-29 22:50 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Trail Blazers (-13.5)",
+   "resultat": "Pelicans",
+   "prix_trader": 0.55,
+   "retard_min": 2.8,
+   "token": "93755807514637792224175437039676559133404846469226392429657087039071029288736",
+   "prix_simule": 0.56,
+   "parts": 17.8571,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 22:50 UTC",
+   "sortie": 1.0,
+   "pnl": 7.8571,
+   "ferme_le": "2026-11-30 02:10 UTC",
+   "type": "gagné"
   }
  ]
 }

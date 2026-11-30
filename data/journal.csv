@@ -8764,3 +8764,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-30 01:50 UTC,primm,IGNORE,Spread: Browns (-7.5),Browns,0.47,0.42,-5.0,4.1,,,,prix a trop chuté (match sans doute joué)
 2026-11-30 01:50 UTC,primm,ACHAT,Raiders vs. Browns: O/U 28.5,Under,0.36,0.44,8.0,3.2,22.7273,10.0,,
 2026-11-30 01:55 UTC,primm,IGNORE,Spread: 49ers (-2.5),Seahawks,0.425,,,109.8,,,,vu trop tard
+2026-11-30 02:10 UTC,primm,ACHAT,Spread: Browns (-1.5),Raiders,0.34,0.35,1.0,0.1,28.5714,10.0,,
+2026-11-30 02:10 UTC,BreakTheBank,REGLEMENT,Spread: Trail Blazers (-13.5),Pelicans,,0.56,,,17.8571,17.86,7.86,gagné
