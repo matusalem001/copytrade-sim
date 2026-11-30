@@ -234,19 +234,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-11-29 20:00 UTC"
   },
-  "BreakTheBank|106367877783314708317653955173742855379442960780353914799371079817569528671956": {
-   "date": "2026-11-29 23:21 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Counter-Strike: 100 Thieves vs PVISION (BO3) - PGL Major Singapore Stage 2",
-   "resultat": "PVISION",
-   "prix_trader": 0.51,
-   "retard_min": 5.3,
-   "token": "106367877783314708317653955173742855379442960780353914799371079817569528671956",
-   "prix_simule": 0.52,
-   "parts": 19.2308,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-29 23:21 UTC"
-  },
   "BreakTheBank|15715016002944768212124627866695924851863107402089526410496109387751275984550": {
    "date": "2026-11-30 13:05 UTC",
    "trader": "BreakTheBank",
@@ -57951,6 +57938,23 @@
    "pnl": 8.8679,
    "ferme_le": "2026-11-30 08:15 UTC",
    "type": "gagné"
+  },
+  {
+   "date": "2026-11-29 23:21 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Counter-Strike: 100 Thieves vs PVISION (BO3) - PGL Major Singapore Stage 2",
+   "resultat": "PVISION",
+   "prix_trader": 0.51,
+   "retard_min": 5.3,
+   "token": "106367877783314708317653955173742855379442960780353914799371079817569528671956",
+   "prix_simule": 0.52,
+   "parts": 19.2308,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-29 23:21 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-11-30 14:50 UTC",
+   "type": "perdu"
   }
  ]
 }
