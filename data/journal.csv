@@ -8822,3 +8822,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-30 09:45 UTC,BreakTheBank,IGNORE,Seahawks vs. 49ers: O/U 38.5,Under,0.43,,,751.1,,,,vu trop tard
 2026-11-30 10:35 UTC,BreakTheBank,IGNORE,Spread: Suns (-3.5),Jazz,0.45,,,755.6,,,,vu trop tard
 2026-11-30 10:55 UTC,BreakTheBank,IGNORE,Seahawks vs. 49ers: O/U 40.5,Under,0.51,,,815.6,,,,vu trop tard
+2026-11-30 13:05 UTC,BreakTheBank,ACHAT,Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-11-30?,No,0.34,0.35,1.0,5.0,28.5714,10.0,,
+2026-11-30 13:05 UTC,BreakTheBank,ACHAT,Will Gukesh Dommaraju win on 2026-11-30 at FIDE World Chess Championship 2026?,Yes,0.16,0.18,2.0,4.7,55.5556,10.0,,
