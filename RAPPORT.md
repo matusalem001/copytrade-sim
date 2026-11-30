@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-30 00:55 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-30 01:00 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 404 | 627 | 381 | 192 | -31.44 $ | -0.8 % | 23 | +1.2 ¢ | 9 min |
-| primm | 2959 | 1368 | 2952 | 1463 | -259.40 $ | -0.9 % | 7 | +3.1 ¢ | 4 min |
+| primm | 2959 | 1368 | 2955 | 1463 | -289.40 $ | -1.0 % | 4 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -363.78 $ sur 33610 $ engagés (-1.1 %)**
+**Total réalisé : -393.78 $ sur 33640 $ engagés (-1.2 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,9 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-30 00:55 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Seahawks vs. 49ers | Seahawks | 0.46 | 0.00 | -10.00 $ |
+| primm | Seahawks vs. 49ers: O/U 40.5 | Over | 0.52 | 0.00 | -10.00 $ |
+| primm | Spread: 49ers (-2.5) | Seahawks | 0.59 | 0.00 | -10.00 $ |
 | primm | Seahawks vs. 49ers | 49ers | 0.65 | 1.00 | +5.38 $ |
 | primm | Spread: Seahawks (-9.5) | 49ers | 0.52 | 1.00 | +9.23 $ |
 | primm | Spread: Seahawks (-10.5) | 49ers | 0.61 | 1.00 | +6.39 $ |
@@ -38,8 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-30 00:55 UTC** 
 | BreakTheBank | Seahawks vs. 49ers | 49ers | 0.49 | 1.00 | +10.41 $ |
 | primm | Spread: Seahawks (-2.5) | Seahawks | 0.48 | 0.00 | -10.00 $ |
 | primm | Seahawks vs. 49ers: O/U 44.5 | Over | 0.40 | 0.00 | -10.00 $ |
-| primm | Spread: 49ers (-1.5) | Seahawks | 0.56 | 0.00 | -10.00 $ |
-| primm | Spread: Commanders (-4.5) | Commanders | 0.48 | 1.00 | +10.83 $ |
-| primm | Spread: Commanders (-7.5) | Commanders | 0.47 | 1.00 | +11.28 $ |
 
 Journal complet : `data/journal.csv`
