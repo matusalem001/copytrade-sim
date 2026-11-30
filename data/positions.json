@@ -298,6 +298,19 @@
    "parts": 13.8889,
    "montant": 10.0,
    "ouvert_le": "2026-11-30 16:20 UTC"
+  },
+  "BreakTheBank|105669297936904737175373880951575053033613075437504467423321399743648509199398": {
+   "date": "2026-11-30 18:20 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Nuggets vs. Pistons",
+   "resultat": "Pistons",
+   "prix_trader": 0.55,
+   "retard_min": 1.7,
+   "token": "105669297936904737175373880951575053033613075437504467423321399743648509199398",
+   "prix_simule": 0.56,
+   "parts": 17.8571,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-30 18:20 UTC"
   }
  },
  "fermees": [
