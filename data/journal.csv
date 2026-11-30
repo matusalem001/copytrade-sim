@@ -8725,3 +8725,26 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-30 00:45 UTC,primm,REGLEMENT,Spread: Commanders (-5.5),Cardinals,,0.41,,,24.3902,0.0,-10.0,perdu
 2026-11-30 00:45 UTC,primm,REGLEMENT,Spread: Commanders (-7.5),Commanders,,0.47,,,21.2766,21.28,11.28,gagné
 2026-11-30 00:45 UTC,primm,REGLEMENT,Spread: Commanders (-4.5),Commanders,,0.48,,,20.8333,20.83,10.83,gagné
+2026-11-30 00:55 UTC,primm,REGLEMENT,Spread: 49ers (-1.5),Seahawks,,0.56,,,17.8571,0.0,-10.0,perdu
+2026-11-30 00:55 UTC,primm,REGLEMENT,Seahawks vs. 49ers: O/U 44.5,Over,,0.4,,,25.0,0.0,-10.0,perdu
+2026-11-30 00:55 UTC,primm,REGLEMENT,Spread: Seahawks (-2.5),Seahawks,,0.48,,,20.8333,0.0,-10.0,perdu
+2026-11-30 00:55 UTC,BreakTheBank,REGLEMENT,Seahawks vs. 49ers,49ers,,0.49,,,20.4082,20.41,10.41,gagné
+2026-11-30 00:55 UTC,BreakTheBank,REGLEMENT,Seahawks vs. 49ers: O/U 38.5,Under,,0.44,,,22.7273,22.73,12.73,gagné
+2026-11-30 00:55 UTC,BreakTheBank,REGLEMENT,Spread: Seahawks (-1.5),49ers,,0.52,,,19.2308,19.23,9.23,gagné
+2026-11-30 00:55 UTC,BreakTheBank,REGLEMENT,Seahawks vs. 49ers: O/U 40.5,Under,,0.52,,,19.2308,19.23,9.23,gagné
+2026-11-30 00:55 UTC,primm,REGLEMENT,Seahawks vs. 49ers: O/U 44.5,Under,,0.75,,,13.3333,13.33,3.33,gagné
+2026-11-30 00:55 UTC,primm,REGLEMENT,Spread: 49ers (-4.5),Seahawks,,0.66,,,15.1515,15.15,5.15,gagné
+2026-11-30 00:55 UTC,primm,REGLEMENT,Seahawks vs. 49ers: O/U 40.5,Under,,0.67,,,14.9254,14.93,4.93,gagné
+2026-11-30 00:55 UTC,primm,REGLEMENT,Spread: Seahawks (-1.5),Seahawks,,0.61,,,16.3934,0.0,-10.0,perdu
+2026-11-30 00:55 UTC,primm,REGLEMENT,Spread: Seahawks (-6.5),Seahawks,,0.47,,,21.2766,0.0,-10.0,perdu
+2026-11-30 00:55 UTC,primm,REGLEMENT,Spread: Seahawks (-3.5),Seahawks,,0.57,,,17.5439,0.0,-10.0,perdu
+2026-11-30 00:55 UTC,primm,REGLEMENT,Spread: Seahawks (-5.5),Seahawks,,0.5,,,20.0,0.0,-10.0,perdu
+2026-11-30 00:55 UTC,primm,REGLEMENT,Spread: Seahawks (-14.5),Seahawks,,0.39,,,25.641,0.0,-10.0,perdu
+2026-11-30 00:55 UTC,primm,REGLEMENT,Spread: Seahawks (-10.5),Seahawks,,0.53,,,18.8679,0.0,-10.0,perdu
+2026-11-30 00:55 UTC,primm,REGLEMENT,Spread: Seahawks (-17.5),Seahawks,,0.589,,,16.9779,0.0,-10.0,perdu
+2026-11-30 00:55 UTC,primm,REGLEMENT,Spread: Seahawks (-16.5),Seahawks,,0.63,,,15.873,0.0,-10.0,perdu
+2026-11-30 00:55 UTC,primm,REGLEMENT,Spread: Seahawks (-13.5),Seahawks,,0.52,,,19.2308,0.0,-10.0,perdu
+2026-11-30 00:55 UTC,primm,REGLEMENT,Spread: Seahawks (-7.5),49ers,,0.37,,,27.027,27.03,17.03,gagné
+2026-11-30 00:55 UTC,primm,REGLEMENT,Spread: Seahawks (-10.5),49ers,,0.61,,,16.3934,16.39,6.39,gagné
+2026-11-30 00:55 UTC,primm,REGLEMENT,Spread: Seahawks (-9.5),49ers,,0.52,,,19.2308,19.23,9.23,gagné
+2026-11-30 00:55 UTC,primm,REGLEMENT,Seahawks vs. 49ers,49ers,,0.65,,,15.3846,15.38,5.38,gagné
