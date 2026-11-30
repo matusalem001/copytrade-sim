@@ -247,19 +247,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-11-30 15:45 UTC"
   },
-  "BreakTheBank|83719750880199837363938391049028865027390938333093354575668530853101084826592": {
-   "date": "2026-11-30 16:20 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Counter-Strike: Hype Tech vs Lunacy Team (BO3) - CCT Europe Series #15 Group Stage",
-   "resultat": "Hype Tech",
-   "prix_trader": 0.7,
-   "retard_min": 5.9,
-   "token": "83719750880199837363938391049028865027390938333093354575668530853101084826592",
-   "prix_simule": 0.72,
-   "parts": 13.8889,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-30 16:20 UTC"
-  },
   "BreakTheBank|105669297936904737175373880951575053033613075437504467423321399743648509199398": {
    "date": "2026-11-30 18:20 UTC",
    "trader": "BreakTheBank",
@@ -58005,6 +57992,23 @@
    "sortie": 1.0,
    "pnl": 45.5556,
    "ferme_le": "2026-11-30 19:35 UTC",
+   "type": "gagné"
+  },
+  {
+   "date": "2026-11-30 16:20 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Counter-Strike: Hype Tech vs Lunacy Team (BO3) - CCT Europe Series #15 Group Stage",
+   "resultat": "Hype Tech",
+   "prix_trader": 0.7,
+   "retard_min": 5.9,
+   "token": "83719750880199837363938391049028865027390938333093354575668530853101084826592",
+   "prix_simule": 0.72,
+   "parts": 13.8889,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-30 16:20 UTC",
+   "sortie": 1.0,
+   "pnl": 3.8889,
+   "ferme_le": "2026-11-30 22:00 UTC",
    "type": "gagné"
   }
  ]

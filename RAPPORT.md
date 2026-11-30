@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-30 21:55 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-30 22:00 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 411 | 647 | 390 | 197 | +18.65 $ | +0.5 % | 21 | +1.2 ¢ | 9 min |
+| BreakTheBank | 411 | 647 | 391 | 198 | +22.54 $ | +0.6 % | 20 | +1.2 ¢ | 9 min |
 | primm | 2978 | 1385 | 2978 | 1478 | -197.04 $ | -0.7 % | 0 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -251.33 $ sur 33960 $ engagés (-0.7 %)**
+**Total réalisé : -247.44 $ sur 33970 $ engagés (-0.7 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-30 21:55 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| BreakTheBank | Counter-Strike: Hype Tech vs Lunacy Team (BO3) - CCT Europe Series #15 Group Stage | Hype Tech | 0.72 | 1.00 | +3.89 $ |
 | BreakTheBank | Will Javokhir Sindarov win on 2026-11-30 at FIDE World Chess Championship 2026? | Yes | 0.18 | 1.00 | +45.56 $ |
 | BreakTheBank | Will Gukesh Dommaraju win on 2026-11-30 at FIDE World Chess Championship 2026? | Yes | 0.18 | 0.00 | -10.00 $ |
 | BreakTheBank | Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-11-30? | No | 0.35 | 1.00 | +18.57 $ |
@@ -40,6 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-30 21:55 UTC** 
 | primm | Spread: Browns (-5.5) | Raiders | 0.48 | 1.00 | +10.83 $ |
 | BreakTheBank | Spread: Browns (-7.5) | Browns | 0.44 | 0.00 | -10.00 $ |
 | primm | Raiders vs. Browns: O/U 34.5 | Under | 0.42 | 1.00 | +13.81 $ |
-| primm | Spread: Browns (-3.5) | Raiders | 0.43 | 1.00 | +13.26 $ |
 
 Journal complet : `data/journal.csv`
