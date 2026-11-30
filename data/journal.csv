@@ -8793,3 +8793,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-30 04:00 UTC,primm,IGNORE,Seahawks vs. 49ers,Seahawks,0.64,,,333.2,,,,vu trop tard
 2026-11-30 04:01 UTC,primm,REGLEMENT,Raiders Team Total: O/U 10.5,Under,,0.37,,,27.027,0.0,-10.0,perdu
 2026-11-30 04:05 UTC,primm,IGNORE,Spread: 49ers (-5.5),49ers,0.422,,,234.2,,,,vu trop tard
+2026-11-30 04:15 UTC,primm,REGLEMENT,Raiders vs. Browns: O/U 28.5,Over,,0.62,,,16.129,16.13,6.13,gagné
