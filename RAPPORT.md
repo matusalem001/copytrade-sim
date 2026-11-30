@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-30 04:40 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-30 04:45 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 405 | 628 | 385 | 194 | -34.35 $ | -0.9 % | 20 | +1.2 ¢ | 9 min |
-| primm | 2978 | 1385 | 2975 | 1476 | -219.60 $ | -0.7 % | 3 | +3.1 ¢ | 4 min |
+| primm | 2978 | 1385 | 2978 | 1478 | -197.04 $ | -0.7 % | 0 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -326.89 $ sur 33880 $ engagés (-1.0 %)**
+**Total réalisé : -304.33 $ sur 33910 $ engagés (-0.9 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,9 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-30 04:40 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Raiders vs. Browns: O/U 34.5 | Over | 0.67 | 0.00 | -10.00 $ |
+| primm | Raiders vs. Browns | Raiders | 0.30 | 1.00 | +23.33 $ |
+| primm | Raiders vs. Browns: O/U 38.5 | Under | 0.52 | 1.00 | +9.23 $ |
 | primm | Raiders vs. Browns: O/U 38.5 | Over | 0.34 | 0.00 | -10.00 $ |
 | primm | Spread: Browns (-2.5) | Raiders | 0.40 | 1.00 | +15.00 $ |
 | primm | Spread: Raiders (-2.5) | Browns | 0.68 | 0.00 | -10.00 $ |
@@ -38,8 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-11-30 04:40 UTC** 
 | primm | Raiders vs. Browns: O/U 28.5 | Over | 0.62 | 1.00 | +6.13 $ |
 | primm | Raiders Team Total: O/U 10.5 | Under | 0.37 | 0.00 | -10.00 $ |
 | BreakTheBank | Spread: Trail Blazers (-12.5) | Pelicans | 0.52 | 1.00 | +9.23 $ |
-| BreakTheBank | Pelicans vs. Trail Blazers | Pelicans | 0.18 | 0.00 | -10.00 $ |
-| BreakTheBank | Spread: Trail Blazers (-13.5) | Pelicans | 0.56 | 1.00 | +7.86 $ |
-| primm | Seahawks vs. 49ers | Seahawks | 0.46 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
