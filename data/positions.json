@@ -350,6 +350,32 @@
    "parts": 27.027,
    "montant": 10.0,
    "ouvert_le": "2026-11-30 23:30 UTC"
+  },
+  "primm|69329350786043486219094982813857675631934185331138307138076196763507275602504": {
+   "date": "2026-11-30 23:35 UTC",
+   "trader": "primm",
+   "marche": "Panthers vs. Buccaneers: O/U 40.5",
+   "resultat": "Under",
+   "prix_trader": 0.41,
+   "retard_min": 3.3,
+   "token": "69329350786043486219094982813857675631934185331138307138076196763507275602504",
+   "prix_simule": 0.42,
+   "parts": 23.8095,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-30 23:35 UTC"
+  },
+  "primm|35655041808154940725352482868218730359093367719530092145687182222829533983935": {
+   "date": "2026-11-30 23:35 UTC",
+   "trader": "primm",
+   "marche": "Spread: Buccaneers (-6.5)",
+   "resultat": "Buccaneers",
+   "prix_trader": 0.39,
+   "retard_min": 2.9,
+   "token": "35655041808154940725352482868218730359093367719530092145687182222829533983935",
+   "prix_simule": 0.4,
+   "parts": 25.0,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-30 23:35 UTC"
   }
  },
  "fermees": [
@@ -58101,6 +58127,23 @@
    "pnl": 3.8889,
    "ferme_le": "2026-11-30 22:00 UTC",
    "type": "gagné"
+  },
+  {
+   "date": "2026-11-30 23:35 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Wizards vs. Hornets",
+   "resultat": "Wizards",
+   "prix_trader": 0.4508,
+   "retard_min": 4.0,
+   "token": "6251196236612782203380031742432036177755067179596773221463359454205357671474",
+   "prix_simule": 0.43,
+   "parts": 23.2558,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-30 23:35 UTC",
+   "sortie": 0.42,
+   "pnl": -0.2326,
+   "ferme_le": "2026-11-30 23:35 UTC",
+   "type": "revente"
   }
  ]
 }
