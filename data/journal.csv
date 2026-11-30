@@ -8768,3 +8768,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-30 02:10 UTC,BreakTheBank,REGLEMENT,Spread: Trail Blazers (-13.5),Pelicans,,0.56,,,17.8571,17.86,7.86,gagné
 2026-11-30 02:15 UTC,BreakTheBank,REGLEMENT,Pelicans vs. Trail Blazers,Pelicans,,0.18,,,55.5556,0.0,-10.0,perdu
 2026-11-30 02:15 UTC,BreakTheBank,REGLEMENT,Spread: Trail Blazers (-12.5),Pelicans,,0.52,,,19.2308,19.23,9.23,gagné
+2026-11-30 02:25 UTC,primm,IGNORE,Spread: Patriots (-10.5),Patriots,0.56,,,245.4,,,,vu trop tard
