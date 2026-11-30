@@ -272,6 +272,19 @@
    "parts": 55.5556,
    "montant": 10.0,
    "ouvert_le": "2026-11-30 13:05 UTC"
+  },
+  "BreakTheBank|46028215386125947776999624647554470174486230899792218110565503913449996892445": {
+   "date": "2026-11-30 13:15 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Javokhir Sindarov win on 2026-11-30 at FIDE World Chess Championship 2026?",
+   "resultat": "Yes",
+   "prix_trader": 0.17,
+   "retard_min": 5.0,
+   "token": "46028215386125947776999624647554470174486230899792218110565503913449996892445",
+   "prix_simule": 0.18,
+   "parts": 55.5556,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-30 13:15 UTC"
   }
  },
  "fermees": [
