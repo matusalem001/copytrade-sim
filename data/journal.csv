@@ -8878,3 +8878,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-01 01:30 UTC,primm,IGNORE,Seahawks vs. 49ers: O/U 44.5,Under,0.76,,,1585.1,,,,vu trop tard
 2026-12-01 01:30 UTC,primm,IGNORE,Spread: Seahawks (-10.5),49ers,0.54,,,1557.8,,,,vu trop tard
 2026-12-01 01:30 UTC,primm,IGNORE,Seahawks vs. 49ers: O/U 40.5,Over,0.69,,,1517.1,,,,vu trop tard
+2026-12-01 01:35 UTC,primm,IGNORE,Spread: Patriots (-20.5),Patriots,0.59,,,1600.1,,,,vu trop tard
+2026-12-01 01:35 UTC,primm,ACHAT,Panthers vs. Buccaneers: O/U 34.5,Under,0.28,0.28,0.0,3.1,35.7143,10.0,,
