@@ -8914,3 +8914,7 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-01 02:50 UTC,primm,IGNORE,Raiders vs. Browns: O/U 34.5,Over,0.53,,,1403.7,,,,vu trop tard
 2026-12-01 02:50 UTC,primm,IGNORE,Spread: Browns (-2.5),Raiders,0.62,,,1374.1,,,,vu trop tard
 2026-12-01 02:50 UTC,BreakTheBank,REGLEMENT,Spread: Pistons (-1.5),Pistons,,0.62,,,16.129,16.13,6.13,gagné
+2026-12-01 03:10 UTC,primm,ACHAT,Spread: Panthers (-4.5),Panthers,0.43,0.48,5.0,3.0,20.8333,10.0,,
+2026-12-01 03:10 UTC,primm,ACHAT,Panthers vs. Buccaneers: O/U 58.5,Over,0.407,0.408,0.1,2.7,24.5098,10.0,,
+2026-12-01 03:10 UTC,primm,ACHAT,Spread: Panthers (-2.5),Panthers,0.58,0.65,7.0,1.0,15.3846,10.0,,
+2026-12-01 03:10 UTC,primm,ACHAT,Spread: Panthers (-6.5),Panthers,0.34,0.39,5.0,1.0,25.641,10.0,,
