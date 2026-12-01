@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-01 03:35 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-01 03:40 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 421 | 651 | 397 | 203 | +65.36 $ | +1.6 % | 24 | +1.2 ¢ | 9 min |
-| primm | 3011 | 1412 | 2980 | 1478 | -217.04 $ | -0.7 % | 31 | +3.1 ¢ | 4 min |
+| primm | 3011 | 1412 | 2984 | 1480 | -223.05 $ | -0.7 % | 27 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -224.62 $ sur 34050 $ engagés (-0.7 %)**
+**Total réalisé : -230.64 $ sur 34090 $ engagés (-0.7 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,10 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-01 03:35 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Panthers vs. Buccaneers: O/U 42.5 | Over | 0.56 | 1.00 | +7.86 $ |
+| primm | Panthers vs. Buccaneers: O/U 40.5 | Over | 0.62 | 1.00 | +6.13 $ |
+| primm | Panthers vs. Buccaneers: O/U 40.5 | Under | 0.42 | 0.00 | -10.00 $ |
+| primm | Panthers vs. Buccaneers: O/U 42.5 | Under | 0.46 | 0.00 | -10.00 $ |
 | primm | Panthers vs. Buccaneers: O/U 34.5 | Under | 0.28 | 0.00 | -10.00 $ |
 | primm | Panthers Team Total: O/U 20.5 | Under | 0.55 | 0.00 | -10.00 $ |
 | BreakTheBank | Spread: Pistons (-1.5) | Pistons | 0.62 | 1.00 | +6.13 $ |
@@ -37,9 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-01 03:35 UTC** 
 | primm | Spread: Browns (-2.5) | Raiders | 0.40 | 1.00 | +15.00 $ |
 | primm | Spread: Raiders (-2.5) | Browns | 0.68 | 0.00 | -10.00 $ |
 | primm | Raiders vs. Browns | Browns | 0.65 | 0.00 | -10.00 $ |
-| primm | Spread: Browns (-9.5) | Raiders | 0.49 | 1.00 | +10.41 $ |
-| primm | Spread: Browns (-7.5) | Raiders | 0.47 | 1.00 | +11.28 $ |
-| primm | Spread: Browns (-13.5) | Raiders | 0.66 | 1.00 | +5.15 $ |
-| primm | Spread: Browns (-10.5) | Raiders | 0.58 | 1.00 | +7.24 $ |
 
 Journal complet : `data/journal.csv`

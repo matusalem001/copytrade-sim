@@ -8929,3 +8929,7 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-01 03:30 UTC,primm,ACHAT,Panthers vs. Buccaneers: O/U 64.5,Over,0.44,0.432,-0.8,0.8,23.1481,10.0,,
 2026-12-01 03:30 UTC,primm,REGLEMENT,Panthers Team Total: O/U 20.5,Under,,0.55,,,18.1818,0.0,-10.0,perdu
 2026-12-01 03:30 UTC,primm,REGLEMENT,Panthers vs. Buccaneers: O/U 34.5,Under,,0.28,,,35.7143,0.0,-10.0,perdu
+2026-12-01 03:40 UTC,primm,REGLEMENT,Panthers vs. Buccaneers: O/U 42.5,Under,,0.46,,,21.7391,0.0,-10.0,perdu
+2026-12-01 03:40 UTC,primm,REGLEMENT,Panthers vs. Buccaneers: O/U 40.5,Under,,0.42,,,23.8095,0.0,-10.0,perdu
+2026-12-01 03:40 UTC,primm,REGLEMENT,Panthers vs. Buccaneers: O/U 40.5,Over,,0.62,,,16.129,16.13,6.13,gagné
+2026-12-01 03:40 UTC,primm,REGLEMENT,Panthers vs. Buccaneers: O/U 42.5,Over,,0.56,,,17.8571,17.86,7.86,gagné
