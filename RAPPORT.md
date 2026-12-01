@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-01 03:50 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-01 03:55 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 421 | 651 | 397 | 203 | +65.36 $ | +1.6 % | 24 | +1.2 ¢ | 9 min |
-| primm | 3013 | 1412 | 2984 | 1480 | -223.05 $ | -0.7 % | 29 | +3.1 ¢ | 4 min |
+| primm | 3013 | 1412 | 2985 | 1481 | -212.64 $ | -0.7 % | 28 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -230.64 $ sur 34090 $ engagés (-0.7 %)**
+**Total réalisé : -220.23 $ sur 34100 $ engagés (-0.6 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-01 03:50 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Panthers vs. Buccaneers: O/U 44.5 | Over | 0.49 | 1.00 | +10.41 $ |
 | primm | Panthers vs. Buccaneers: O/U 42.5 | Over | 0.56 | 1.00 | +7.86 $ |
 | primm | Panthers vs. Buccaneers: O/U 40.5 | Over | 0.62 | 1.00 | +6.13 $ |
 | primm | Panthers vs. Buccaneers: O/U 40.5 | Under | 0.42 | 0.00 | -10.00 $ |
@@ -40,6 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-01 03:50 UTC** 
 | primm | Raiders vs. Browns: O/U 38.5 | Over | 0.34 | 0.00 | -10.00 $ |
 | primm | Spread: Browns (-2.5) | Raiders | 0.40 | 1.00 | +15.00 $ |
 | primm | Spread: Raiders (-2.5) | Browns | 0.68 | 0.00 | -10.00 $ |
-| primm | Raiders vs. Browns | Browns | 0.65 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
