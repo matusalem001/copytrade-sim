@@ -8867,3 +8867,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-01 00:35 UTC,primm,ACHAT,Spread: Buccaneers (-5.5),Buccaneers,0.42,0.43,1.0,1.5,23.2558,10.0,,
 2026-12-01 00:50 UTC,primm,ACHAT,Panthers Team Total: O/U 20.5,Under,0.53,0.55,2.0,2.9,18.1818,10.0,,
 2026-12-01 00:55 UTC,primm,IGNORE,Raiders vs. Browns,Raiders,0.45,,,1260.5,,,,vu trop tard
+2026-12-01 01:00 UTC,primm,IGNORE,Spread: Browns (-3.5),Raiders,0.41,,,1418.7,,,,vu trop tard
