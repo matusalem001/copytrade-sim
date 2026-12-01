@@ -8874,3 +8874,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-01 01:15 UTC,BreakTheBank,ACHAT,Spread: Buccaneers (-3.5),Panthers,0.52,0.52,0.0,0.7,19.2308,10.0,,
 2026-12-01 01:15 UTC,BreakTheBank,ACHAT,Panthers vs. Buccaneers,Panthers,0.38,0.38,0.0,0.3,26.3158,10.0,,
 2026-12-01 01:20 UTC,BreakTheBank,IGNORE,Wizards vs. Hornets,Wizards,0.51,,,109.2,,,,vu trop tard
+2026-12-01 01:25 UTC,primm,IGNORE,Spread: Commanders (-7.5),Commanders,0.4,,,1612.5,,,,vu trop tard
