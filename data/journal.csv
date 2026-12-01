@@ -8942,3 +8942,31 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-01 04:05 UTC,primm,REGLEMENT,Panthers vs. Buccaneers: O/U 46.5,Under,,0.47,,,21.2766,0.0,-10.0,perdu
 2026-12-01 04:10 UTC,primm,ACHAT,Spread: Panthers (-17.5),Buccaneers,0.353,0.407,5.4,3.3,24.57,10.0,,
 2026-12-01 04:15 UTC,primm,IGNORE,Raiders vs. Browns: O/U 38.5,Over,0.33,,,1473.5,,,,vu trop tard
+2026-12-01 04:35 UTC,primm,REGLEMENT,Spread: Buccaneers (-1.5),Panthers,,0.4,,,25.0,25.0,15.0,gagné
+2026-12-01 04:35 UTC,primm,REGLEMENT,Spread: Buccaneers (-2.5),Panthers,,0.42,,,23.8095,23.81,13.81,gagné
+2026-12-01 04:35 UTC,primm,REGLEMENT,Spread: Buccaneers (-6.5),Buccaneers,,0.4,,,25.0,0.0,-10.0,perdu
+2026-12-01 04:35 UTC,primm,REGLEMENT,Spread: Buccaneers (-4.5),Buccaneers,,0.45,,,22.2222,0.0,-10.0,perdu
+2026-12-01 04:35 UTC,primm,REGLEMENT,Spread: Buccaneers (-5.5),Buccaneers,,0.43,,,23.2558,0.0,-10.0,perdu
+2026-12-01 04:35 UTC,BreakTheBank,REGLEMENT,Spread: Panthers (-3.5),Panthers,,0.26,,,38.4615,38.46,28.46,gagné
+2026-12-01 04:35 UTC,BreakTheBank,REGLEMENT,Spread: Buccaneers (-1.5),Panthers,,0.4,,,25.0,25.0,15.0,gagné
+2026-12-01 04:35 UTC,BreakTheBank,REGLEMENT,Spread: Buccaneers (-2.5),Panthers,,0.42,,,23.8095,23.81,13.81,gagné
+2026-12-01 04:35 UTC,BreakTheBank,REGLEMENT,Spread: Buccaneers (-3.5),Panthers,,0.52,,,19.2308,19.23,9.23,gagné
+2026-12-01 04:35 UTC,primm,REGLEMENT,Spread: Panthers (-2.5),Buccaneers,,0.43,,,23.2558,0.0,-10.0,perdu
+2026-12-01 04:35 UTC,primm,REGLEMENT,Spread: Panthers (-3.5),Buccaneers,,0.54,,,18.5185,0.0,-10.0,perdu
+2026-12-01 04:35 UTC,primm,REGLEMENT,Spread: Panthers (-6.5),Buccaneers,,0.45,,,22.2222,0.0,-10.0,perdu
+2026-12-01 04:35 UTC,primm,REGLEMENT,Spread: Panthers (-7.5),Buccaneers,,0.55,,,18.1818,0.0,-10.0,perdu
+2026-12-01 04:35 UTC,primm,REGLEMENT,Spread: Panthers (-9.5),Buccaneers,,0.61,,,16.3934,0.0,-10.0,perdu
+2026-12-01 04:35 UTC,primm,REGLEMENT,Spread: Panthers (-5.5),Buccaneers,,0.53,,,18.8679,0.0,-10.0,perdu
+2026-12-01 04:35 UTC,primm,REGLEMENT,Spread: Panthers (-4.5),Buccaneers,,0.52,,,19.2308,0.0,-10.0,perdu
+2026-12-01 04:35 UTC,primm,REGLEMENT,Spread: Panthers (-4.5),Panthers,,0.48,,,20.8333,20.83,10.83,gagné
+2026-12-01 04:35 UTC,primm,REGLEMENT,Panthers vs. Buccaneers: O/U 58.5,Over,,0.408,,,24.5098,0.0,-10.0,perdu
+2026-12-01 04:35 UTC,primm,REGLEMENT,Spread: Panthers (-2.5),Panthers,,0.65,,,15.3846,15.38,5.38,gagné
+2026-12-01 04:35 UTC,primm,REGLEMENT,Spread: Panthers (-6.5),Panthers,,0.39,,,25.641,25.64,15.64,gagné
+2026-12-01 04:35 UTC,primm,REGLEMENT,Spread: Panthers (-9.5),Panthers,,0.31,,,32.2581,32.26,22.26,gagné
+2026-12-01 04:35 UTC,primm,REGLEMENT,Spread: Panthers (-5.5),Panthers,,0.51,,,19.6078,19.61,9.61,gagné
+2026-12-01 04:35 UTC,primm,REGLEMENT,Spread: Panthers (-7.5),Panthers,,0.35,,,28.5714,28.57,18.57,gagné
+2026-12-01 04:35 UTC,primm,REGLEMENT,Spread: Panthers (-14.5),Panthers,,0.4,,,25.0,25.0,15.0,gagné
+2026-12-01 04:35 UTC,primm,REGLEMENT,Panthers vs. Buccaneers: O/U 64.5,Over,,0.432,,,23.1481,0.0,-10.0,perdu
+2026-12-01 04:35 UTC,primm,REGLEMENT,Spread: Panthers (-10.5),Panthers,,0.7,,,14.2857,14.29,4.29,gagné
+2026-12-01 04:35 UTC,primm,REGLEMENT,Spread: Panthers (-17.5),Panthers,,0.395,,,25.3165,25.32,15.32,gagné
+2026-12-01 04:35 UTC,primm,REGLEMENT,Spread: Panthers (-17.5),Buccaneers,,0.407,,,24.57,0.0,-10.0,perdu
