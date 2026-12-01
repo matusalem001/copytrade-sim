@@ -259,6 +259,19 @@
    "parts": 20.0,
    "montant": 10.0,
    "ouvert_le": "2026-12-01 23:25 UTC"
+  },
+  "BreakTheBank|81887972939459993189013739504637038314995425228452548428329304235556097901656": {
+   "date": "2026-12-01 23:50 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Pacers vs. Cavaliers",
+   "resultat": "Pacers",
+   "prix_trader": 0.47,
+   "retard_min": 4.7,
+   "token": "81887972939459993189013739504637038314995425228452548428329304235556097901656",
+   "prix_simule": 0.48,
+   "parts": 20.8333,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-01 23:50 UTC"
   }
  },
  "fermees": [
