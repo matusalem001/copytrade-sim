@@ -8922,3 +8922,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-01 03:15 UTC,primm,ACHAT,Panthers vs. Buccaneers: O/U 52.5,Over,0.61,0.68,7.0,4.3,14.7059,10.0,,
 2026-12-01 03:15 UTC,primm,ACHAT,Spread: Panthers (-5.5),Panthers,0.47,0.51,4.0,4.2,19.6078,10.0,,
 2026-12-01 03:15 UTC,primm,ACHAT,Spread: Panthers (-7.5),Panthers,0.3,0.35,5.0,4.2,28.5714,10.0,,
+2026-12-01 03:20 UTC,primm,IGNORE,Spread: Browns (-7.5),Raiders,0.45,,,1471.6,,,,vu trop tard
