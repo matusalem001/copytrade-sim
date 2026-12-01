@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-01 02:40 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-01 02:45 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 421 | 651 | 392 | 198 | +22.30 $ | +0.6 % | 29 | +1.2 ¢ | 9 min |
-| primm | 2997 | 1405 | 2978 | 1478 | -197.04 $ | -0.7 % | 19 | +3.1 ¢ | 4 min |
+| BreakTheBank | 421 | 651 | 396 | 202 | +59.23 $ | +1.5 % | 25 | +1.2 ¢ | 9 min |
+| primm | 3001 | 1406 | 2978 | 1478 | -197.04 $ | -0.7 % | 23 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -247.68 $ sur 33980 $ engagés (-0.7 %)**
+**Total réalisé : -210.75 $ sur 34020 $ engagés (-0.6 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,10 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-01 02:40 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| BreakTheBank | Spread: Pistons (-5.5) | Pistons | 0.47 | 1.00 | +11.28 $ |
+| BreakTheBank | Spread: Pistons (-3.5) | Pistons | 0.55 | 1.00 | +8.18 $ |
+| BreakTheBank | Spread: Pistons (-4.5) | Pistons | 0.51 | 1.00 | +9.61 $ |
+| BreakTheBank | Nuggets vs. Pistons | Pistons | 0.56 | 1.00 | +7.86 $ |
 | BreakTheBank | Wizards vs. Hornets | Wizards | 0.43 | 0.42 | -0.23 $ |
 | BreakTheBank | Counter-Strike: Hype Tech vs Lunacy Team (BO3) - CCT Europe Series #15 Group Stage | Hype Tech | 0.72 | 1.00 | +3.89 $ |
 | BreakTheBank | Will Javokhir Sindarov win on 2026-11-30 at FIDE World Chess Championship 2026? | Yes | 0.18 | 1.00 | +45.56 $ |
@@ -37,9 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-01 02:40 UTC** 
 | primm | Spread: Browns (-14.5) | Browns | 0.29 | 0.00 | -10.00 $ |
 | primm | Spread: Browns (-10.5) | Browns | 0.43 | 0.00 | -10.00 $ |
 | primm | Spread: Browns (-1.5) | Raiders | 0.35 | 1.00 | +18.57 $ |
-| primm | Spread: Browns (-4.5) | Raiders | 0.47 | 1.00 | +11.28 $ |
-| primm | Spread: Browns (-6.5) | Raiders | 0.51 | 1.00 | +9.61 $ |
-| primm | Spread: Browns (-5.5) | Raiders | 0.48 | 1.00 | +10.83 $ |
-| BreakTheBank | Spread: Browns (-7.5) | Browns | 0.44 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
