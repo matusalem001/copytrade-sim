@@ -246,32 +246,6 @@
    "parts": 83.3333,
    "montant": 10.0,
    "ouvert_le": "2026-11-30 15:45 UTC"
-  },
-  "primm|85340161720019873838486164968554865535415648825540419709314361747889257815275": {
-   "date": "2026-11-30 23:30 UTC",
-   "trader": "primm",
-   "marche": "Panthers vs. Buccaneers",
-   "resultat": "Panthers",
-   "prix_trader": 0.37,
-   "retard_min": 0.8,
-   "token": "85340161720019873838486164968554865535415648825540419709314361747889257815275",
-   "prix_simule": 0.37,
-   "parts": 27.027,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-30 23:30 UTC"
-  },
-  "BreakTheBank|85340161720019873838486164968554865535415648825540419709314361747889257815275": {
-   "date": "2026-12-01 01:15 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Panthers vs. Buccaneers",
-   "resultat": "Panthers",
-   "prix_trader": 0.38,
-   "retard_min": 0.3,
-   "token": "85340161720019873838486164968554865535415648825540419709314361747889257815275",
-   "prix_simule": 0.38,
-   "parts": 26.3158,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-01 01:15 UTC"
   }
  },
  "fermees": [
@@ -58788,6 +58762,40 @@
    "pnl": -10.0,
    "ferme_le": "2026-12-01 04:35 UTC",
    "type": "perdu"
+  },
+  {
+   "date": "2026-11-30 23:30 UTC",
+   "trader": "primm",
+   "marche": "Panthers vs. Buccaneers",
+   "resultat": "Panthers",
+   "prix_trader": 0.37,
+   "retard_min": 0.8,
+   "token": "85340161720019873838486164968554865535415648825540419709314361747889257815275",
+   "prix_simule": 0.37,
+   "parts": 27.027,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-30 23:30 UTC",
+   "sortie": 1.0,
+   "pnl": 17.027,
+   "ferme_le": "2026-12-01 04:40 UTC",
+   "type": "gagné"
+  },
+  {
+   "date": "2026-12-01 01:15 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Panthers vs. Buccaneers",
+   "resultat": "Panthers",
+   "prix_trader": 0.38,
+   "retard_min": 0.3,
+   "token": "85340161720019873838486164968554865535415648825540419709314361747889257815275",
+   "prix_simule": 0.38,
+   "parts": 26.3158,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-01 01:15 UTC",
+   "sortie": 1.0,
+   "pnl": 16.3158,
+   "ferme_le": "2026-12-01 04:40 UTC",
+   "type": "gagné"
   }
  ]
 }

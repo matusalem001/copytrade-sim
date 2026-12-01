@@ -8970,3 +8970,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-01 04:35 UTC,primm,REGLEMENT,Spread: Panthers (-10.5),Panthers,,0.7,,,14.2857,14.29,4.29,gagné
 2026-12-01 04:35 UTC,primm,REGLEMENT,Spread: Panthers (-17.5),Panthers,,0.395,,,25.3165,25.32,15.32,gagné
 2026-12-01 04:35 UTC,primm,REGLEMENT,Spread: Panthers (-17.5),Buccaneers,,0.407,,,24.57,0.0,-10.0,perdu
+2026-12-01 04:40 UTC,primm,REGLEMENT,Panthers vs. Buccaneers,Panthers,,0.37,,,27.027,27.03,17.03,gagné
+2026-12-01 04:40 UTC,BreakTheBank,REGLEMENT,Panthers vs. Buccaneers,Panthers,,0.38,,,26.3158,26.32,16.32,gagné

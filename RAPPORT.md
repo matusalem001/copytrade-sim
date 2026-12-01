@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-01 04:35 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-01 04:40 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 421 | 651 | 401 | 207 | +131.86 $ | +3.3 % | 20 | +1.2 ¢ | 9 min |
-| primm | 3014 | 1413 | 3013 | 1494 | -199.50 $ | -0.7 % | 1 | +3.1 ¢ | 4 min |
+| BreakTheBank | 421 | 651 | 402 | 208 | +148.17 $ | +3.7 % | 19 | +1.2 ¢ | 9 min |
+| primm | 3014 | 1413 | 3014 | 1495 | -182.47 $ | -0.6 % | 0 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -140.59 $ sur 34420 $ engagés (-0.4 %)**
+**Total réalisé : -107.24 $ sur 34440 $ engagés (-0.3 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,8 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-01 04:35 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| BreakTheBank | Panthers vs. Buccaneers | Panthers | 0.38 | 1.00 | +16.32 $ |
+| primm | Panthers vs. Buccaneers | Panthers | 0.37 | 1.00 | +17.03 $ |
 | primm | Spread: Panthers (-17.5) | Buccaneers | 0.41 | 0.00 | -10.00 $ |
 | primm | Spread: Panthers (-17.5) | Panthers | 0.40 | 1.00 | +15.32 $ |
 | primm | Spread: Panthers (-10.5) | Panthers | 0.70 | 1.00 | +4.29 $ |
@@ -39,7 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-01 04:35 UTC** 
 | BreakTheBank | Spread: Buccaneers (-2.5) | Panthers | 0.42 | 1.00 | +13.81 $ |
 | BreakTheBank | Spread: Buccaneers (-1.5) | Panthers | 0.40 | 1.00 | +15.00 $ |
 | BreakTheBank | Spread: Panthers (-3.5) | Panthers | 0.26 | 1.00 | +28.46 $ |
-| primm | Spread: Buccaneers (-5.5) | Buccaneers | 0.43 | 0.00 | -10.00 $ |
-| primm | Spread: Buccaneers (-4.5) | Buccaneers | 0.45 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
