@@ -272,6 +272,32 @@
    "parts": 20.8333,
    "montant": 10.0,
    "ouvert_le": "2026-12-01 23:50 UTC"
+  },
+  "BreakTheBank|41454664311177428443570835488463743639008197197751435042391025711914931387766": {
+   "date": "2026-12-01 23:55 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Heat (-3.5)",
+   "resultat": "Hawks",
+   "prix_trader": 0.52,
+   "retard_min": 2.4,
+   "token": "41454664311177428443570835488463743639008197197751435042391025711914931387766",
+   "prix_simule": 0.53,
+   "parts": 18.8679,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-01 23:55 UTC"
+  },
+  "BreakTheBank|17726282097803603284191811895300499997708161963729264143347081753058425237963": {
+   "date": "2026-12-01 23:55 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Cavaliers (-2.5)",
+   "resultat": "Pacers",
+   "prix_trader": 0.53,
+   "retard_min": 0.6,
+   "token": "17726282097803603284191811895300499997708161963729264143347081753058425237963",
+   "prix_simule": 0.54,
+   "parts": 18.5185,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-01 23:55 UTC"
   }
  },
  "fermees": [
