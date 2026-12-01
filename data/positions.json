@@ -428,6 +428,71 @@
    "parts": 18.1818,
    "montant": 10.0,
    "ouvert_le": "2026-12-01 00:50 UTC"
+  },
+  "BreakTheBank|73487472294603256801150810157732442504132307275129375279833710425671012728198": {
+   "date": "2026-12-01 01:15 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Panthers (-3.5)",
+   "resultat": "Panthers",
+   "prix_trader": 0.26,
+   "retard_min": 1.7,
+   "token": "73487472294603256801150810157732442504132307275129375279833710425671012728198",
+   "prix_simule": 0.26,
+   "parts": 38.4615,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-01 01:15 UTC"
+  },
+  "BreakTheBank|97532320466263992663661369979033308287566945758494650278079672104701728481851": {
+   "date": "2026-12-01 01:15 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Buccaneers (-1.5)",
+   "resultat": "Panthers",
+   "prix_trader": 0.4,
+   "retard_min": 1.3,
+   "token": "97532320466263992663661369979033308287566945758494650278079672104701728481851",
+   "prix_simule": 0.4,
+   "parts": 25.0,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-01 01:15 UTC"
+  },
+  "BreakTheBank|22655042967370559072579956643937541145083729180510566150178754006728055434288": {
+   "date": "2026-12-01 01:15 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Buccaneers (-2.5)",
+   "resultat": "Panthers",
+   "prix_trader": 0.42,
+   "retard_min": 1.1,
+   "token": "22655042967370559072579956643937541145083729180510566150178754006728055434288",
+   "prix_simule": 0.42,
+   "parts": 23.8095,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-01 01:15 UTC"
+  },
+  "BreakTheBank|88575966511100694816795067293810120368794168372139198606403123716058092074059": {
+   "date": "2026-12-01 01:15 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Buccaneers (-3.5)",
+   "resultat": "Panthers",
+   "prix_trader": 0.52,
+   "retard_min": 0.7,
+   "token": "88575966511100694816795067293810120368794168372139198606403123716058092074059",
+   "prix_simule": 0.52,
+   "parts": 19.2308,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-01 01:15 UTC"
+  },
+  "BreakTheBank|85340161720019873838486164968554865535415648825540419709314361747889257815275": {
+   "date": "2026-12-01 01:15 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Panthers vs. Buccaneers",
+   "resultat": "Panthers",
+   "prix_trader": 0.38,
+   "retard_min": 0.3,
+   "token": "85340161720019873838486164968554865535415648825540419709314361747889257815275",
+   "prix_simule": 0.38,
+   "parts": 26.3158,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-01 01:15 UTC"
   }
  },
  "fermees": [
