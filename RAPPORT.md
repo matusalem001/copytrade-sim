@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-01 04:01 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-01 04:05 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 421 | 651 | 397 | 203 | +65.36 $ | +1.6 % | 24 | +1.2 ¢ | 9 min |
-| primm | 3013 | 1412 | 2988 | 1483 | -205.21 $ | -0.7 % | 25 | +3.1 ¢ | 4 min |
+| primm | 3013 | 1412 | 2989 | 1483 | -215.21 $ | -0.7 % | 24 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -212.80 $ sur 34130 $ engagés (-0.6 %)**
+**Total réalisé : -222.80 $ sur 34140 $ engagés (-0.7 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-01 04:01 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Panthers vs. Buccaneers: O/U 46.5 | Under | 0.47 | 0.00 | -10.00 $ |
 | primm | Panthers vs. Buccaneers: O/U 52.5 | Over | 0.68 | 1.00 | +4.71 $ |
 | primm | Panthers vs. Buccaneers: O/U 52.5 | Under | 0.71 | 0.00 | -10.00 $ |
 | primm | Panthers vs. Buccaneers: O/U 46.5 | Over | 0.44 | 1.00 | +12.73 $ |
@@ -40,6 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-01 04:01 UTC** 
 | BreakTheBank | Counter-Strike: Liquid vs MIBR (BO3) - PGL Major Singapore Stage 2 | MIBR | 0.53 | 1.00 | +8.87 $ |
 | primm | Raiders vs. Browns: O/U 34.5 | Over | 0.67 | 0.00 | -10.00 $ |
 | primm | Raiders vs. Browns | Raiders | 0.30 | 1.00 | +23.33 $ |
-| primm | Raiders vs. Browns: O/U 38.5 | Under | 0.52 | 1.00 | +9.23 $ |
 
 Journal complet : `data/journal.csv`
