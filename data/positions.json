@@ -325,19 +325,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-11-30 23:35 UTC"
   },
-  "BreakTheBank|13868447952996565963308906141662013270038128799078258871903087875894354772056": {
-   "date": "2026-11-30 23:50 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Spread: Pistons (-1.5)",
-   "resultat": "Pistons",
-   "prix_trader": 0.61,
-   "retard_min": 6.0,
-   "token": "13868447952996565963308906141662013270038128799078258871903087875894354772056",
-   "prix_simule": 0.62,
-   "parts": 16.129,
-   "montant": 10.0,
-   "ouvert_le": "2026-11-30 23:50 UTC"
-  },
   "primm|105857366910898168646729955605224578098572518968346014450174453341800738307152": {
    "date": "2026-12-01 00:15 UTC",
    "trader": "primm",
@@ -58458,6 +58445,23 @@
    "sortie": 1.0,
    "pnl": 11.2766,
    "ferme_le": "2026-12-01 02:45 UTC",
+   "type": "gagné"
+  },
+  {
+   "date": "2026-11-30 23:50 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Pistons (-1.5)",
+   "resultat": "Pistons",
+   "prix_trader": 0.61,
+   "retard_min": 6.0,
+   "token": "13868447952996565963308906141662013270038128799078258871903087875894354772056",
+   "prix_simule": 0.62,
+   "parts": 16.129,
+   "montant": 10.0,
+   "ouvert_le": "2026-11-30 23:50 UTC",
+   "sortie": 1.0,
+   "pnl": 6.129,
+   "ferme_le": "2026-12-01 02:50 UTC",
    "type": "gagné"
   }
  ]

@@ -8910,3 +8910,7 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-01 02:45 UTC,BreakTheBank,REGLEMENT,Spread: Pistons (-4.5),Pistons,,0.51,,,19.6078,19.61,9.61,gagné
 2026-12-01 02:45 UTC,BreakTheBank,REGLEMENT,Spread: Pistons (-3.5),Pistons,,0.55,,,18.1818,18.18,8.18,gagné
 2026-12-01 02:45 UTC,BreakTheBank,REGLEMENT,Spread: Pistons (-5.5),Pistons,,0.47,,,21.2766,21.28,11.28,gagné
+2026-12-01 02:50 UTC,primm,IGNORE,Spread: Browns (-7.5),Raiders,0.45,,,1441.5,,,,vu trop tard
+2026-12-01 02:50 UTC,primm,IGNORE,Raiders vs. Browns: O/U 34.5,Over,0.53,,,1403.7,,,,vu trop tard
+2026-12-01 02:50 UTC,primm,IGNORE,Spread: Browns (-2.5),Raiders,0.62,,,1374.1,,,,vu trop tard
+2026-12-01 02:50 UTC,BreakTheBank,REGLEMENT,Spread: Pistons (-1.5),Pistons,,0.62,,,16.129,16.13,6.13,gagné

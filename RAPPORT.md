@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-01 02:45 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-01 02:50 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 421 | 651 | 396 | 202 | +59.23 $ | +1.5 % | 25 | +1.2 ¢ | 9 min |
-| primm | 3001 | 1406 | 2978 | 1478 | -197.04 $ | -0.7 % | 23 | +3.1 ¢ | 4 min |
+| BreakTheBank | 421 | 651 | 397 | 203 | +65.36 $ | +1.6 % | 24 | +1.2 ¢ | 9 min |
+| primm | 3001 | 1409 | 2978 | 1478 | -197.04 $ | -0.7 % | 23 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -210.75 $ sur 34020 $ engagés (-0.6 %)**
+**Total réalisé : -204.62 $ sur 34030 $ engagés (-0.6 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-01 02:45 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| BreakTheBank | Spread: Pistons (-1.5) | Pistons | 0.62 | 1.00 | +6.13 $ |
 | BreakTheBank | Spread: Pistons (-5.5) | Pistons | 0.47 | 1.00 | +11.28 $ |
 | BreakTheBank | Spread: Pistons (-3.5) | Pistons | 0.55 | 1.00 | +8.18 $ |
 | BreakTheBank | Spread: Pistons (-4.5) | Pistons | 0.51 | 1.00 | +9.61 $ |
@@ -40,6 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-01 02:45 UTC** 
 | primm | Spread: Browns (-10.5) | Raiders | 0.58 | 1.00 | +7.24 $ |
 | primm | Spread: Browns (-14.5) | Browns | 0.29 | 0.00 | -10.00 $ |
 | primm | Spread: Browns (-10.5) | Browns | 0.43 | 0.00 | -10.00 $ |
-| primm | Spread: Browns (-1.5) | Raiders | 0.35 | 1.00 | +18.57 $ |
 
 Journal complet : `data/journal.csv`
