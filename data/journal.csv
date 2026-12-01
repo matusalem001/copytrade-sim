@@ -8864,3 +8864,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-11-30 23:50 UTC,BreakTheBank,ACHAT,Spread: Pistons (-1.5),Pistons,0.61,0.62,1.0,6.0,16.129,10.0,,
 2026-12-01 00:15 UTC,BreakTheBank,IGNORE,Wizards vs. Hornets,Wizards,0.41,,,44.2,,,,vu trop tard
 2026-12-01 00:15 UTC,primm,ACHAT,Spread: Buccaneers (-4.5),Buccaneers,0.44,0.45,1.0,0.9,22.2222,10.0,,
+2026-12-01 00:35 UTC,primm,ACHAT,Spread: Buccaneers (-5.5),Buccaneers,0.42,0.43,1.0,1.5,23.2558,10.0,,
