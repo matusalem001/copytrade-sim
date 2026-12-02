@@ -233,6 +233,19 @@
    "parts": 15.873,
    "montant": 10.0,
    "ouvert_le": "2026-12-02 16:30 UTC"
+  },
+  "BreakTheBank|63234107892075973252894556579763050283535055859503091414443970074757771467750": {
+   "date": "2026-12-02 18:05 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Nuggets vs. 76ers",
+   "resultat": "Nuggets",
+   "prix_trader": 0.72,
+   "retard_min": 3.6,
+   "token": "63234107892075973252894556579763050283535055859503091414443970074757771467750",
+   "prix_simule": 0.73,
+   "parts": 13.6986,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-02 18:05 UTC"
   }
  },
  "fermees": [
