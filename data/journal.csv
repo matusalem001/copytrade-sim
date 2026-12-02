@@ -9004,3 +9004,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-02 02:40 UTC,BreakTheBank,REGLEMENT,Spread: Grizzlies (-1.5),Grizzlies,,0.51,,,19.6078,0.0,-10.0,perdu
 2026-12-02 02:45 UTC,BreakTheBank,REGLEMENT,Pacers vs. Cavaliers,Pacers,,0.48,,,20.8333,20.83,10.83,gagné
 2026-12-02 02:50 UTC,BreakTheBank,IGNORE,Grizzlies vs. 76ers,Grizzlies,0.53,,,89.5,,,,vu trop tard
+2026-12-02 03:25 UTC,BreakTheBank,REGLEMENT,Hawks vs. Heat,Heat,,0.58,,,17.2414,17.24,7.24,gagné
+2026-12-02 03:25 UTC,BreakTheBank,REGLEMENT,Spread: Heat (-3.5),Hawks,,0.53,,,18.8679,0.0,-10.0,perdu

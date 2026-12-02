@@ -234,32 +234,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-12-01 14:20 UTC"
   },
-  "BreakTheBank|74485199971804314990293655206893687733821087522046970152337408210371392683530": {
-   "date": "2026-12-01 23:25 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Hawks vs. Heat",
-   "resultat": "Heat",
-   "prix_trader": 0.57,
-   "retard_min": 6.9,
-   "token": "74485199971804314990293655206893687733821087522046970152337408210371392683530",
-   "prix_simule": 0.58,
-   "parts": 17.2414,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-01 23:25 UTC"
-  },
-  "BreakTheBank|41454664311177428443570835488463743639008197197751435042391025711914931387766": {
-   "date": "2026-12-01 23:55 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Spread: Heat (-3.5)",
-   "resultat": "Hawks",
-   "prix_trader": 0.52,
-   "retard_min": 2.4,
-   "token": "41454664311177428443570835488463743639008197197751435042391025711914931387766",
-   "prix_simule": 0.53,
-   "parts": 18.8679,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-01 23:55 UTC"
-  },
   "BreakTheBank|97461852386113478366377097342229792103235738762676670692907322960313229632242": {
    "date": "2026-12-02 01:00 UTC",
    "trader": "BreakTheBank",
@@ -59049,6 +59023,40 @@
    "pnl": 10.8333,
    "ferme_le": "2026-12-02 02:45 UTC",
    "type": "gagné"
+  },
+  {
+   "date": "2026-12-01 23:25 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Hawks vs. Heat",
+   "resultat": "Heat",
+   "prix_trader": 0.57,
+   "retard_min": 6.9,
+   "token": "74485199971804314990293655206893687733821087522046970152337408210371392683530",
+   "prix_simule": 0.58,
+   "parts": 17.2414,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-01 23:25 UTC",
+   "sortie": 1.0,
+   "pnl": 7.2414,
+   "ferme_le": "2026-12-02 03:25 UTC",
+   "type": "gagné"
+  },
+  {
+   "date": "2026-12-01 23:55 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Heat (-3.5)",
+   "resultat": "Hawks",
+   "prix_trader": 0.52,
+   "retard_min": 2.4,
+   "token": "41454664311177428443570835488463743639008197197751435042391025711914931387766",
+   "prix_simule": 0.53,
+   "parts": 18.8679,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-01 23:55 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-12-02 03:25 UTC",
+   "type": "perdu"
   }
  ]
 }
