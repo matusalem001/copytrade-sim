@@ -311,6 +311,19 @@
    "parts": 21.7391,
    "montant": 10.0,
    "ouvert_le": "2026-12-02 00:10 UTC"
+  },
+  "BreakTheBank|97461852386113478366377097342229792103235738762676670692907322960313229632242": {
+   "date": "2026-12-02 01:00 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Knicks (-7.5)",
+   "resultat": "Bulls",
+   "prix_trader": 0.47,
+   "retard_min": 3.5,
+   "token": "97461852386113478366377097342229792103235738762676670692907322960313229632242",
+   "prix_simule": 0.47,
+   "parts": 21.2766,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-02 01:00 UTC"
   }
  },
  "fermees": [
