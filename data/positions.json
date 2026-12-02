@@ -350,6 +350,45 @@
    "parts": 19.6078,
    "montant": 10.0,
    "ouvert_le": "2026-12-02 01:15 UTC"
+  },
+  "BreakTheBank|13955128687097122611996957684896918247415261168728454926436506359102662169834": {
+   "date": "2026-12-02 02:05 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Clippers vs. Suns",
+   "resultat": "Clippers",
+   "prix_trader": 0.3,
+   "retard_min": 5.6,
+   "token": "13955128687097122611996957684896918247415261168728454926436506359102662169834",
+   "prix_simule": 0.31,
+   "parts": 32.2581,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-02 02:05 UTC"
+  },
+  "BreakTheBank|94628453055468374886304242042319196486899353029004218544136876986821847216530": {
+   "date": "2026-12-02 02:05 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Warriors (-3.5)",
+   "resultat": "Jazz",
+   "prix_trader": 0.47,
+   "retard_min": 5.2,
+   "token": "94628453055468374886304242042319196486899353029004218544136876986821847216530",
+   "prix_simule": 0.48,
+   "parts": 20.8333,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-02 02:05 UTC"
+  },
+  "BreakTheBank|114406170268858659838023579288994504644270833646114533900303047407633753178402": {
+   "date": "2026-12-02 02:05 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Jazz vs. Warriors",
+   "resultat": "Jazz",
+   "prix_trader": 0.36,
+   "retard_min": 4.7,
+   "token": "114406170268858659838023579288994504644270833646114533900303047407633753178402",
+   "prix_simule": 0.37,
+   "parts": 27.027,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-02 02:05 UTC"
   }
  },
  "fermees": [
