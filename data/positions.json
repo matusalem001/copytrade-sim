@@ -402,6 +402,32 @@
    "parts": 18.1818,
    "montant": 10.0,
    "ouvert_le": "2026-12-02 02:15 UTC"
+  },
+  "BreakTheBank|98499588122930232527963990244326306664337530720925460497827550848490287619871": {
+   "date": "2026-12-02 02:20 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Timberwolves vs. Trail Blazers",
+   "resultat": "Timberwolves",
+   "prix_trader": 0.4,
+   "retard_min": 5.5,
+   "token": "98499588122930232527963990244326306664337530720925460497827550848490287619871",
+   "prix_simule": 0.4,
+   "parts": 25.0,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-02 02:20 UTC"
+  },
+  "BreakTheBank|38138801771889671159008216338297797661354124421424813139526710790613997592606": {
+   "date": "2026-12-02 02:20 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Trail Blazers (-3.5)",
+   "resultat": "Timberwolves",
+   "prix_trader": 0.49,
+   "retard_min": 4.5,
+   "token": "38138801771889671159008216338297797661354124421424813139526710790613997592606",
+   "prix_simule": 0.48,
+   "parts": 20.8333,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-02 02:20 UTC"
   }
  },
  "fermees": [
