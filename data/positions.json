@@ -259,19 +259,6 @@
    "parts": 20.8333,
    "montant": 10.0,
    "ouvert_le": "2026-12-02 02:20 UTC"
-  },
-  "BreakTheBank|55119634357124899909531531163101601152336930686999603528724734769605900969017": {
-   "date": "2026-12-02 02:30 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Spread: Warriors (-4.5)",
-   "resultat": "Jazz",
-   "prix_trader": 0.5,
-   "retard_min": 2.3,
-   "token": "55119634357124899909531531163101601152336930686999603528724734769605900969017",
-   "prix_simule": 0.51,
-   "parts": 19.6078,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-02 02:30 UTC"
   }
  },
  "fermees": [
@@ -59076,6 +59063,23 @@
    "sortie": 1.0,
    "pnl": 8.1818,
    "ferme_le": "2026-12-02 05:55 UTC",
+   "type": "gagné"
+  },
+  {
+   "date": "2026-12-02 02:30 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Warriors (-4.5)",
+   "resultat": "Jazz",
+   "prix_trader": 0.5,
+   "retard_min": 2.3,
+   "token": "55119634357124899909531531163101601152336930686999603528724734769605900969017",
+   "prix_simule": 0.51,
+   "parts": 19.6078,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-02 02:30 UTC",
+   "sortie": 1.0,
+   "pnl": 9.6078,
+   "ferme_le": "2026-12-02 06:01 UTC",
    "type": "gagné"
   }
  ]
