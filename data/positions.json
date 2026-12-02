@@ -272,6 +272,19 @@
    "parts": 29.4118,
    "montant": 10.0,
    "ouvert_le": "2026-12-02 20:05 UTC"
+  },
+  "BreakTheBank|8378075003392417589706892468570964130748839173150501794225277275494704998419": {
+   "date": "2026-12-02 20:15 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Newcastle United FC win on 2026-12-02?",
+   "resultat": "No",
+   "prix_trader": 0.59,
+   "retard_min": 2.8,
+   "token": "8378075003392417589706892468570964130748839173150501794225277275494704998419",
+   "prix_simule": 0.6,
+   "parts": 16.6667,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-02 20:15 UTC"
   }
  },
  "fermees": [
