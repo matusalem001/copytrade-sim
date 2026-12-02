@@ -234,19 +234,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-12-01 14:20 UTC"
   },
-  "BreakTheBank|13955128687097122611996957684896918247415261168728454926436506359102662169834": {
-   "date": "2026-12-02 02:05 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Clippers vs. Suns",
-   "resultat": "Clippers",
-   "prix_trader": 0.3,
-   "retard_min": 5.6,
-   "token": "13955128687097122611996957684896918247415261168728454926436506359102662169834",
-   "prix_simule": 0.31,
-   "parts": 32.2581,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-02 02:05 UTC"
-  },
   "BreakTheBank|94628453055468374886304242042319196486899353029004218544136876986821847216530": {
    "date": "2026-12-02 02:05 UTC",
    "trader": "BreakTheBank",
@@ -59060,6 +59047,23 @@
    "sortie": 1.0,
    "pnl": 11.2766,
    "ferme_le": "2026-12-02 03:50 UTC",
+   "type": "gagné"
+  },
+  {
+   "date": "2026-12-02 02:05 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Clippers vs. Suns",
+   "resultat": "Clippers",
+   "prix_trader": 0.3,
+   "retard_min": 5.6,
+   "token": "13955128687097122611996957684896918247415261168728454926436506359102662169834",
+   "prix_simule": 0.31,
+   "parts": 32.2581,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-02 02:05 UTC",
+   "sortie": 1.0,
+   "pnl": 22.2581,
+   "ferme_le": "2026-12-02 04:50 UTC",
    "type": "gagné"
   }
  ]
