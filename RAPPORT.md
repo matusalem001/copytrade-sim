@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-02 18:15 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-02 18:20 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 440 | 668 | 421 | 223 | +254.50 $ | +6.0 % | 19 | +1.2 ¢ | 9 min |
+| BreakTheBank | 440 | 669 | 422 | 223 | +253.07 $ | +6.0 % | 18 | +1.2 ¢ | 9 min |
 | primm | 3014 | 1413 | 3014 | 1495 | -182.47 $ | -0.6 % | 0 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -0.92 $ sur 34630 $ engagés (-0.0 %)**
+**Total réalisé : -2.35 $ sur 34640 $ engagés (-0.0 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-02 18:15 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| BreakTheBank | Will Anthropic's valuation hit (HIGH) $1.6T by December 31? | Yes | 0.63 | 0.54 | -1.43 $ |
 | BreakTheBank | Will Anthropic's valuation hit (HIGH) $1.6T by December 31? | Yes | 0.53 | 0.55 | +0.38 $ |
 | BreakTheBank | Spread: Trail Blazers (-3.5) | Timberwolves | 0.48 | 1.00 | +10.83 $ |
 | BreakTheBank | Timberwolves vs. Trail Blazers | Timberwolves | 0.40 | 1.00 | +15.00 $ |
@@ -40,6 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-02 18:15 UTC** 
 | primm | Spread: Panthers (-17.5) | Buccaneers | 0.41 | 0.00 | -10.00 $ |
 | primm | Spread: Panthers (-17.5) | Panthers | 0.40 | 1.00 | +15.32 $ |
 | primm | Spread: Panthers (-10.5) | Panthers | 0.70 | 1.00 | +4.29 $ |
-| primm | Panthers vs. Buccaneers: O/U 64.5 | Over | 0.43 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
