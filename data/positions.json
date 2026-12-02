@@ -246,32 +246,6 @@
    "parts": 133.3333,
    "montant": 10.0,
    "ouvert_le": "2026-12-02 18:40 UTC"
-  },
-  "BreakTheBank|5659810768563092663956552045480936191193238860281872618005902083842853235853": {
-   "date": "2026-12-02 20:05 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Will Manchester United FC win on 2026-12-02?",
-   "resultat": "Yes",
-   "prix_trader": 0.33,
-   "retard_min": 2.4,
-   "token": "5659810768563092663956552045480936191193238860281872618005902083842853235853",
-   "prix_simule": 0.34,
-   "parts": 29.4118,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-02 20:05 UTC"
-  },
-  "BreakTheBank|8378075003392417589706892468570964130748839173150501794225277275494704998419": {
-   "date": "2026-12-02 20:15 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Will Newcastle United FC win on 2026-12-02?",
-   "resultat": "No",
-   "prix_trader": 0.59,
-   "retard_min": 2.8,
-   "token": "8378075003392417589706892468570964130748839173150501794225277275494704998419",
-   "prix_simule": 0.6,
-   "parts": 16.6667,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-02 20:15 UTC"
   }
  },
  "fermees": [
@@ -59178,6 +59152,40 @@
    "sortie": 0.0,
    "pnl": -10.0,
    "ferme_le": "2026-12-02 21:40 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-12-02 20:05 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Manchester United FC win on 2026-12-02?",
+   "resultat": "Yes",
+   "prix_trader": 0.33,
+   "retard_min": 2.4,
+   "token": "5659810768563092663956552045480936191193238860281872618005902083842853235853",
+   "prix_simule": 0.34,
+   "parts": 29.4118,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-02 20:05 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-12-02 22:30 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-12-02 20:15 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Newcastle United FC win on 2026-12-02?",
+   "resultat": "No",
+   "prix_trader": 0.59,
+   "retard_min": 2.8,
+   "token": "8378075003392417589706892468570964130748839173150501794225277275494704998419",
+   "prix_simule": 0.6,
+   "parts": 16.6667,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-02 20:15 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-12-02 22:30 UTC",
    "type": "perdu"
   }
  ]
