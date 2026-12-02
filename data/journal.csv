@@ -8997,3 +8997,8 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-02 02:20 UTC,BreakTheBank,ACHAT,Timberwolves vs. Trail Blazers,Timberwolves,0.4,0.4,0.0,5.5,25.0,10.0,,
 2026-12-02 02:20 UTC,BreakTheBank,ACHAT,Spread: Trail Blazers (-3.5),Timberwolves,0.49,0.48,-1.0,4.5,20.8333,10.0,,
 2026-12-02 02:30 UTC,BreakTheBank,ACHAT,Spread: Warriors (-4.5),Jazz,0.5,0.51,1.0,2.3,19.6078,10.0,,
+2026-12-02 02:40 UTC,BreakTheBank,REGLEMENT,Spread: Cavaliers (-1.5),Pacers,,0.5,,,20.0,20.0,10.0,gagné
+2026-12-02 02:40 UTC,BreakTheBank,REGLEMENT,Spread: Cavaliers (-2.5),Pacers,,0.54,,,18.5185,18.52,8.52,gagné
+2026-12-02 02:40 UTC,BreakTheBank,REGLEMENT,Spread: 76ers (-2.5),Grizzlies,,0.46,,,21.7391,0.0,-10.0,perdu
+2026-12-02 02:40 UTC,BreakTheBank,REGLEMENT,Grizzlies vs. 76ers,Grizzlies,,0.53,,,18.8679,0.0,-10.0,perdu
+2026-12-02 02:40 UTC,BreakTheBank,REGLEMENT,Spread: Grizzlies (-1.5),Grizzlies,,0.51,,,19.6078,0.0,-10.0,perdu
