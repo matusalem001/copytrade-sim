@@ -233,6 +233,19 @@
    "parts": 13.6986,
    "montant": 10.0,
    "ouvert_le": "2026-12-02 18:05 UTC"
+  },
+  "BreakTheBank|26973653785305018817929774163235168708108832986706098988514054363067228952949": {
+   "date": "2026-12-02 18:40 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Gukesh Dommaraju win on 2026-12-11 at FIDE World Chess Championship 2026?",
+   "resultat": "Yes",
+   "prix_trader": 0.011,
+   "retard_min": 1.1,
+   "token": "26973653785305018817929774163235168708108832986706098988514054363067228952949",
+   "prix_simule": 0.075,
+   "parts": 133.3333,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-02 18:40 UTC"
   }
  },
  "fermees": [
