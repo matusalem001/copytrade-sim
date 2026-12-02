@@ -220,6 +220,19 @@
    "parts": 83.3333,
    "montant": 10.0,
    "ouvert_le": "2026-11-30 15:45 UTC"
+  },
+  "BreakTheBank|32373671789530800548221081984851088035049339795717152442912533794578533723662": {
+   "date": "2026-12-02 16:30 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Anthropic's valuation hit (HIGH) $1.6T by December 31?",
+   "resultat": "Yes",
+   "prix_trader": 0.62,
+   "retard_min": 5.8,
+   "token": "32373671789530800548221081984851088035049339795717152442912533794578533723662",
+   "prix_simule": 0.63,
+   "parts": 15.873,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-02 16:30 UTC"
   }
  },
  "fermees": [
