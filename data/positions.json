@@ -324,6 +324,32 @@
    "parts": 21.2766,
    "montant": 10.0,
    "ouvert_le": "2026-12-02 01:00 UTC"
+  },
+  "BreakTheBank|83790192855366044229749157883671413516255501419470382273595679113861063526833": {
+   "date": "2026-12-02 01:15 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Grizzlies vs. 76ers",
+   "resultat": "Grizzlies",
+   "prix_trader": 0.52,
+   "retard_min": 2.3,
+   "token": "83790192855366044229749157883671413516255501419470382273595679113861063526833",
+   "prix_simule": 0.53,
+   "parts": 18.8679,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-02 01:15 UTC"
+  },
+  "BreakTheBank|115783040814633010301269262170335704482699716665649096959871084666226764184455": {
+   "date": "2026-12-02 01:15 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Grizzlies (-1.5)",
+   "resultat": "Grizzlies",
+   "prix_trader": 0.5,
+   "retard_min": 0.6,
+   "token": "115783040814633010301269262170335704482699716665649096959871084666226764184455",
+   "prix_simule": 0.51,
+   "parts": 19.6078,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-02 01:15 UTC"
   }
  },
  "fermees": [
