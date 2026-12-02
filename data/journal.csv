@@ -9035,3 +9035,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-02 18:40 UTC,BreakTheBank,ACHAT,Will Gukesh Dommaraju win on 2026-12-11 at FIDE World Chess Championship 2026?,Yes,0.011,0.075,6.4,1.1,133.3333,10.0,,
 2026-12-02 19:05 UTC,BreakTheBank,ACHAT,Will Manchester City FC win on 2026-12-02?,No,0.38,0.39,1.0,5.6,25.641,10.0,,
 2026-12-02 19:20 UTC,BreakTheBank,IGNORE,Spread: Warriors (-5.5),Jazz,0.54,,,983.7,,,,vu trop tard
+2026-12-02 20:05 UTC,BreakTheBank,ACHAT,Will Manchester United FC win on 2026-12-02?,Yes,0.33,0.34,1.0,2.4,29.4118,10.0,,

@@ -259,6 +259,19 @@
    "parts": 25.641,
    "montant": 10.0,
    "ouvert_le": "2026-12-02 19:05 UTC"
+  },
+  "BreakTheBank|5659810768563092663956552045480936191193238860281872618005902083842853235853": {
+   "date": "2026-12-02 20:05 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Manchester United FC win on 2026-12-02?",
+   "resultat": "Yes",
+   "prix_trader": 0.33,
+   "retard_min": 2.4,
+   "token": "5659810768563092663956552045480936191193238860281872618005902083842853235853",
+   "prix_simule": 0.34,
+   "parts": 29.4118,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-02 20:05 UTC"
   }
  },
  "fermees": [
