@@ -233,32 +233,6 @@
    "parts": 18.8679,
    "montant": 10.0,
    "ouvert_le": "2026-12-01 14:20 UTC"
-  },
-  "BreakTheBank|98499588122930232527963990244326306664337530720925460497827550848490287619871": {
-   "date": "2026-12-02 02:20 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Timberwolves vs. Trail Blazers",
-   "resultat": "Timberwolves",
-   "prix_trader": 0.4,
-   "retard_min": 5.5,
-   "token": "98499588122930232527963990244326306664337530720925460497827550848490287619871",
-   "prix_simule": 0.4,
-   "parts": 25.0,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-02 02:20 UTC"
-  },
-  "BreakTheBank|38138801771889671159008216338297797661354124421424813139526710790613997592606": {
-   "date": "2026-12-02 02:20 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Spread: Trail Blazers (-3.5)",
-   "resultat": "Timberwolves",
-   "prix_trader": 0.49,
-   "retard_min": 4.5,
-   "token": "38138801771889671159008216338297797661354124421424813139526710790613997592606",
-   "prix_simule": 0.48,
-   "parts": 20.8333,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-02 02:20 UTC"
   }
  },
  "fermees": [
@@ -59080,6 +59054,40 @@
    "sortie": 1.0,
    "pnl": 9.6078,
    "ferme_le": "2026-12-02 06:01 UTC",
+   "type": "gagné"
+  },
+  {
+   "date": "2026-12-02 02:20 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Timberwolves vs. Trail Blazers",
+   "resultat": "Timberwolves",
+   "prix_trader": 0.4,
+   "retard_min": 5.5,
+   "token": "98499588122930232527963990244326306664337530720925460497827550848490287619871",
+   "prix_simule": 0.4,
+   "parts": 25.0,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-02 02:20 UTC",
+   "sortie": 1.0,
+   "pnl": 15.0,
+   "ferme_le": "2026-12-02 06:55 UTC",
+   "type": "gagné"
+  },
+  {
+   "date": "2026-12-02 02:20 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Trail Blazers (-3.5)",
+   "resultat": "Timberwolves",
+   "prix_trader": 0.49,
+   "retard_min": 4.5,
+   "token": "38138801771889671159008216338297797661354124421424813139526710790613997592606",
+   "prix_simule": 0.48,
+   "parts": 20.8333,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-02 02:20 UTC",
+   "sortie": 1.0,
+   "pnl": 10.8333,
+   "ferme_le": "2026-12-02 06:55 UTC",
    "type": "gagné"
   }
  ]
