@@ -9014,3 +9014,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-02 06:01 UTC,BreakTheBank,REGLEMENT,Spread: Warriors (-4.5),Jazz,,0.51,,,19.6078,19.61,9.61,gagné
 2026-12-02 06:55 UTC,BreakTheBank,REGLEMENT,Timberwolves vs. Trail Blazers,Timberwolves,,0.4,,,25.0,25.0,15.0,gagné
 2026-12-02 06:55 UTC,BreakTheBank,REGLEMENT,Spread: Trail Blazers (-3.5),Timberwolves,,0.48,,,20.8333,20.83,10.83,gagné
+2026-12-02 09:55 UTC,BreakTheBank,IGNORE,Spread: Warriors (-4.5),Jazz,0.5,,,418.2,,,,vu trop tard
