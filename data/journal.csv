@@ -9023,3 +9023,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-02 13:50 UTC,BreakTheBank,IGNORE,Spread: Warriors (-5.5),Jazz,0.54,,,653.7,,,,vu trop tard
 2026-12-02 15:01 UTC,BreakTheBank,VENTE,Will Anthropic's valuation hit (HIGH) $1.6T by December 31?,Yes,0.65,0.55,,3.5,18.8679,10.38,0.38,
 2026-12-02 16:30 UTC,BreakTheBank,ACHAT,Will Anthropic's valuation hit (HIGH) $1.6T by December 31?,Yes,0.62,0.63,1.0,5.8,15.873,10.0,,
+2026-12-02 16:35 UTC,BreakTheBank,IGNORE,Jazz vs. Warriors,Jazz,0.36,,,836.2,,,,vu trop tard
