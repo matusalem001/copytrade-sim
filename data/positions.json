@@ -350,6 +350,19 @@
    "parts": 21.7391,
    "montant": 10.0,
    "ouvert_le": "2026-12-03 21:40 UTC"
+  },
+  "BreakTheBank|41759905716400606647078786966427979896667548153125754792608858623622998428446": {
+   "date": "2026-12-03 22:15 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Chiefs vs. Rams",
+   "resultat": "Chiefs",
+   "prix_trader": 0.5,
+   "retard_min": 4.7,
+   "token": "41759905716400606647078786966427979896667548153125754792608858623622998428446",
+   "prix_simule": 0.51,
+   "parts": 19.6078,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-03 22:15 UTC"
   }
  },
  "fermees": [
