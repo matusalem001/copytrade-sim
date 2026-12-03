@@ -363,6 +363,19 @@
    "parts": 19.6078,
    "montant": 10.0,
    "ouvert_le": "2026-12-03 22:15 UTC"
+  },
+  "primm|24865290391462968871623340379530550896038600331477639100897717244389327588492": {
+   "date": "2026-12-03 22:20 UTC",
+   "trader": "primm",
+   "marche": "Louisiana Tech vs. Georgia Southern: O/U 53.5",
+   "resultat": "Under",
+   "prix_trader": 0.54,
+   "retard_min": 5.3,
+   "token": "24865290391462968871623340379530550896038600331477639100897717244389327588492",
+   "prix_simule": 0.55,
+   "parts": 18.1818,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-03 22:20 UTC"
   }
  },
  "fermees": [
