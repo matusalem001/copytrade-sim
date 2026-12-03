@@ -9083,3 +9083,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-03 19:01 UTC,primm,ACHAT,Chiefs vs. Rams,Rams,0.48,0.48,0.0,2.6,20.8333,10.0,,
 2026-12-03 19:01 UTC,primm,ACHAT,Spread: Chiefs (-1.5),Rams,0.51,0.51,0.0,2.6,19.6078,10.0,,
 2026-12-03 19:01 UTC,primm,ACHAT,Spread: Chiefs (-2.5),Rams,0.54,0.54,0.0,2.6,18.5185,10.0,,
+2026-12-03 19:05 UTC,primm,IGNORE,Panthers vs. Buccaneers: O/U 40.5,Under,0.48,,,3940.7,,,,vu trop tard
+2026-12-03 19:05 UTC,primm,ACHAT,Spread: Rams (-2.5),Rams,0.43,0.44,1.0,3.0,22.7273,10.0,,
