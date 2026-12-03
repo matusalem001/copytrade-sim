@@ -247,19 +247,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-12-03 11:15 UTC"
   },
-  "BreakTheBank|64369765498441953970963107797246022741141325675663112072159728203808528028431": {
-   "date": "2026-12-03 12:01 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Counter-Strike: Aurora Gaming vs NIP (BO3) - PGL Major Singapore Stage 3",
-   "resultat": "NIP",
-   "prix_trader": 0.43,
-   "retard_min": 3.0,
-   "token": "64369765498441953970963107797246022741141325675663112072159728203808528028431",
-   "prix_simule": 0.44,
-   "parts": 22.7273,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-03 12:01 UTC"
-  },
   "BreakTheBank|31590335431610916479609667646523891831084464792284757085259295930628330461210": {
    "date": "2026-12-03 12:15 UTC",
    "trader": "BreakTheBank",
@@ -59273,6 +59260,23 @@
    "pnl": -10.0,
    "ferme_le": "2026-12-03 14:45 UTC",
    "type": "perdu"
+  },
+  {
+   "date": "2026-12-03 12:01 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Counter-Strike: Aurora Gaming vs NIP (BO3) - PGL Major Singapore Stage 3",
+   "resultat": "NIP",
+   "prix_trader": 0.43,
+   "retard_min": 3.0,
+   "token": "64369765498441953970963107797246022741141325675663112072159728203808528028431",
+   "prix_simule": 0.44,
+   "parts": 22.7273,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-03 12:01 UTC",
+   "sortie": 1.0,
+   "pnl": 12.7273,
+   "ferme_le": "2026-12-03 17:10 UTC",
+   "type": "gagné"
   }
  ]
 }
