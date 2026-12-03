@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-03 18:40 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-03 18:45 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 450 | 700 | 428 | 224 | +215.80 $ | +5.0 % | 22 | +1.2 ¢ | 9 min |
+| BreakTheBank | 450 | 700 | 431 | 224 | +185.80 $ | +4.3 % | 19 | +1.2 ¢ | 9 min |
 | primm | 3014 | 1413 | 3014 | 1495 | -182.47 $ | -0.6 % | 0 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -39.62 $ sur 34700 $ engagés (-0.1 %)**
+**Total réalisé : -69.62 $ sur 34730 $ engagés (-0.2 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,9 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-03 18:40 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| BreakTheBank | Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-12-03? | No | 0.38 | 0.00 | -10.00 $ |
+| BreakTheBank | Will Javokhir Sindarov win on 2026-12-03 at FIDE World Chess Championship 2026? | Yes | 0.22 | 0.00 | -10.00 $ |
+| BreakTheBank | Will Gukesh Dommaraju win on 2026-12-03 at FIDE World Chess Championship 2026? | Yes | 0.17 | 0.00 | -10.00 $ |
 | BreakTheBank | Counter-Strike: Aurora Gaming vs NIP (BO3) - PGL Major Singapore Stage 3 | NIP | 0.44 | 1.00 | +12.73 $ |
 | BreakTheBank | Counter-Strike: FURIA vs Natus Vincere (BO3) - PGL Major Singapore Stage 3 | Natus Vincere | 0.46 | 0.00 | -10.00 $ |
 | BreakTheBank | Nuggets vs. 76ers | Nuggets | 0.73 | 0.00 | -10.00 $ |
@@ -38,8 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-03 18:40 UTC** 
 | BreakTheBank | Spread: Grizzlies (-1.5) | Grizzlies | 0.51 | 0.00 | -10.00 $ |
 | BreakTheBank | Grizzlies vs. 76ers | Grizzlies | 0.53 | 0.00 | -10.00 $ |
 | BreakTheBank | Spread: 76ers (-2.5) | Grizzlies | 0.46 | 0.00 | -10.00 $ |
-| BreakTheBank | Spread: Cavaliers (-2.5) | Pacers | 0.54 | 1.00 | +8.52 $ |
-| BreakTheBank | Spread: Cavaliers (-1.5) | Pacers | 0.50 | 1.00 | +10.00 $ |
-| BreakTheBank | Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | No | 0.57 | 0.70 | +2.28 $ |
 
 Journal complet : `data/journal.csv`

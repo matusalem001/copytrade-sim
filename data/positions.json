@@ -234,45 +234,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-12-02 18:40 UTC"
   },
-  "BreakTheBank|114202018993907447454596850353452660435682747272552746494622139949062571931601": {
-   "date": "2026-12-03 11:15 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Will Gukesh Dommaraju win on 2026-12-03 at FIDE World Chess Championship 2026?",
-   "resultat": "Yes",
-   "prix_trader": 0.1599,
-   "retard_min": 0.8,
-   "token": "114202018993907447454596850353452660435682747272552746494622139949062571931601",
-   "prix_simule": 0.17,
-   "parts": 58.8235,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-03 11:15 UTC"
-  },
-  "BreakTheBank|31590335431610916479609667646523891831084464792284757085259295930628330461210": {
-   "date": "2026-12-03 12:15 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Will Javokhir Sindarov win on 2026-12-03 at FIDE World Chess Championship 2026?",
-   "resultat": "Yes",
-   "prix_trader": 0.21,
-   "retard_min": 1.2,
-   "token": "31590335431610916479609667646523891831084464792284757085259295930628330461210",
-   "prix_simule": 0.22,
-   "parts": 45.4545,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-03 12:15 UTC"
-  },
-  "BreakTheBank|8457137462875718374561839590121966562279004509311977429300823337072120545505": {
-   "date": "2026-12-03 12:25 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-12-03?",
-   "resultat": "No",
-   "prix_trader": 0.37,
-   "retard_min": 4.1,
-   "token": "8457137462875718374561839590121966562279004509311977429300823337072120545505",
-   "prix_simule": 0.38,
-   "parts": 26.3158,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-03 12:25 UTC"
-  },
   "BreakTheBank|463631163987624809478685798677889900924683815807757892482428085433196871680": {
    "date": "2026-12-03 13:10 UTC",
    "trader": "BreakTheBank",
@@ -59277,6 +59238,57 @@
    "pnl": 12.7273,
    "ferme_le": "2026-12-03 17:10 UTC",
    "type": "gagné"
+  },
+  {
+   "date": "2026-12-03 11:15 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Gukesh Dommaraju win on 2026-12-03 at FIDE World Chess Championship 2026?",
+   "resultat": "Yes",
+   "prix_trader": 0.1599,
+   "retard_min": 0.8,
+   "token": "114202018993907447454596850353452660435682747272552746494622139949062571931601",
+   "prix_simule": 0.17,
+   "parts": 58.8235,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-03 11:15 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-12-03 18:45 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-12-03 12:15 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Javokhir Sindarov win on 2026-12-03 at FIDE World Chess Championship 2026?",
+   "resultat": "Yes",
+   "prix_trader": 0.21,
+   "retard_min": 1.2,
+   "token": "31590335431610916479609667646523891831084464792284757085259295930628330461210",
+   "prix_simule": 0.22,
+   "parts": 45.4545,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-03 12:15 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-12-03 18:45 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-12-03 12:25 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-12-03?",
+   "resultat": "No",
+   "prix_trader": 0.37,
+   "retard_min": 4.1,
+   "token": "8457137462875718374561839590121966562279004509311977429300823337072120545505",
+   "prix_simule": 0.38,
+   "parts": 26.3158,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-03 12:25 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-12-03 18:45 UTC",
+   "type": "perdu"
   }
  ]
 }

@@ -9076,3 +9076,6 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-03 16:50 UTC,BreakTheBank,IGNORE,Counter-Strike: FURIA vs Natus Vincere (BO3) - PGL Major Singapore Stage 3,Natus Vincere,0.45,,,325.6,,,,vu trop tard
 2026-12-03 16:55 UTC,BreakTheBank,IGNORE,Counter-Strike: FURIA vs Natus Vincere (BO3) - PGL Major Singapore Stage 3,Natus Vincere,0.45,,,330.4,,,,vu trop tard
 2026-12-03 17:10 UTC,BreakTheBank,REGLEMENT,Counter-Strike: Aurora Gaming vs NIP (BO3) - PGL Major Singapore Stage 3,NIP,,0.44,,,22.7273,22.73,12.73,gagné
+2026-12-03 18:45 UTC,BreakTheBank,REGLEMENT,Will Gukesh Dommaraju win on 2026-12-03 at FIDE World Chess Championship 2026?,Yes,,0.17,,,58.8235,0.0,-10.0,perdu
+2026-12-03 18:45 UTC,BreakTheBank,REGLEMENT,Will Javokhir Sindarov win on 2026-12-03 at FIDE World Chess Championship 2026?,Yes,,0.22,,,45.4545,0.0,-10.0,perdu
+2026-12-03 18:45 UTC,BreakTheBank,REGLEMENT,Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-12-03?,No,,0.38,,,26.3158,0.0,-10.0,perdu
