@@ -9041,3 +9041,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-02 22:30 UTC,BreakTheBank,REGLEMENT,Will Manchester United FC win on 2026-12-02?,Yes,,0.34,,,29.4118,0.0,-10.0,perdu
 2026-12-02 22:30 UTC,BreakTheBank,REGLEMENT,Will Newcastle United FC win on 2026-12-02?,No,,0.6,,,16.6667,0.0,-10.0,perdu
 2026-12-03 01:55 UTC,BreakTheBank,IGNORE,Will Newcastle United FC win on 2026-12-02?,No,0.59,,,341.0,,,,vu trop tard
+2026-12-03 02:35 UTC,BreakTheBank,REGLEMENT,Nuggets vs. 76ers,Nuggets,,0.73,,,13.6986,0.0,-10.0,perdu
