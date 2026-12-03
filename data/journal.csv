@@ -9048,3 +9048,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-03 11:01 UTC,BreakTheBank,IGNORE,Nuggets vs. 76ers,Nuggets,0.72,,,1013.9,,,,vu trop tard
 2026-12-03 11:01 UTC,BreakTheBank,IGNORE,Will Manchester United FC win on 2026-12-02?,Yes,0.33,,,887.7,,,,vu trop tard
 2026-12-03 11:15 UTC,BreakTheBank,ACHAT,Will Gukesh Dommaraju win on 2026-12-03 at FIDE World Chess Championship 2026?,Yes,0.1599,0.17,1.0,0.8,58.8235,10.0,,
+2026-12-03 11:25 UTC,BreakTheBank,ACHAT,Counter-Strike: FURIA vs Natus Vincere (BO3) - PGL Major Singapore Stage 3,Natus Vincere,0.45,0.46,1.0,2.8,21.7391,10.0,,
