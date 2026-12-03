@@ -9064,3 +9064,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-03 12:15 UTC,BreakTheBank,ACHAT,Will Javokhir Sindarov win on 2026-12-03 at FIDE World Chess Championship 2026?,Yes,0.21,0.22,1.0,1.2,45.4545,10.0,,
 2026-12-03 12:20 UTC,BreakTheBank,IGNORE,Will Manchester United FC win on 2026-12-02?,Yes,0.33,,,967.0,,,,vu trop tard
 2026-12-03 12:25 UTC,BreakTheBank,ACHAT,Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-12-03?,No,0.37,0.38,1.0,4.1,26.3158,10.0,,
+2026-12-03 13:10 UTC,BreakTheBank,ACHAT,Dota 2: Froglings vs Yellow Submarine (BO3) - DreamLeague Group Stage,Froglings,0.61,0.62,1.0,0.7,16.129,10.0,,

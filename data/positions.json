@@ -298,6 +298,19 @@
    "parts": 26.3158,
    "montant": 10.0,
    "ouvert_le": "2026-12-03 12:25 UTC"
+  },
+  "BreakTheBank|463631163987624809478685798677889900924683815807757892482428085433196871680": {
+   "date": "2026-12-03 13:10 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Dota 2: Froglings vs Yellow Submarine (BO3) - DreamLeague Group Stage",
+   "resultat": "Froglings",
+   "prix_trader": 0.61,
+   "retard_min": 0.7,
+   "token": "463631163987624809478685798677889900924683815807757892482428085433196871680",
+   "prix_simule": 0.62,
+   "parts": 16.129,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-03 13:10 UTC"
   }
  },
  "fermees": [
