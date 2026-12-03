@@ -311,6 +311,45 @@
    "parts": 22.7273,
    "montant": 10.0,
    "ouvert_le": "2026-12-03 19:05 UTC"
+  },
+  "primm|81385654816894189749577809023228446506614926173378555471588601062287817477564": {
+   "date": "2026-12-03 21:40 UTC",
+   "trader": "primm",
+   "marche": "Spread: New Mexico (-6.5)",
+   "resultat": "North Dakota State",
+   "prix_trader": 0.4,
+   "retard_min": 2.8,
+   "token": "81385654816894189749577809023228446506614926173378555471588601062287817477564",
+   "prix_simule": 0.42,
+   "parts": 23.8095,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-03 21:40 UTC"
+  },
+  "primm|17128880983588578556409039073130017313664197514681656583526661557396144060338": {
+   "date": "2026-12-03 21:40 UTC",
+   "trader": "primm",
+   "marche": "Spread: New Mexico (-4.5)",
+   "resultat": "North Dakota State",
+   "prix_trader": 0.36,
+   "retard_min": 2.8,
+   "token": "17128880983588578556409039073130017313664197514681656583526661557396144060338",
+   "prix_simule": 0.38,
+   "parts": 26.3158,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-03 21:40 UTC"
+  },
+  "primm|69856540048533736002332296498666868007879731300088755041075101761946067239586": {
+   "date": "2026-12-03 21:40 UTC",
+   "trader": "primm",
+   "marche": "Spread: New Mexico (-7.5)",
+   "resultat": "North Dakota State",
+   "prix_trader": 0.45,
+   "retard_min": 2.8,
+   "token": "69856540048533736002332296498666868007879731300088755041075101761946067239586",
+   "prix_simule": 0.46,
+   "parts": 21.7391,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-03 21:40 UTC"
   }
  },
  "fermees": [
