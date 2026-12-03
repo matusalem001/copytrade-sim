@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-03 14:40 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-03 14:45 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 450 | 692 | 426 | 223 | +213.07 $ | +5.0 % | 24 | +1.2 ¢ | 9 min |
+| BreakTheBank | 450 | 692 | 427 | 223 | +203.07 $ | +4.8 % | 23 | +1.2 ¢ | 9 min |
 | primm | 3014 | 1413 | 3014 | 1495 | -182.47 $ | -0.6 % | 0 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -42.35 $ sur 34680 $ engagés (-0.1 %)**
+**Total réalisé : -52.35 $ sur 34690 $ engagés (-0.2 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-03 14:40 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| BreakTheBank | Counter-Strike: FURIA vs Natus Vincere (BO3) - PGL Major Singapore Stage 3 | Natus Vincere | 0.46 | 0.00 | -10.00 $ |
 | BreakTheBank | Nuggets vs. 76ers | Nuggets | 0.73 | 0.00 | -10.00 $ |
 | BreakTheBank | Will Newcastle United FC win on 2026-12-02? | No | 0.60 | 0.00 | -10.00 $ |
 | BreakTheBank | Will Manchester United FC win on 2026-12-02? | Yes | 0.34 | 0.00 | -10.00 $ |
@@ -40,6 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-03 14:40 UTC** 
 | BreakTheBank | Spread: Cavaliers (-1.5) | Pacers | 0.50 | 1.00 | +10.00 $ |
 | BreakTheBank | Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | No | 0.57 | 0.70 | +2.28 $ |
 | BreakTheBank | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | No | 0.73 | 0.88 | +2.05 $ |
-| BreakTheBank | Panthers vs. Buccaneers | Panthers | 0.38 | 1.00 | +16.32 $ |
 
 Journal complet : `data/journal.csv`
