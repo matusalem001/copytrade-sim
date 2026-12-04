@@ -415,6 +415,32 @@
    "parts": 35.7143,
    "montant": 10.0,
    "ouvert_le": "2026-12-04 12:45 UTC"
+  },
+  "primm|44313219257168305915954982769430333949883124557416861397406292719605775076838": {
+   "date": "2026-12-04 15:40 UTC",
+   "trader": "primm",
+   "marche": "Spread: Georgia Southern (-5.5)",
+   "resultat": "Georgia Southern",
+   "prix_trader": 0.43,
+   "retard_min": 1.4,
+   "token": "44313219257168305915954982769430333949883124557416861397406292719605775076838",
+   "prix_simule": 0.45,
+   "parts": 22.2222,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-04 15:40 UTC"
+  },
+  "primm|75206548799935195813448983674307544701940698296277128861164968806736934147528": {
+   "date": "2026-12-04 15:40 UTC",
+   "trader": "primm",
+   "marche": "Spread: Georgia Southern (-3.5)",
+   "resultat": "Georgia Southern",
+   "prix_trader": 0.48,
+   "retard_min": 1.4,
+   "token": "75206548799935195813448983674307544701940698296277128861164968806736934147528",
+   "prix_simule": 0.49,
+   "parts": 20.4082,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-04 15:40 UTC"
   }
  },
  "fermees": [

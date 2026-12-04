@@ -9196,3 +9196,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-04 15:15 UTC,primm,IGNORE,Rams Team Total: O/U 20.5,Over,0.37,,,749.4,,,,vu trop tard
 2026-12-04 15:25 UTC,primm,IGNORE,Spread: Chiefs (-5.5),Chiefs,0.51,,,703.4,,,,vu trop tard
 2026-12-04 15:25 UTC,primm,IGNORE,Spread: Chiefs (-6.5),Chiefs,0.49,,,703.4,,,,vu trop tard
+2026-12-04 15:40 UTC,primm,ACHAT,Spread: Georgia Southern (-5.5),Georgia Southern,0.43,0.45,2.0,1.4,22.2222,10.0,,
+2026-12-04 15:40 UTC,primm,ACHAT,Spread: Georgia Southern (-3.5),Georgia Southern,0.48,0.49,1.0,1.4,20.4082,10.0,,
