@@ -9151,3 +9151,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-04 03:45 UTC,primm,ACHAT,Spread: Chiefs (-9.5),Chiefs,0.215,0.199,-1.6,3.6,50.2513,10.0,,
 2026-12-04 03:50 UTC,primm,ACHAT,Rams Team Total: O/U 10.5,Under,0.35,0.7,35.0,1.8,14.2857,10.0,,
 2026-12-04 03:55 UTC,primm,ACHAT,Spread: New Mexico (-10.5),North Dakota State,0.54,0.55,1.0,0.9,18.1818,10.0,,
+2026-12-04 04:05 UTC,BreakTheBank,ACHAT,Will Kansas City Chiefs win the 2027 NFL AFC Championship?,No,0.83,0.84,1.0,4.5,11.9048,10.0,,
+2026-12-04 04:05 UTC,primm,REGLEMENT,Chiefs vs. Rams: O/U 26.5,Under,,0.18,,,55.5556,0.0,-10.0,perdu

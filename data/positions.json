@@ -494,19 +494,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-12-04 01:45 UTC"
   },
-  "primm|67758493164731529916830182718028493732287098367337891091345134030924181917383": {
-   "date": "2026-12-04 01:45 UTC",
-   "trader": "primm",
-   "marche": "Chiefs vs. Rams: O/U 26.5",
-   "resultat": "Under",
-   "prix_trader": 0.21,
-   "retard_min": 4.1,
-   "token": "67758493164731529916830182718028493732287098367337891091345134030924181917383",
-   "prix_simule": 0.18,
-   "parts": 55.5556,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-04 01:45 UTC"
-  },
   "primm|42137915847194065894018354015302302100716270673082390272232359739706331463022": {
    "date": "2026-12-04 01:50 UTC",
    "trader": "primm",
@@ -727,6 +714,19 @@
    "parts": 18.1818,
    "montant": 10.0,
    "ouvert_le": "2026-12-04 03:55 UTC"
+  },
+  "BreakTheBank|64830296275830415752410859296668100331918801059870039430620174434148646915612": {
+   "date": "2026-12-04 04:05 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Kansas City Chiefs win the 2027 NFL AFC Championship?",
+   "resultat": "No",
+   "prix_trader": 0.83,
+   "retard_min": 4.5,
+   "token": "64830296275830415752410859296668100331918801059870039430620174434148646915612",
+   "prix_simule": 0.84,
+   "parts": 11.9048,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-04 04:05 UTC"
   }
  },
  "fermees": [
@@ -59821,6 +59821,23 @@
    "pnl": 7.5439,
    "ferme_le": "2026-12-04 03:25 UTC",
    "type": "gagné"
+  },
+  {
+   "date": "2026-12-04 01:45 UTC",
+   "trader": "primm",
+   "marche": "Chiefs vs. Rams: O/U 26.5",
+   "resultat": "Under",
+   "prix_trader": 0.21,
+   "retard_min": 4.1,
+   "token": "67758493164731529916830182718028493732287098367337891091345134030924181917383",
+   "prix_simule": 0.18,
+   "parts": 55.5556,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-04 01:45 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-12-04 04:05 UTC",
+   "type": "perdu"
   }
  ]
 }
