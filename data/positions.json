@@ -234,19 +234,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-12-02 18:40 UTC"
   },
-  "BreakTheBank|463631163987624809478685798677889900924683815807757892482428085433196871680": {
-   "date": "2026-12-03 13:10 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Dota 2: Froglings vs Yellow Submarine (BO3) - DreamLeague Group Stage",
-   "resultat": "Froglings",
-   "prix_trader": 0.61,
-   "retard_min": 0.7,
-   "token": "463631163987624809478685798677889900924683815807757892482428085433196871680",
-   "prix_simule": 0.62,
-   "parts": 16.129,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-03 13:10 UTC"
-  },
   "primm|60741958553870518336090035574871148935826677422697303301331030591751537679344": {
    "date": "2026-12-03 19:01 UTC",
    "trader": "primm",
@@ -545,6 +532,19 @@
    "parts": 55.5556,
    "montant": 10.0,
    "ouvert_le": "2026-12-04 01:45 UTC"
+  },
+  "primm|42137915847194065894018354015302302100716270673082390272232359739706331463022": {
+   "date": "2026-12-04 01:50 UTC",
+   "trader": "primm",
+   "marche": "Chiefs vs. Rams: O/U 42.5",
+   "resultat": "Under",
+   "prix_trader": 0.67,
+   "retard_min": 3.6,
+   "token": "42137915847194065894018354015302302100716270673082390272232359739706331463022",
+   "prix_simule": 0.76,
+   "parts": 13.1579,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-04 01:50 UTC"
   }
  },
  "fermees": [
@@ -59587,6 +59587,23 @@
    "sortie": 0.0,
    "pnl": -10.0,
    "ferme_le": "2026-12-03 18:45 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-12-03 13:10 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Dota 2: Froglings vs Yellow Submarine (BO3) - DreamLeague Group Stage",
+   "resultat": "Froglings",
+   "prix_trader": 0.61,
+   "retard_min": 0.7,
+   "token": "463631163987624809478685798677889900924683815807757892482428085433196871680",
+   "prix_simule": 0.62,
+   "parts": 16.129,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-03 13:10 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-12-04 01:50 UTC",
    "type": "perdu"
   }
  ]

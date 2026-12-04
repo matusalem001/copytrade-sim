@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-04 01:45 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-04 01:50 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 456 | 708 | 431 | 224 | +185.80 $ | +4.3 % | 25 | +1.2 ¢ | 9 min |
-| primm | 3031 | 1423 | 3014 | 1495 | -182.47 $ | -0.6 % | 17 | +3.1 ¢ | 4 min |
+| BreakTheBank | 456 | 708 | 432 | 224 | +175.80 $ | +4.1 % | 24 | +1.2 ¢ | 9 min |
+| primm | 3032 | 1423 | 3014 | 1495 | -182.47 $ | -0.6 % | 18 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -69.62 $ sur 34730 $ engagés (-0.2 %)**
+**Total réalisé : -79.62 $ sur 34740 $ engagés (-0.2 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-04 01:45 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| BreakTheBank | Dota 2: Froglings vs Yellow Submarine (BO3) - DreamLeague Group Stage | Froglings | 0.62 | 0.00 | -10.00 $ |
 | BreakTheBank | Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-12-03? | No | 0.38 | 0.00 | -10.00 $ |
 | BreakTheBank | Will Javokhir Sindarov win on 2026-12-03 at FIDE World Chess Championship 2026? | Yes | 0.22 | 0.00 | -10.00 $ |
 | BreakTheBank | Will Gukesh Dommaraju win on 2026-12-03 at FIDE World Chess Championship 2026? | Yes | 0.17 | 0.00 | -10.00 $ |
@@ -40,6 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-04 01:45 UTC** 
 | BreakTheBank | Pacers vs. Cavaliers | Pacers | 0.48 | 1.00 | +10.83 $ |
 | BreakTheBank | Spread: Grizzlies (-1.5) | Grizzlies | 0.51 | 0.00 | -10.00 $ |
 | BreakTheBank | Grizzlies vs. 76ers | Grizzlies | 0.53 | 0.00 | -10.00 $ |
-| BreakTheBank | Spread: 76ers (-2.5) | Grizzlies | 0.46 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
