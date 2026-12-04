@@ -9178,3 +9178,8 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-04 04:25 UTC,primm,REGLEMENT,Spread: Chiefs (-7.5),Chiefs,,0.22,,,45.4545,0.0,-10.0,perdu
 2026-12-04 04:25 UTC,primm,REGLEMENT,Spread: Chiefs (-9.5),Chiefs,,0.199,,,50.2513,0.0,-10.0,perdu
 2026-12-04 04:25 UTC,primm,REGLEMENT,Rams Team Total: O/U 10.5,Under,,0.7,,,14.2857,14.29,4.29,gagné
+2026-12-04 04:30 UTC,primm,IGNORE,Chiefs vs. Rams: O/U 38.5,Under,0.6,,,142.4,,,,vu trop tard
+2026-12-04 04:30 UTC,primm,REGLEMENT,Spread: Rams (-3.5),Rams,,0.36,,,27.7778,0.0,-10.0,perdu
+2026-12-04 04:30 UTC,primm,REGLEMENT,Spread: Chiefs (-1.5),Rams,,0.51,,,19.6078,0.0,-10.0,perdu
+2026-12-04 04:30 UTC,primm,REGLEMENT,Spread: Rams (-2.5),Rams,,0.44,,,22.7273,0.0,-10.0,perdu
+2026-12-04 04:30 UTC,primm,REGLEMENT,Chiefs vs. Rams: O/U 32.5,Under,,0.4,,,25.0,25.0,15.0,gagné
