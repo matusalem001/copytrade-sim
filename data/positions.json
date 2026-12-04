@@ -415,6 +415,19 @@
    "parts": 23.2558,
    "montant": 10.0,
    "ouvert_le": "2026-12-04 00:05 UTC"
+  },
+  "BreakTheBank|96768342724925986969605172223749867355866314308754277678373072360337702831957": {
+   "date": "2026-12-04 00:10 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Heat (-9.5)",
+   "resultat": "Wizards",
+   "prix_trader": 0.47,
+   "retard_min": 5.5,
+   "token": "96768342724925986969605172223749867355866314308754277678373072360337702831957",
+   "prix_simule": 0.49,
+   "parts": 20.4082,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-04 00:10 UTC"
   }
  },
  "fermees": [
