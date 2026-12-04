@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-04 22:20 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-04 22:25 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 462 | 711 | 440 | 231 | +244.19 $ | +5.5 % | 22 | +1.2 ¢ | 9 min |
+| BreakTheBank | 462 | 711 | 441 | 232 | +256.41 $ | +5.8 % | 21 | +1.2 ¢ | 9 min |
 | primm | 3089 | 1442 | 3038 | 1507 | -185.55 $ | -0.6 % | 51 | +3.1 ¢ | 4 min |
 | juice-fruit | 29 | 2 | 29 | 14 | -63.33 $ | -21.8 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -4.69 $ sur 35070 $ engagés (-0.0 %)**
+**Total réalisé : +7.53 $ sur 35080 $ engagés (+0.0 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-04 22:20 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| BreakTheBank | Will Javokhir Sindarov win on 2026-12-04 at FIDE World Chess Championship 2026? | No | 0.45 | 1.00 | +12.22 $ |
 | juice-fruit | Will AS Roma win on 2026-12-04? | No | 0.51 | 1.00 | +9.61 $ |
 | BreakTheBank | Spread: Trail Blazers (-10.5) | Jazz | 0.50 | 1.00 | +10.00 $ |
 | BreakTheBank | Jazz vs. Trail Blazers | Jazz | 0.21 | 0.00 | -10.00 $ |
@@ -40,6 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-04 22:20 UTC** 
 | primm | Chiefs vs. Rams | Chiefs | 0.37 | 1.00 | +17.03 $ |
 | primm | Chiefs vs. Rams: O/U 38.5 | Under | 0.58 | 1.00 | +7.24 $ |
 | primm | Chiefs vs. Rams: O/U 46.5 | Over | 0.40 | 0.00 | -10.00 $ |
-| BreakTheBank | Spread: Chiefs (-3.5) | Chiefs | 0.36 | 1.00 | +17.78 $ |
 
 Journal complet : `data/journal.csv`
