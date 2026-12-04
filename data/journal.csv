@@ -9137,3 +9137,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-04 03:10 UTC,primm,IGNORE,Spread: Panthers (-10.5),Panthers,0.51,,,4288.8,,,,vu trop tard
 2026-12-04 03:10 UTC,primm,ACHAT,Spread: Chiefs (-1.5),Chiefs,0.45,0.49,4.0,4.5,20.4082,10.0,,
 2026-12-04 03:10 UTC,primm,ACHAT,Spread: Rams (-1.5),Chiefs,0.56,0.6,4.0,4.5,16.6667,10.0,,
+2026-12-04 03:15 UTC,primm,IGNORE,Spread: Panthers (-17.5),Buccaneers,0.353,,,4268.3,,,,vu trop tard
+2026-12-04 03:15 UTC,primm,IGNORE,Spread: Panthers (-17.5),Buccaneers,0.42,,,4268.0,,,,vu trop tard
