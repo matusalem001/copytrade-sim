@@ -714,6 +714,19 @@
    "parts": 14.2857,
    "montant": 10.0,
    "ouvert_le": "2026-12-04 03:50 UTC"
+  },
+  "primm|58904139318041966453513946735024711541382994199955483437551106424152998620474": {
+   "date": "2026-12-04 03:55 UTC",
+   "trader": "primm",
+   "marche": "Spread: New Mexico (-10.5)",
+   "resultat": "North Dakota State",
+   "prix_trader": 0.54,
+   "retard_min": 0.9,
+   "token": "58904139318041966453513946735024711541382994199955483437551106424152998620474",
+   "prix_simule": 0.55,
+   "parts": 18.1818,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-04 03:55 UTC"
   }
  },
  "fermees": [
