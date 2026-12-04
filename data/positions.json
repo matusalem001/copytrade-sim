@@ -545,6 +545,19 @@
    "parts": 13.1579,
    "montant": 10.0,
    "ouvert_le": "2026-12-04 01:50 UTC"
+  },
+  "BreakTheBank|92906281135155118056214599210267829607363769291726512822420579707638242361432": {
+   "date": "2026-12-04 02:15 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Jazz vs. Trail Blazers",
+   "resultat": "Jazz",
+   "prix_trader": 0.2,
+   "retard_min": 3.0,
+   "token": "92906281135155118056214599210267829607363769291726512822420579707638242361432",
+   "prix_simule": 0.21,
+   "parts": 47.619,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-04 02:15 UTC"
   }
  },
  "fermees": [
