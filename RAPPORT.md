@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-04 04:20 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-04 04:25 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 460 | 708 | 434 | 226 | +193.75 $ | +4.5 % | 26 | +1.2 ¢ | 9 min |
-| primm | 3046 | 1434 | 3015 | 1495 | -192.47 $ | -0.6 % | 31 | +3.1 ¢ | 4 min |
+| BreakTheBank | 460 | 708 | 438 | 230 | +244.19 $ | +5.6 % | 22 | +1.2 ¢ | 9 min |
+| primm | 3046 | 1435 | 3034 | 1506 | -170.55 $ | -0.6 % | 12 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -71.67 $ sur 34770 $ engagés (-0.2 %)**
+**Total réalisé : +0.70 $ sur 35000 $ engagés (+0.0 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,30 +16,30 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-04 04:20 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Rams Team Total: O/U 10.5 | Under | 0.70 | 1.00 | +4.29 $ |
+| primm | Spread: Chiefs (-9.5) | Chiefs | 0.20 | 0.00 | -10.00 $ |
+| primm | Spread: Chiefs (-7.5) | Chiefs | 0.22 | 0.00 | -10.00 $ |
+| primm | Spread: Chiefs (-5.5) | Chiefs | 0.52 | 1.00 | +9.23 $ |
+| primm | Spread: Chiefs (-4.5) | Chiefs | 0.52 | 1.00 | +9.23 $ |
+| primm | Chiefs vs. Rams: O/U 32.5 | Over | 0.76 | 0.00 | -10.00 $ |
+| primm | Spread: Chiefs (-3.5) | Chiefs | 0.58 | 1.00 | +7.24 $ |
+| primm | Spread: Chiefs (-6.5) | Chiefs | 0.49 | 1.00 | +10.41 $ |
+| primm | Spread: Rams (-1.5) | Chiefs | 0.60 | 1.00 | +6.67 $ |
+| primm | Spread: Chiefs (-1.5) | Chiefs | 0.49 | 1.00 | +10.41 $ |
+| primm | Spread: Chiefs (-2.5) | Chiefs | 0.37 | 1.00 | +17.03 $ |
+| primm | Chiefs vs. Rams: O/U 38.5 | Over | 0.46 | 0.00 | -10.00 $ |
+| primm | Rams Team Total: O/U 20.5 | Over | 0.40 | 0.00 | -10.00 $ |
+| primm | Chiefs vs. Rams: O/U 42.5 | Under | 0.76 | 1.00 | +3.16 $ |
+| primm | Chiefs vs. Rams | Chiefs | 0.37 | 1.00 | +17.03 $ |
+| primm | Chiefs vs. Rams: O/U 38.5 | Under | 0.58 | 1.00 | +7.24 $ |
+| primm | Chiefs vs. Rams: O/U 46.5 | Over | 0.40 | 0.00 | -10.00 $ |
+| BreakTheBank | Spread: Chiefs (-3.5) | Chiefs | 0.36 | 1.00 | +17.78 $ |
+| BreakTheBank | Spread: Chiefs (-1.5) | Chiefs | 0.48 | 1.00 | +10.83 $ |
+| BreakTheBank | Spread: Chiefs (-2.5) | Chiefs | 0.45 | 1.00 | +12.22 $ |
+| BreakTheBank | Chiefs vs. Rams | Chiefs | 0.51 | 1.00 | +9.61 $ |
+| primm | Spread: Chiefs (-2.5) | Rams | 0.54 | 0.00 | -10.00 $ |
+| primm | Chiefs vs. Rams | Rams | 0.48 | 0.00 | -10.00 $ |
 | primm | Chiefs vs. Rams: O/U 26.5 | Under | 0.18 | 0.00 | -10.00 $ |
 | BreakTheBank | Spread: Heat (-11.5) | Wizards | 0.57 | 1.00 | +7.54 $ |
-| BreakTheBank | Spread: Heat (-9.5) | Wizards | 0.49 | 1.00 | +10.41 $ |
-| BreakTheBank | Dota 2: Froglings vs Yellow Submarine (BO3) - DreamLeague Group Stage | Froglings | 0.62 | 0.00 | -10.00 $ |
-| BreakTheBank | Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-12-03? | No | 0.38 | 0.00 | -10.00 $ |
-| BreakTheBank | Will Javokhir Sindarov win on 2026-12-03 at FIDE World Chess Championship 2026? | Yes | 0.22 | 0.00 | -10.00 $ |
-| BreakTheBank | Will Gukesh Dommaraju win on 2026-12-03 at FIDE World Chess Championship 2026? | Yes | 0.17 | 0.00 | -10.00 $ |
-| BreakTheBank | Counter-Strike: Aurora Gaming vs NIP (BO3) - PGL Major Singapore Stage 3 | NIP | 0.44 | 1.00 | +12.73 $ |
-| BreakTheBank | Counter-Strike: FURIA vs Natus Vincere (BO3) - PGL Major Singapore Stage 3 | Natus Vincere | 0.46 | 0.00 | -10.00 $ |
-| BreakTheBank | Nuggets vs. 76ers | Nuggets | 0.73 | 0.00 | -10.00 $ |
-| BreakTheBank | Will Newcastle United FC win on 2026-12-02? | No | 0.60 | 0.00 | -10.00 $ |
-| BreakTheBank | Will Manchester United FC win on 2026-12-02? | Yes | 0.34 | 0.00 | -10.00 $ |
-| BreakTheBank | Will Manchester City FC win on 2026-12-02? | No | 0.39 | 0.00 | -10.00 $ |
-| BreakTheBank | Will Anthropic's valuation hit (HIGH) $1.6T by December 31? | Yes | 0.63 | 0.54 | -1.43 $ |
-| BreakTheBank | Will Anthropic's valuation hit (HIGH) $1.6T by December 31? | Yes | 0.53 | 0.55 | +0.38 $ |
-| BreakTheBank | Spread: Trail Blazers (-3.5) | Timberwolves | 0.48 | 1.00 | +10.83 $ |
-| BreakTheBank | Timberwolves vs. Trail Blazers | Timberwolves | 0.40 | 1.00 | +15.00 $ |
-| BreakTheBank | Spread: Warriors (-4.5) | Jazz | 0.51 | 1.00 | +9.61 $ |
-| BreakTheBank | Spread: Warriors (-5.5) | Jazz | 0.55 | 1.00 | +8.18 $ |
-| BreakTheBank | Jazz vs. Warriors | Jazz | 0.37 | 1.00 | +17.03 $ |
-| BreakTheBank | Spread: Warriors (-3.5) | Jazz | 0.48 | 1.00 | +10.83 $ |
-| BreakTheBank | Clippers vs. Suns | Clippers | 0.31 | 1.00 | +22.26 $ |
-| BreakTheBank | Spread: Knicks (-7.5) | Bulls | 0.47 | 1.00 | +11.28 $ |
-| BreakTheBank | Spread: Heat (-3.5) | Hawks | 0.53 | 0.00 | -10.00 $ |
-| BreakTheBank | Hawks vs. Heat | Heat | 0.58 | 1.00 | +7.24 $ |
 
 Journal complet : `data/journal.csv`
