@@ -9186,3 +9186,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-04 05:15 UTC,primm,ACHAT,Spread: Georgia (-5.5),Texas,0.4,0.41,1.0,0.3,24.3902,10.0,,
 2026-12-04 05:20 UTC,BreakTheBank,IGNORE,Spread: Chiefs (-1.5),Chiefs,0.46,,,257.6,,,,vu trop tard
 2026-12-04 05:25 UTC,BreakTheBank,IGNORE,Spread: Chiefs (-1.5),Chiefs,0.46,,,266.0,,,,vu trop tard
+2026-12-04 05:30 UTC,BreakTheBank,IGNORE,Chiefs vs. Rams,Chiefs,0.49,,,274.4,,,,vu trop tard
