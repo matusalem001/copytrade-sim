@@ -9131,3 +9131,6 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-04 02:45 UTC,primm,ACHAT,Rams Team Total: O/U 20.5,Over,0.39,0.4,1.0,1.0,25.0,10.0,,
 2026-12-04 02:50 UTC,primm,ACHAT,Chiefs vs. Rams: O/U 38.5,Over,0.45,0.46,1.0,0.9,21.7391,10.0,,
 2026-12-04 03:01 UTC,primm,ACHAT,Spread: Chiefs (-2.5),Chiefs,0.41,0.37,-4.0,1.1,27.027,10.0,,
+2026-12-04 03:05 UTC,primm,IGNORE,Chiefs vs. Rams: O/U 42.5,Over,0.39,0.31,-8.0,1.7,,,,prix a trop chuté (match sans doute joué)
+2026-12-04 03:05 UTC,primm,IGNORE,Spread: Rams (-4.5),Rams,0.36,0.28,-8.0,1.4,,,,prix a trop chuté (match sans doute joué)
+2026-12-04 03:05 UTC,primm,IGNORE,Spread: Rams (-4.5),Rams,0.35,0.28,-7.0,0.9,,,,prix a trop chuté (match sans doute joué)
