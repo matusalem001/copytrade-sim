@@ -9115,3 +9115,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-04 01:01 UTC,primm,IGNORE,Spread: Panthers (-17.5),Buccaneers,0.384,,,4132.7,,,,vu trop tard
 2026-12-04 01:05 UTC,primm,IGNORE,Panthers vs. Buccaneers: O/U 46.5,Over,0.48,,,4229.3,,,,vu trop tard
 2026-12-04 01:15 UTC,primm,ACHAT,Chiefs vs. Rams: O/U 46.5,Over,0.38,0.4,2.0,0.1,25.0,10.0,,
+2026-12-04 01:25 UTC,primm,IGNORE,Spread: Rams (-1.5),Chiefs,0.51,0.42,-9.0,6.6,,,,prix a trop chuté (match sans doute joué)
