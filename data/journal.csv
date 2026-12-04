@@ -9109,3 +9109,7 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-04 00:45 UTC,primm,ACHAT,Spread: New Mexico (-9.5),North Dakota State,0.5,0.51,1.0,4.7,19.6078,10.0,,
 2026-12-04 00:55 UTC,BreakTheBank,ACHAT,Spread: Chiefs (-3.5),Chiefs,0.36,0.36,0.0,5.7,27.7778,10.0,,
 2026-12-04 00:55 UTC,primm,IGNORE,Panthers vs. Buccaneers: O/U 44.5,Over,0.53,,,4219.3,,,,vu trop tard
+2026-12-04 01:01 UTC,primm,IGNORE,Spread: Panthers (-9.5),Panthers,0.48,,,4181.1,,,,vu trop tard
+2026-12-04 01:01 UTC,primm,IGNORE,Spread: Panthers (-14.5),Panthers,0.45,,,4173.2,,,,vu trop tard
+2026-12-04 01:01 UTC,primm,IGNORE,Panthers vs. Buccaneers: O/U 64.5,Over,0.485,,,4166.5,,,,vu trop tard
+2026-12-04 01:01 UTC,primm,IGNORE,Spread: Panthers (-17.5),Buccaneers,0.384,,,4132.7,,,,vu trop tard
