@@ -9134,3 +9134,6 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-04 03:05 UTC,primm,IGNORE,Chiefs vs. Rams: O/U 42.5,Over,0.39,0.31,-8.0,1.7,,,,prix a trop chuté (match sans doute joué)
 2026-12-04 03:05 UTC,primm,IGNORE,Spread: Rams (-4.5),Rams,0.36,0.28,-8.0,1.4,,,,prix a trop chuté (match sans doute joué)
 2026-12-04 03:05 UTC,primm,IGNORE,Spread: Rams (-4.5),Rams,0.35,0.28,-7.0,0.9,,,,prix a trop chuté (match sans doute joué)
+2026-12-04 03:10 UTC,primm,IGNORE,Spread: Panthers (-10.5),Panthers,0.51,,,4288.8,,,,vu trop tard
+2026-12-04 03:10 UTC,primm,ACHAT,Spread: Chiefs (-1.5),Chiefs,0.45,0.49,4.0,4.5,20.4082,10.0,,
+2026-12-04 03:10 UTC,primm,ACHAT,Spread: Rams (-1.5),Chiefs,0.56,0.6,4.0,4.5,16.6667,10.0,,
