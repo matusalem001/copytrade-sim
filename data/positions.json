@@ -935,6 +935,32 @@
    "parts": 26.3158,
    "montant": 10.0,
    "ouvert_le": "2026-12-04 22:00 UTC"
+  },
+  "BreakTheBank|33730033348360531149727271932187976481831567284387063391178152489444527834450": {
+   "date": "2026-12-04 23:30 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: 76ers (-1.5)",
+   "resultat": "76ers",
+   "prix_trader": 0.48,
+   "retard_min": 4.4,
+   "token": "33730033348360531149727271932187976481831567284387063391178152489444527834450",
+   "prix_simule": 0.49,
+   "parts": 20.4082,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-04 23:30 UTC"
+  },
+  "primm|24144626846591827659088853839890276268158039854653061734957727565917861464554": {
+   "date": "2026-12-04 23:30 UTC",
+   "trader": "primm",
+   "marche": "Louisiana Tech vs. Georgia Southern: O/U 49.5",
+   "resultat": "Under",
+   "prix_trader": 0.46,
+   "retard_min": 2.4,
+   "token": "24144626846591827659088853839890276268158039854653061734957727565917861464554",
+   "prix_simule": 0.47,
+   "parts": 21.2766,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-04 23:30 UTC"
   }
  },
  "fermees": [
