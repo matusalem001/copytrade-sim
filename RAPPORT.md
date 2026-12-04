@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-04 03:20 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-04 03:25 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 458 | 708 | 432 | 224 | +175.80 $ | +4.1 % | 26 | +1.2 ¢ | 9 min |
-| primm | 3037 | 1433 | 3014 | 1495 | -182.47 $ | -0.6 % | 23 | +3.1 ¢ | 4 min |
+| BreakTheBank | 458 | 708 | 434 | 226 | +193.75 $ | +4.5 % | 24 | +1.2 ¢ | 9 min |
+| primm | 3037 | 1434 | 3014 | 1495 | -182.47 $ | -0.6 % | 23 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -79.62 $ sur 34740 $ engagés (-0.2 %)**
+**Total réalisé : -61.67 $ sur 34760 $ engagés (-0.2 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,8 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-04 03:20 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| BreakTheBank | Spread: Heat (-11.5) | Wizards | 0.57 | 1.00 | +7.54 $ |
+| BreakTheBank | Spread: Heat (-9.5) | Wizards | 0.49 | 1.00 | +10.41 $ |
 | BreakTheBank | Dota 2: Froglings vs Yellow Submarine (BO3) - DreamLeague Group Stage | Froglings | 0.62 | 0.00 | -10.00 $ |
 | BreakTheBank | Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-12-03? | No | 0.38 | 0.00 | -10.00 $ |
 | BreakTheBank | Will Javokhir Sindarov win on 2026-12-03 at FIDE World Chess Championship 2026? | Yes | 0.22 | 0.00 | -10.00 $ |
@@ -39,7 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-04 03:20 UTC** 
 | BreakTheBank | Spread: Heat (-3.5) | Hawks | 0.53 | 0.00 | -10.00 $ |
 | BreakTheBank | Hawks vs. Heat | Heat | 0.58 | 1.00 | +7.24 $ |
 | BreakTheBank | Pacers vs. Cavaliers | Pacers | 0.48 | 1.00 | +10.83 $ |
-| BreakTheBank | Spread: Grizzlies (-1.5) | Grizzlies | 0.51 | 0.00 | -10.00 $ |
-| BreakTheBank | Grizzlies vs. 76ers | Grizzlies | 0.53 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
