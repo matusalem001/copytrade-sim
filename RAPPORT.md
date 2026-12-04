@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-04 05:50 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-04 05:55 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 460 | 711 | 438 | 230 | +244.19 $ | +5.6 % | 22 | +1.2 ¢ | 9 min |
+| BreakTheBank | 460 | 711 | 440 | 231 | +244.19 $ | +5.5 % | 20 | +1.2 ¢ | 9 min |
 | primm | 3047 | 1436 | 3038 | 1507 | -185.55 $ | -0.6 % | 9 | +3.1 ¢ | 4 min |
 | juice-fruit | 28 | 2 | 28 | 13 | -72.94 $ | -26.1 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : -14.30 $ sur 35040 $ engagés (-0.0 %)**
+**Total réalisé : -14.30 $ sur 35060 $ engagés (-0.0 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,8 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-04 05:50 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| BreakTheBank | Spread: Trail Blazers (-10.5) | Jazz | 0.50 | 1.00 | +10.00 $ |
+| BreakTheBank | Jazz vs. Trail Blazers | Jazz | 0.21 | 0.00 | -10.00 $ |
 | primm | Chiefs vs. Rams: O/U 32.5 | Under | 0.40 | 1.00 | +15.00 $ |
 | primm | Spread: Rams (-2.5) | Rams | 0.44 | 0.00 | -10.00 $ |
 | primm | Spread: Chiefs (-1.5) | Rams | 0.51 | 0.00 | -10.00 $ |
@@ -39,7 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-04 05:50 UTC** 
 | primm | Chiefs vs. Rams: O/U 46.5 | Over | 0.40 | 0.00 | -10.00 $ |
 | BreakTheBank | Spread: Chiefs (-3.5) | Chiefs | 0.36 | 1.00 | +17.78 $ |
 | BreakTheBank | Spread: Chiefs (-1.5) | Chiefs | 0.48 | 1.00 | +10.83 $ |
-| BreakTheBank | Spread: Chiefs (-2.5) | Chiefs | 0.45 | 1.00 | +12.22 $ |
-| BreakTheBank | Chiefs vs. Rams | Chiefs | 0.51 | 1.00 | +9.61 $ |
 
 Journal complet : `data/journal.csv`
