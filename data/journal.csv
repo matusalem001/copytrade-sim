@@ -9122,3 +9122,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-04 01:45 UTC,primm,ACHAT,Chiefs vs. Rams: O/U 26.5,Under,0.21,0.18,-3.0,4.1,55.5556,10.0,,
 2026-12-04 01:50 UTC,primm,ACHAT,Chiefs vs. Rams: O/U 42.5,Under,0.67,0.76,9.0,3.6,13.1579,10.0,,
 2026-12-04 01:50 UTC,BreakTheBank,REGLEMENT,Dota 2: Froglings vs Yellow Submarine (BO3) - DreamLeague Group Stage,Froglings,,0.62,,,16.129,0.0,-10.0,perdu
+2026-12-04 01:55 UTC,primm,IGNORE,Panthers vs. Buccaneers: O/U 58.5,Over,0.407,,,4247.6,,,,vu trop tard
+2026-12-04 01:55 UTC,primm,IGNORE,Spread: Panthers (-10.5),Panthers,0.51,,,4213.7,,,,vu trop tard
