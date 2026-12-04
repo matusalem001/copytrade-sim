@@ -9142,3 +9142,8 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-04 03:25 UTC,primm,IGNORE,Spread: Panthers (-17.5),Panthers,0.228,,,4303.7,,,,vu trop tard
 2026-12-04 03:25 UTC,BreakTheBank,REGLEMENT,Spread: Heat (-9.5),Wizards,,0.49,,,20.4082,20.41,10.41,gagné
 2026-12-04 03:25 UTC,BreakTheBank,REGLEMENT,Spread: Heat (-11.5),Wizards,,0.57,,,17.5439,17.54,7.54,gagné
+2026-12-04 03:40 UTC,primm,ACHAT,Spread: Chiefs (-6.5),Chiefs,0.31,0.49,18.0,3.4,20.4082,10.0,,
+2026-12-04 03:40 UTC,primm,ACHAT,Spread: Chiefs (-3.5),Chiefs,0.47,0.58,11.0,3.4,17.2414,10.0,,
+2026-12-04 03:40 UTC,primm,ACHAT,Chiefs vs. Rams: O/U 32.5,Over,0.54,0.76,22.0,3.4,13.1579,10.0,,
+2026-12-04 03:40 UTC,primm,ACHAT,Spread: Chiefs (-4.5),Chiefs,0.43,0.52,9.0,3.4,19.2308,10.0,,
+2026-12-04 03:40 UTC,primm,ACHAT,Spread: Chiefs (-5.5),Chiefs,0.34,0.52,18.0,3.4,19.2308,10.0,,
