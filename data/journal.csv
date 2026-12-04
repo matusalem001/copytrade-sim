@@ -9221,3 +9221,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-04 17:20 UTC,primm,ACHAT,Spread: Texans (-4.5),Texans,0.38,0.39,1.0,5.8,25.641,10.0,,
 2026-12-04 17:20 UTC,primm,ACHAT,Spread: Texans (-3.5),Texans,0.4,0.42,2.0,5.8,23.8095,10.0,,
 2026-12-04 17:25 UTC,primm,IGNORE,Spread: Chiefs (-7.5),Chiefs,0.27,,,813.9,,,,vu trop tard
+2026-12-04 17:30 UTC,BreakTheBank,ACHAT,Will Javokhir Sindarov win on 2026-12-04 at FIDE World Chess Championship 2026?,No,0.415,0.45,3.5,2.1,22.2222,10.0,,
+2026-12-04 17:30 UTC,primm,ACHAT,Chargers Team Total: O/U 20.5,Over,0.35,0.38,3.0,0.2,26.3158,10.0,,

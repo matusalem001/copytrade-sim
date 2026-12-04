@@ -714,6 +714,32 @@
    "parts": 23.8095,
    "montant": 10.0,
    "ouvert_le": "2026-12-04 17:20 UTC"
+  },
+  "BreakTheBank|36804020889995434971176915612546882299467428564313368742592552688939793913553": {
+   "date": "2026-12-04 17:30 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Javokhir Sindarov win on 2026-12-04 at FIDE World Chess Championship 2026?",
+   "resultat": "No",
+   "prix_trader": 0.415,
+   "retard_min": 2.1,
+   "token": "36804020889995434971176915612546882299467428564313368742592552688939793913553",
+   "prix_simule": 0.45,
+   "parts": 22.2222,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-04 17:30 UTC"
+  },
+  "primm|41514166230419915857674247650474605251504834302531675102410084713195294566380": {
+   "date": "2026-12-04 17:30 UTC",
+   "trader": "primm",
+   "marche": "Chargers Team Total: O/U 20.5",
+   "resultat": "Over",
+   "prix_trader": 0.35,
+   "retard_min": 0.2,
+   "token": "41514166230419915857674247650474605251504834302531675102410084713195294566380",
+   "prix_simule": 0.38,
+   "parts": 26.3158,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-04 17:30 UTC"
   }
  },
  "fermees": [
