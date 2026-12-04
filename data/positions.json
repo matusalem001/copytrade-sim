@@ -467,6 +467,19 @@
    "parts": 19.6078,
    "montant": 10.0,
    "ouvert_le": "2026-12-04 00:45 UTC"
+  },
+  "BreakTheBank|1374611521992778217123534633367702090266694488327679888276568877638472166428": {
+   "date": "2026-12-04 00:55 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Chiefs (-3.5)",
+   "resultat": "Chiefs",
+   "prix_trader": 0.36,
+   "retard_min": 5.7,
+   "token": "1374611521992778217123534633367702090266694488327679888276568877638472166428",
+   "prix_simule": 0.36,
+   "parts": 27.7778,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-04 00:55 UTC"
   }
  },
  "fermees": [
