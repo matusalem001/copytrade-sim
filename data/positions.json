@@ -727,6 +727,19 @@
    "parts": 11.9048,
    "montant": 10.0,
    "ouvert_le": "2026-12-04 04:05 UTC"
+  },
+  "BreakTheBank|106487768339124011507155158820834250823920569360924683743558112609319841981391": {
+   "date": "2026-12-04 04:15 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Buffalo Bills win the 2027 NFL AFC Championship?",
+   "resultat": "Yes",
+   "prix_trader": 0.34,
+   "retard_min": 5.9,
+   "token": "106487768339124011507155158820834250823920569360924683743558112609319841981391",
+   "prix_simule": 0.35,
+   "parts": 28.5714,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-04 04:15 UTC"
   }
  },
  "fermees": [
