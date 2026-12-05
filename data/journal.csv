@@ -9313,3 +9313,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-05 02:05 UTC,BreakTheBank,IGNORE,Will Javokhir Sindarov win on 2026-12-04 at FIDE World Chess Championship 2026?,No,0.415,,,516.6,,,,vu trop tard
 2026-12-05 02:10 UTC,BreakTheBank,IGNORE,Spread: Chiefs (-2.5),Chiefs,0.43,,,1510.9,,,,vu trop tard
 2026-12-05 02:15 UTC,BreakTheBank,IGNORE,Spread: Chiefs (-1.5),Chiefs,0.46,,,1515.1,,,,vu trop tard
+2026-12-05 02:25 UTC,BreakTheBank,ACHAT,Spurs vs. Mavericks,Spurs,0.74,0.76,2.0,3.0,13.1579,10.0,,
