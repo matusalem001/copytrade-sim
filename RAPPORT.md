@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-05 21:05 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-05 21:10 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 472 | 744 | 450 | 235 | +217.93 $ | +4.8 % | 22 | +1.2 ¢ | 10 min |
-| primm | 3124 | 1497 | 3085 | 1538 | -32.91 $ | -0.1 % | 39 | +3.1 ¢ | 4 min |
+| primm | 3124 | 1497 | 3090 | 1542 | +0.12 $ | +0.0 % | 34 | +3.1 ¢ | 4 min |
 | juice-fruit | 31 | 2 | 31 | 14 | -83.33 $ | -26.9 % | 0 | +0.1 ¢ | 3 min |
 
-**Total réalisé : +101.68 $ sur 35660 $ engagés (+0.3 %)**
+**Total réalisé : +134.71 $ sur 35710 $ engagés (+0.4 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,11 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-05 21:05 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Toledo vs. Buffalo: O/U 35.5 | Under | 0.65 | 1.00 | +5.38 $ |
+| primm | Spread: Toledo (-5.5) | Buffalo | 0.41 | 1.00 | +14.39 $ |
+| primm | Spread: Toledo (-6.5) | Buffalo | 0.43 | 1.00 | +13.26 $ |
+| primm | Spread: Toledo (-7.5) | Buffalo | 0.50 | 1.00 | +10.00 $ |
+| primm | Toledo vs. Buffalo | Buffalo | 0.28 | 0.00 | -10.00 $ |
 | primm | Spread: Miami (FL) (-10.5) | Wake Forest | 0.54 | 1.00 | +8.52 $ |
 | primm | Spread: Miami (FL) (-7.5) | Wake Forest | 0.45 | 1.00 | +12.22 $ |
 | primm | Wake Forest vs. Miami (FL): O/U 73.5 | Under | 0.64 | 1.00 | +5.62 $ |
@@ -36,10 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-05 21:05 UTC** 
 | BreakTheBank | Spurs vs. Mavericks | Spurs | 0.76 | 1.00 | +3.16 $ |
 | BreakTheBank | Spread: Spurs (-8.5) | Spurs | 0.53 | 0.00 | -10.00 $ |
 | primm | North Dakota State vs. New Mexico: O/U 39.5 | Over | 0.48 | 1.00 | +10.83 $ |
-| primm | North Dakota State vs. New Mexico: O/U 35.5 | Over | 0.61 | 1.00 | +6.39 $ |
-| primm | Spread: Texas Tech (-1.5) | Utah | 0.54 | 1.00 | +8.52 $ |
-| primm | Spread: Utah (-1.5) | Utah | 0.46 | 0.00 | -10.00 $ |
-| primm | Spread: Texas Tech (-2.5) | Utah | 0.53 | 1.00 | +8.87 $ |
-| primm | Texas Tech vs. Utah: O/U 63.5 | Over | 0.48 | 1.00 | +10.83 $ |
 
 Journal complet : `data/journal.csv`
