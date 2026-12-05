@@ -9447,3 +9447,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-05 23:30 UTC,primm,IGNORE,Spread: Liberty (-13.5),Jacksonville State,0.58,,,1328.3,,,,vu trop tard
 2026-12-05 23:30 UTC,primm,IGNORE,Spread: Toledo (-7.5),Buffalo,0.49,,,445.1,,,,vu trop tard
 2026-12-05 23:35 UTC,primm,IGNORE,Spread: Toledo (-7.5),Buffalo,0.49,,,445.1,,,,vu trop tard
+2026-12-05 23:40 UTC,primm,IGNORE,Spread: Texas Tech (-1.5),Utah,0.56,,,1338.2,,,,vu trop tard
+2026-12-05 23:40 UTC,primm,IGNORE,Spread: Toledo (-6.5),Buffalo,0.43,,,421.7,,,,vu trop tard
