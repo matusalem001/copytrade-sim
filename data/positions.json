@@ -727,6 +727,19 @@
    "parts": 24.3902,
    "montant": 10.0,
    "ouvert_le": "2026-12-05 14:30 UTC"
+  },
+  "BreakTheBank|38443722976049209235831162219137284163989087605243560523586864598090490831179": {
+   "date": "2026-12-05 14:40 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Coventry City FC win on 2026-12-05?",
+   "resultat": "No",
+   "prix_trader": 0.84,
+   "retard_min": 4.8,
+   "token": "38443722976049209235831162219137284163989087605243560523586864598090490831179",
+   "prix_simule": 0.85,
+   "parts": 11.7647,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-05 14:40 UTC"
   }
  },
  "fermees": [
