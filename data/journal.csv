@@ -9358,3 +9358,8 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-05 05:40 UTC,BreakTheBank,REGLEMENT,Spread: Spurs (-8.5),Spurs,,0.53,,,18.8679,0.0,-10.0,perdu
 2026-12-05 05:40 UTC,BreakTheBank,REGLEMENT,Spurs vs. Mavericks,Spurs,,0.76,,,13.1579,13.16,3.16,gagné
 2026-12-05 06:10 UTC,primm,IGNORE,Spread: Texas Tech (-2.5),Utah,0.58,,,288.3,,,,vu trop tard
+2026-12-05 06:40 UTC,primm,REGLEMENT,Spread: New Mexico (-6.5),North Dakota State,,0.42,,,23.8095,23.81,13.81,gagné
+2026-12-05 06:40 UTC,primm,REGLEMENT,Spread: New Mexico (-4.5),North Dakota State,,0.38,,,26.3158,26.32,16.32,gagné
+2026-12-05 06:40 UTC,primm,REGLEMENT,Spread: New Mexico (-7.5),North Dakota State,,0.46,,,21.7391,21.74,11.74,gagné
+2026-12-05 06:40 UTC,primm,REGLEMENT,Spread: New Mexico (-9.5),North Dakota State,,0.51,,,19.6078,19.61,9.61,gagné
+2026-12-05 06:40 UTC,primm,REGLEMENT,Spread: New Mexico (-10.5),North Dakota State,,0.55,,,18.1818,18.18,8.18,gagné
