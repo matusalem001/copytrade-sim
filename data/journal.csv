@@ -9431,3 +9431,7 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-05 19:20 UTC,BreakTheBank,IGNORE,Will Manchester United FC vs. Coventry City FC end in a draw?,Yes,0.22,,,243.4,,,,vu trop tard
 2026-12-05 19:30 UTC,BreakTheBank,IGNORE,Will Manchester United FC vs. Coventry City FC end in a draw?,Yes,0.22,,,242.4,,,,vu trop tard
 2026-12-05 20:30 UTC,BreakTheBank,REGLEMENT,"UFC Fight Night: Gabriel Santos vs. Luke Riley (Featherweight, Main Card)",Gabriel Santos,,0.48,,,20.8333,0.0,-10.0,perdu
+2026-12-05 20:35 UTC,primm,REGLEMENT,Spread: Miami (FL) (-6.5),Wake Forest,,0.42,,,23.8095,23.81,13.81,gagné
+2026-12-05 20:35 UTC,primm,REGLEMENT,Wake Forest vs. Miami (FL): O/U 73.5,Under,,0.64,,,15.625,15.62,5.62,gagné
+2026-12-05 20:35 UTC,primm,REGLEMENT,Spread: Miami (FL) (-7.5),Wake Forest,,0.45,,,22.2222,22.22,12.22,gagné
+2026-12-05 20:35 UTC,primm,REGLEMENT,Spread: Miami (FL) (-10.5),Wake Forest,,0.54,,,18.5185,18.52,8.52,gagné
