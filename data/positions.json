@@ -714,6 +714,19 @@
    "parts": 11.7647,
    "montant": 10.0,
    "ouvert_le": "2026-12-05 14:40 UTC"
+  },
+  "BreakTheBank|93058002992048368206695258998551209953447411269639179525013215194878176792203": {
+   "date": "2026-12-05 14:55 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Manchester United FC vs. Coventry City FC end in a draw?",
+   "resultat": "Yes",
+   "prix_trader": 0.28,
+   "retard_min": 0.5,
+   "token": "93058002992048368206695258998551209953447411269639179525013215194878176792203",
+   "prix_simule": 0.28,
+   "parts": 35.7143,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-05 14:55 UTC"
   }
  },
  "fermees": [
