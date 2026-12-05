@@ -974,6 +974,19 @@
    "parts": 11.4943,
    "montant": 10.0,
    "ouvert_le": "2026-12-04 23:55 UTC"
+  },
+  "primm|21736388247631926315651887371145253914273924323058287235347852861226223964483": {
+   "date": "2026-12-05 00:01 UTC",
+   "trader": "primm",
+   "marche": "Jacksonville State vs. Liberty: O/U 41.5",
+   "resultat": "Under",
+   "prix_trader": 0.64,
+   "retard_min": 7.7,
+   "token": "21736388247631926315651887371145253914273924323058287235347852861226223964483",
+   "prix_simule": 0.7,
+   "parts": 14.2857,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-05 00:01 UTC"
   }
  },
  "fermees": [
