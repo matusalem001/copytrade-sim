@@ -727,6 +727,32 @@
    "parts": 35.7143,
    "montant": 10.0,
    "ouvert_le": "2026-12-05 14:55 UTC"
+  },
+  "BreakTheBank|51661101138336861811764705087476432016863531571297379098196697382072301753912": {
+   "date": "2026-12-05 15:40 UTC",
+   "trader": "BreakTheBank",
+   "marche": "UFC Fight Night: Mehemmedeli Osmanli vs. Pavel Andrusca (Bantamweight, Prelims)",
+   "resultat": "Pavel Andrusca",
+   "prix_trader": 0.57,
+   "retard_min": 2.7,
+   "token": "51661101138336861811764705087476432016863531571297379098196697382072301753912",
+   "prix_simule": 0.58,
+   "parts": 17.2414,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-05 15:40 UTC"
+  },
+  "primm|91722888298695996561845946637070305234733926871779619063650165761474332126385": {
+   "date": "2026-12-05 15:40 UTC",
+   "trader": "primm",
+   "marche": "Indiana vs. UCLA: O/U 37.5",
+   "resultat": "Over",
+   "prix_trader": 0.57,
+   "retard_min": 4.5,
+   "token": "91722888298695996561845946637070305234733926871779619063650165761474332126385",
+   "prix_simule": 0.58,
+   "parts": 17.2414,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-05 15:40 UTC"
   }
  },
  "fermees": [
