@@ -9395,3 +9395,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-05 16:15 UTC,primm,IGNORE,Spread: Texas Tech (-1.5),Utah,0.56,,,893.2,,,,vu trop tard
 2026-12-05 16:15 UTC,primm,IGNORE,Spread: Texas Tech (-2.5),Utah,0.58,,,893.2,,,,vu trop tard
 2026-12-05 16:20 UTC,primm,IGNORE,Spread: Texas Tech (-2.5),Utah,0.58,,,898.3,,,,vu trop tard
+2026-12-05 16:35 UTC,BreakTheBank,REGLEMENT,"UFC Fight Night: Mehemmedeli Osmanli vs. Pavel Andrusca (Bantamweight, Prelims)",Pavel Andrusca,,0.58,,,17.2414,17.24,7.24,gagné
