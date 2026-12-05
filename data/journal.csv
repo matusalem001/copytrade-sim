@@ -9444,3 +9444,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-05 23:25 UTC,primm,IGNORE,Spread: Toledo (-7.5),Buffalo,0.48,,,383.8,,,,vu trop tard
 2026-12-05 23:25 UTC,primm,IGNORE,Spread: Toledo (-7.5),Buffalo,0.48,,,378.4,,,,vu trop tard
 2026-12-05 23:25 UTC,primm,ACHAT,Chargers vs. Buccaneers: O/U 40.5,Over,0.54,0.55,1.0,4.6,18.1818,10.0,,
+2026-12-05 23:30 UTC,primm,IGNORE,Spread: Liberty (-13.5),Jacksonville State,0.58,,,1328.3,,,,vu trop tard
+2026-12-05 23:30 UTC,primm,IGNORE,Spread: Toledo (-7.5),Buffalo,0.49,,,445.1,,,,vu trop tard
