@@ -9380,3 +9380,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-05 14:10 UTC,BreakTheBank,ACHAT,Will Manchester United FC vs. Coventry City FC end in a draw?,No,0.76,0.77,1.0,1.2,12.987,10.0,,
 2026-12-05 14:25 UTC,BreakTheBank,IGNORE,Spread: Spurs (-8.5),Spurs,0.52,,,717.4,,,,vu trop tard
 2026-12-05 14:25 UTC,BreakTheBank,IGNORE,Spurs vs. Mavericks,Spurs,0.74,,,715.6,,,,vu trop tard
+2026-12-05 14:30 UTC,BreakTheBank,ACHAT,Will Manchester United FC win on 2026-12-05?,No,0.4,0.41,1.0,2.7,24.3902,10.0,,
