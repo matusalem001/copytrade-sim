@@ -9373,3 +9373,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-05 11:55 UTC,primm,IGNORE,Spread: Georgia Southern (-1.5),Louisiana Tech,0.34,,,639.8,,,,vu trop tard
 2026-12-05 12:50 UTC,primm,IGNORE,Spread: Texas Tech (-2.5),Utah,0.58,,,688.3,,,,vu trop tard
 2026-12-05 12:50 UTC,juice-fruit,REGLEMENT,Counter-Strike: Natus Vincere vs BB Team (BO3) - PGL Major Singapore Stage 3,BB Team,,0.17,,,58.8235,0.0,-10.0,perdu
+2026-12-05 13:35 UTC,primm,IGNORE,Spread: Utah (-2.5),Utah,0.48,,,733.1,,,,vu trop tard
