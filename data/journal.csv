@@ -9410,3 +9410,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-05 18:20 UTC,primm,ACHAT,Toledo vs. Buffalo: O/U 35.5,Under,0.46,0.65,19.0,5.9,15.3846,10.0,,
 2026-12-05 18:25 UTC,primm,IGNORE,Texas Tech vs. Utah,Utah,0.53,,,1023.1,,,,vu trop tard
 2026-12-05 18:25 UTC,primm,IGNORE,Spread: Texas Tech (-1.5),Utah,0.56,,,1023.1,,,,vu trop tard
+2026-12-05 18:35 UTC,primm,IGNORE,Spread: Utah (-1.5),Utah,0.5,,,1033.2,,,,vu trop tard
