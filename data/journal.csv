@@ -9394,3 +9394,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-05 16:10 UTC,primm,ACHAT,Indiana vs. UCLA: O/U 39.5,Over,0.51,0.53,2.0,3.1,18.8679,10.0,,
 2026-12-05 16:15 UTC,primm,IGNORE,Spread: Texas Tech (-1.5),Utah,0.56,,,893.2,,,,vu trop tard
 2026-12-05 16:15 UTC,primm,IGNORE,Spread: Texas Tech (-2.5),Utah,0.58,,,893.2,,,,vu trop tard
+2026-12-05 16:20 UTC,primm,IGNORE,Spread: Texas Tech (-2.5),Utah,0.58,,,898.3,,,,vu trop tard
