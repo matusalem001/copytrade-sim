@@ -9399,3 +9399,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-05 16:40 UTC,primm,ACHAT,Spread: Toledo (-6.5),Buffalo,0.43,0.43,0.0,1.8,23.2558,10.0,,
 2026-12-05 16:45 UTC,BreakTheBank,ACHAT,"UFC Fight Night: Gabriel Santos vs. Luke Riley (Featherweight, Main Card)",Gabriel Santos,0.47,0.48,1.0,5.0,20.8333,10.0,,
 2026-12-05 17:00 UTC,primm,ACHAT,Spread: Toledo (-5.5),Buffalo,0.41,0.41,0.0,2.0,24.3902,10.0,,
+2026-12-05 17:05 UTC,primm,IGNORE,Spread: Texas Tech (-1.5),Utah,0.56,,,943.1,,,,vu trop tard
