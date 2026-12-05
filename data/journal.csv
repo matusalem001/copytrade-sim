@@ -9441,3 +9441,6 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-05 21:10 UTC,primm,REGLEMENT,Spread: Toledo (-5.5),Buffalo,,0.41,,,24.3902,24.39,14.39,gagné
 2026-12-05 21:10 UTC,primm,REGLEMENT,Toledo vs. Buffalo: O/U 35.5,Under,,0.65,,,15.3846,15.38,5.38,gagné
 2026-12-05 21:15 UTC,BreakTheBank,REGLEMENT,"UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",Yaroslav Amosov,,0.44,,,22.7273,0.0,-10.0,perdu
+2026-12-05 23:25 UTC,primm,IGNORE,Spread: Toledo (-7.5),Buffalo,0.48,,,383.8,,,,vu trop tard
+2026-12-05 23:25 UTC,primm,IGNORE,Spread: Toledo (-7.5),Buffalo,0.48,,,378.4,,,,vu trop tard
+2026-12-05 23:25 UTC,primm,ACHAT,Chargers vs. Buccaneers: O/U 40.5,Over,0.54,0.55,1.0,4.6,18.1818,10.0,,
