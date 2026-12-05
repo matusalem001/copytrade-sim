@@ -741,19 +741,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-12-05 16:40 UTC"
   },
-  "BreakTheBank|84693267925103262908598693026389629341625453290844799432665845875464021596281": {
-   "date": "2026-12-05 16:45 UTC",
-   "trader": "BreakTheBank",
-   "marche": "UFC Fight Night: Gabriel Santos vs. Luke Riley (Featherweight, Main Card)",
-   "resultat": "Gabriel Santos",
-   "prix_trader": 0.47,
-   "retard_min": 5.0,
-   "token": "84693267925103262908598693026389629341625453290844799432665845875464021596281",
-   "prix_simule": 0.48,
-   "parts": 20.8333,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-05 16:45 UTC"
-  },
   "primm|77427300388095915218302237288252521795925448831122478538757423051816689349126": {
    "date": "2026-12-05 17:00 UTC",
    "trader": "primm",
@@ -61395,6 +61382,23 @@
    "sortie": 0.0,
    "pnl": -10.0,
    "ferme_le": "2026-12-05 18:56 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-12-05 16:45 UTC",
+   "trader": "BreakTheBank",
+   "marche": "UFC Fight Night: Gabriel Santos vs. Luke Riley (Featherweight, Main Card)",
+   "resultat": "Gabriel Santos",
+   "prix_trader": 0.47,
+   "retard_min": 5.0,
+   "token": "84693267925103262908598693026389629341625453290844799432665845875464021596281",
+   "prix_simule": 0.48,
+   "parts": 20.8333,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-05 16:45 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-12-05 20:30 UTC",
    "type": "perdu"
   }
  ]

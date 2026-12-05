@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-05 20:25 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-05 20:30 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 472 | 744 | 449 | 235 | +227.93 $ | +5.1 % | 23 | +1.2 ¢ | 10 min |
+| BreakTheBank | 472 | 744 | 450 | 235 | +217.93 $ | +4.8 % | 22 | +1.2 ¢ | 10 min |
 | primm | 3124 | 1497 | 3081 | 1534 | -73.08 $ | -0.2 % | 43 | +3.1 ¢ | 4 min |
 | juice-fruit | 31 | 2 | 31 | 14 | -83.33 $ | -26.9 % | 0 | +0.1 ¢ | 3 min |
 
-**Total réalisé : +71.51 $ sur 35610 $ engagés (+0.2 %)**
+**Total réalisé : +61.51 $ sur 35620 $ engagés (+0.2 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-05 20:25 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| BreakTheBank | UFC Fight Night: Gabriel Santos vs. Luke Riley (Featherweight, Main Card) | Gabriel Santos | 0.48 | 0.00 | -10.00 $ |
 | BreakTheBank | Will Manchester United FC vs. Coventry City FC end in a draw? | Yes | 0.28 | 0.00 | -10.00 $ |
 | BreakTheBank | Will Coventry City FC win on 2026-12-05? | No | 0.85 | 1.00 | +1.76 $ |
 | BreakTheBank | Will Manchester United FC win on 2026-12-05? | No | 0.41 | 0.00 | -10.00 $ |
@@ -40,6 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-05 20:25 UTC** 
 | primm | Texas Tech vs. Utah | Utah | 0.53 | 1.00 | +8.87 $ |
 | primm | Spread: Utah (-2.5) | Utah | 0.48 | 0.00 | -10.00 $ |
 | primm | Spread: Boise State (-16.5) | San Diego State | 0.48 | 1.00 | +10.83 $ |
-| primm | Spread: Boise State (-13.5) | San Diego State | 0.42 | 1.00 | +13.81 $ |
 
 Journal complet : `data/journal.csv`
