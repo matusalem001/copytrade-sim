@@ -1221,6 +1221,19 @@
    "parts": 18.8679,
    "montant": 10.0,
    "ouvert_le": "2026-12-05 01:20 UTC"
+  },
+  "primm|42543224927495111789488438320290676865572241047190779455315056889344101862079": {
+   "date": "2026-12-05 01:25 UTC",
+   "trader": "primm",
+   "marche": "Spread: Liberty (-7.5)",
+   "resultat": "Jacksonville State",
+   "prix_trader": 0.44,
+   "retard_min": 5.6,
+   "token": "42543224927495111789488438320290676865572241047190779455315056889344101862079",
+   "prix_simule": 0.43,
+   "parts": 23.2558,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-05 01:25 UTC"
   }
  },
  "fermees": [
