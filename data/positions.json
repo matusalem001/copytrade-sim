@@ -1000,6 +1000,32 @@
    "parts": 21.7391,
    "montant": 10.0,
    "ouvert_le": "2026-12-05 00:05 UTC"
+  },
+  "primm|50551045818172624556353077792527144958988013450657227163263204955874349849955": {
+   "date": "2026-12-05 00:25 UTC",
+   "trader": "primm",
+   "marche": "Louisiana Tech vs. Georgia Southern",
+   "resultat": "Georgia Southern",
+   "prix_trader": 0.67,
+   "retard_min": 8.0,
+   "token": "50551045818172624556353077792527144958988013450657227163263204955874349849955",
+   "prix_simule": 0.63,
+   "parts": 15.873,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-05 00:25 UTC"
+  },
+  "primm|25689328788794887413714436446519777790991755726201579071902525963614296577295": {
+   "date": "2026-12-05 00:25 UTC",
+   "trader": "primm",
+   "marche": "Louisiana Tech vs. Georgia Southern: O/U 57.5",
+   "resultat": "Under",
+   "prix_trader": 0.49,
+   "retard_min": 5.4,
+   "token": "25689328788794887413714436446519777790991755726201579071902525963614296577295",
+   "prix_simule": 0.46,
+   "parts": 21.7391,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-05 00:25 UTC"
   }
  },
  "fermees": [
