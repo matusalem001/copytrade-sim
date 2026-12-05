@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-05 02:50 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-05 02:55 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 465 | 724 | 441 | 232 | +256.41 $ | +5.8 % | 24 | +1.2 ¢ | 10 min |
+| BreakTheBank | 465 | 724 | 442 | 232 | +246.41 $ | +5.6 % | 23 | +1.2 ¢ | 10 min |
 | primm | 3113 | 1476 | 3045 | 1512 | -141.72 $ | -0.5 % | 68 | +3.1 ¢ | 4 min |
 | juice-fruit | 29 | 2 | 29 | 14 | -63.33 $ | -21.8 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : +51.36 $ sur 35150 $ engagés (+0.1 %)**
+**Total réalisé : +41.36 $ sur 35160 $ engagés (+0.1 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-05 02:50 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| BreakTheBank | Spread: 76ers (-1.5) | 76ers | 0.49 | 0.00 | -10.00 $ |
 | primm | Spread: Liberty (-7.5) | Jacksonville State | 0.43 | 1.00 | +13.26 $ |
 | primm | Jacksonville State vs. Liberty: O/U 35.5 | Under | 0.44 | 0.00 | -10.00 $ |
 | primm | Spread: Liberty (-13.5) | Jacksonville State | 0.33 | 1.00 | +20.30 $ |
@@ -40,6 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-05 02:50 UTC** 
 | primm | Spread: Chiefs (-3.5) | Chiefs | 0.58 | 1.00 | +7.24 $ |
 | primm | Spread: Chiefs (-6.5) | Chiefs | 0.49 | 1.00 | +10.41 $ |
 | primm | Spread: Rams (-1.5) | Chiefs | 0.60 | 1.00 | +6.67 $ |
-| primm | Spread: Chiefs (-1.5) | Chiefs | 0.49 | 1.00 | +10.41 $ |
 
 Journal complet : `data/journal.csv`
