@@ -689,19 +689,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-12-05 00:05 UTC"
   },
-  "juice-fruit|38954299212192017582404223136179082009365783603063182529321403235849659919558": {
-   "date": "2026-12-05 11:00 UTC",
-   "trader": "juice-fruit",
-   "marche": "Will Chelsea FC win on 2026-12-05?",
-   "resultat": "No",
-   "prix_trader": 0.72,
-   "retard_min": 2.1,
-   "token": "38954299212192017582404223136179082009365783603063182529321403235849659919558",
-   "prix_simule": 0.73,
-   "parts": 13.6986,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-05 11:00 UTC"
-  },
   "BreakTheBank|69777063333712130236415236588208394764482296412270839173508793672875572192037": {
    "date": "2026-12-05 14:10 UTC",
    "trader": "BreakTheBank",
@@ -61176,6 +61163,23 @@
    "sortie": 0.0,
    "pnl": -10.0,
    "ferme_le": "2026-12-05 12:50 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-12-05 11:00 UTC",
+   "trader": "juice-fruit",
+   "marche": "Will Chelsea FC win on 2026-12-05?",
+   "resultat": "No",
+   "prix_trader": 0.72,
+   "retard_min": 2.1,
+   "token": "38954299212192017582404223136179082009365783603063182529321403235849659919558",
+   "prix_simule": 0.73,
+   "parts": 13.6986,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-05 11:00 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-12-05 14:45 UTC",
    "type": "perdu"
   }
  ]

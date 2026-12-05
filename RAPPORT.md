@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-05 14:40 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-05 14:45 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 468 | 728 | 444 | 233 | +239.57 $ | +5.4 % | 24 | +1.2 ¢ | 10 min |
 | primm | 3113 | 1487 | 3081 | 1534 | -73.08 $ | -0.2 % | 32 | +3.1 ¢ | 4 min |
-| juice-fruit | 31 | 2 | 30 | 14 | -73.33 $ | -24.4 % | 1 | +0.1 ¢ | 3 min |
+| juice-fruit | 31 | 2 | 31 | 14 | -83.33 $ | -26.9 % | 0 | +0.1 ¢ | 3 min |
 
-**Total réalisé : +93.15 $ sur 35550 $ engagés (+0.3 %)**
+**Total réalisé : +83.15 $ sur 35560 $ engagés (+0.2 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-05 14:40 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| juice-fruit | Will Chelsea FC win on 2026-12-05? | No | 0.73 | 0.00 | -10.00 $ |
 | juice-fruit | Counter-Strike: Natus Vincere vs BB Team (BO3) - PGL Major Singapore Stage 3 | BB Team | 0.17 | 0.00 | -10.00 $ |
 | primm | Spread: New Mexico (-10.5) | North Dakota State | 0.55 | 1.00 | +8.18 $ |
 | primm | Spread: New Mexico (-9.5) | North Dakota State | 0.51 | 1.00 | +9.61 $ |
@@ -40,6 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-05 14:40 UTC** 
 | primm | Texas Tech vs. Utah: O/U 59.5 | Over | 0.55 | 1.00 | +8.18 $ |
 | primm | Spread: Georgia Southern (-5.5) | Louisiana Tech | 0.53 | 0.00 | -10.00 $ |
 | primm | Spread: Georgia Southern (-1.5) | Louisiana Tech | 0.32 | 0.00 | -10.00 $ |
-| primm | Spread: Georgia Southern (-4.5) | Louisiana Tech | 0.48 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
