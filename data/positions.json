@@ -689,19 +689,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-12-05 00:05 UTC"
   },
-  "juice-fruit|566778532461252152408146914911293131661972826970661629509948607702354624513": {
-   "date": "2026-12-05 09:30 UTC",
-   "trader": "juice-fruit",
-   "marche": "Counter-Strike: Natus Vincere vs BB Team (BO3) - PGL Major Singapore Stage 3",
-   "resultat": "BB Team",
-   "prix_trader": 0.16,
-   "retard_min": 1.1,
-   "token": "566778532461252152408146914911293131661972826970661629509948607702354624513",
-   "prix_simule": 0.17,
-   "parts": 58.8235,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-05 09:30 UTC"
-  },
   "juice-fruit|38954299212192017582404223136179082009365783603063182529321403235849659919558": {
    "date": "2026-12-05 11:00 UTC",
    "trader": "juice-fruit",
@@ -61134,6 +61121,23 @@
    "pnl": 8.1818,
    "ferme_le": "2026-12-05 06:40 UTC",
    "type": "gagné"
+  },
+  {
+   "date": "2026-12-05 09:30 UTC",
+   "trader": "juice-fruit",
+   "marche": "Counter-Strike: Natus Vincere vs BB Team (BO3) - PGL Major Singapore Stage 3",
+   "resultat": "BB Team",
+   "prix_trader": 0.16,
+   "retard_min": 1.1,
+   "token": "566778532461252152408146914911293131661972826970661629509948607702354624513",
+   "prix_simule": 0.17,
+   "parts": 58.8235,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-05 09:30 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-12-05 12:50 UTC",
+   "type": "perdu"
   }
  ]
 }
