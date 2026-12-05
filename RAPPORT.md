@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-05 02:35 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-05 02:40 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 465 | 724 | 441 | 232 | +256.41 $ | +5.8 % | 24 | +1.2 ¢ | 10 min |
-| primm | 3113 | 1476 | 3038 | 1507 | -185.55 $ | -0.6 % | 75 | +3.1 ¢ | 4 min |
+| primm | 3113 | 1476 | 3045 | 1512 | -141.72 $ | -0.5 % | 68 | +3.1 ¢ | 4 min |
 | juice-fruit | 29 | 2 | 29 | 14 | -63.33 $ | -21.8 % | 0 | +0.1 ¢ | 4 min |
 
-**Total réalisé : +7.53 $ sur 35080 $ engagés (+0.0 %)**
+**Total réalisé : +51.36 $ sur 35150 $ engagés (+0.1 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,13 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-05 02:35 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Spread: Liberty (-7.5) | Jacksonville State | 0.43 | 1.00 | +13.26 $ |
+| primm | Jacksonville State vs. Liberty: O/U 35.5 | Under | 0.44 | 0.00 | -10.00 $ |
+| primm | Spread: Liberty (-13.5) | Jacksonville State | 0.33 | 1.00 | +20.30 $ |
+| primm | Spread: Liberty (-14.5) | Jacksonville State | 0.43 | 1.00 | +13.26 $ |
+| primm | Spread: Liberty (-10.5) | Jacksonville State | 0.44 | 1.00 | +12.73 $ |
+| primm | Jacksonville State vs. Liberty: O/U 41.5 | Under | 0.70 | 1.00 | +4.29 $ |
+| primm | Jacksonville State vs. Liberty | Liberty | 0.87 | 0.00 | -10.00 $ |
 | BreakTheBank | Will Javokhir Sindarov win on 2026-12-04 at FIDE World Chess Championship 2026? | No | 0.45 | 1.00 | +12.22 $ |
 | juice-fruit | Will AS Roma win on 2026-12-04? | No | 0.51 | 1.00 | +9.61 $ |
 | BreakTheBank | Spread: Trail Blazers (-10.5) | Jazz | 0.50 | 1.00 | +10.00 $ |
@@ -34,12 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-05 02:35 UTC** 
 | primm | Spread: Chiefs (-6.5) | Chiefs | 0.49 | 1.00 | +10.41 $ |
 | primm | Spread: Rams (-1.5) | Chiefs | 0.60 | 1.00 | +6.67 $ |
 | primm | Spread: Chiefs (-1.5) | Chiefs | 0.49 | 1.00 | +10.41 $ |
-| primm | Spread: Chiefs (-2.5) | Chiefs | 0.37 | 1.00 | +17.03 $ |
-| primm | Chiefs vs. Rams: O/U 38.5 | Over | 0.46 | 0.00 | -10.00 $ |
-| primm | Rams Team Total: O/U 20.5 | Over | 0.40 | 0.00 | -10.00 $ |
-| primm | Chiefs vs. Rams: O/U 42.5 | Under | 0.76 | 1.00 | +3.16 $ |
-| primm | Chiefs vs. Rams | Chiefs | 0.37 | 1.00 | +17.03 $ |
-| primm | Chiefs vs. Rams: O/U 38.5 | Under | 0.58 | 1.00 | +7.24 $ |
-| primm | Chiefs vs. Rams: O/U 46.5 | Over | 0.40 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`

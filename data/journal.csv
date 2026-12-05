@@ -9316,3 +9316,10 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-05 02:25 UTC,BreakTheBank,ACHAT,Spurs vs. Mavericks,Spurs,0.74,0.76,2.0,3.0,13.1579,10.0,,
 2026-12-05 02:30 UTC,BreakTheBank,IGNORE,Jazz vs. Trail Blazers,Jazz,0.2,,,1414.5,,,,vu trop tard
 2026-12-05 02:35 UTC,BreakTheBank,IGNORE,Spread: Trail Blazers (-10.5),Jazz,0.49,,,1417.0,,,,vu trop tard
+2026-12-05 02:40 UTC,primm,REGLEMENT,Jacksonville State vs. Liberty,Liberty,,0.87,,,11.4943,0.0,-10.0,perdu
+2026-12-05 02:40 UTC,primm,REGLEMENT,Jacksonville State vs. Liberty: O/U 41.5,Under,,0.7,,,14.2857,14.29,4.29,gagné
+2026-12-05 02:40 UTC,primm,REGLEMENT,Spread: Liberty (-10.5),Jacksonville State,,0.44,,,22.7273,22.73,12.73,gagné
+2026-12-05 02:40 UTC,primm,REGLEMENT,Spread: Liberty (-14.5),Jacksonville State,,0.43,,,23.2558,23.26,13.26,gagné
+2026-12-05 02:40 UTC,primm,REGLEMENT,Spread: Liberty (-13.5),Jacksonville State,,0.33,,,30.303,30.3,20.3,gagné
+2026-12-05 02:40 UTC,primm,REGLEMENT,Jacksonville State vs. Liberty: O/U 35.5,Under,,0.44,,,22.7273,0.0,-10.0,perdu
+2026-12-05 02:40 UTC,primm,REGLEMENT,Spread: Liberty (-7.5),Jacksonville State,,0.43,,,23.2558,23.26,13.26,gagné
