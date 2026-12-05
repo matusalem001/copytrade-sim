@@ -9355,3 +9355,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-05 05:20 UTC,primm,REGLEMENT,Spread: Texas Tech (-1.5),Utah,,0.54,,,18.5185,18.52,8.52,gagné
 2026-12-05 05:35 UTC,primm,REGLEMENT,North Dakota State vs. New Mexico: O/U 35.5,Over,,0.61,,,16.3934,16.39,6.39,gagné
 2026-12-05 05:35 UTC,primm,REGLEMENT,North Dakota State vs. New Mexico: O/U 39.5,Over,,0.48,,,20.8333,20.83,10.83,gagné
+2026-12-05 05:40 UTC,BreakTheBank,REGLEMENT,Spread: Spurs (-8.5),Spurs,,0.53,,,18.8679,0.0,-10.0,perdu
+2026-12-05 05:40 UTC,BreakTheBank,REGLEMENT,Spurs vs. Mavericks,Spurs,,0.76,,,13.1579,13.16,3.16,gagné

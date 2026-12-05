@@ -753,32 +753,6 @@
    "parts": 21.7391,
    "montant": 10.0,
    "ouvert_le": "2026-12-05 00:05 UTC"
-  },
-  "BreakTheBank|56176201668360292525268719455559816911262181041552860832945410908524576768157": {
-   "date": "2026-12-05 01:20 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Spread: Spurs (-8.5)",
-   "resultat": "Spurs",
-   "prix_trader": 0.52,
-   "retard_min": 1.5,
-   "token": "56176201668360292525268719455559816911262181041552860832945410908524576768157",
-   "prix_simule": 0.53,
-   "parts": 18.8679,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-05 01:20 UTC"
-  },
-  "BreakTheBank|55798759804166358404699052607431904626880766676245544548316889878912386909033": {
-   "date": "2026-12-05 02:25 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Spurs vs. Mavericks",
-   "resultat": "Spurs",
-   "prix_trader": 0.74,
-   "retard_min": 3.0,
-   "token": "55798759804166358404699052607431904626880766676245544548316889878912386909033",
-   "prix_simule": 0.76,
-   "parts": 13.1579,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-05 02:25 UTC"
   }
  },
  "fermees": [
@@ -61079,6 +61053,40 @@
    "sortie": 1.0,
    "pnl": 10.8333,
    "ferme_le": "2026-12-05 05:35 UTC",
+   "type": "gagné"
+  },
+  {
+   "date": "2026-12-05 01:20 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Spurs (-8.5)",
+   "resultat": "Spurs",
+   "prix_trader": 0.52,
+   "retard_min": 1.5,
+   "token": "56176201668360292525268719455559816911262181041552860832945410908524576768157",
+   "prix_simule": 0.53,
+   "parts": 18.8679,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-05 01:20 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-12-05 05:40 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-12-05 02:25 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spurs vs. Mavericks",
+   "resultat": "Spurs",
+   "prix_trader": 0.74,
+   "retard_min": 3.0,
+   "token": "55798759804166358404699052607431904626880766676245544548316889878912386909033",
+   "prix_simule": 0.76,
+   "parts": 13.1579,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-05 02:25 UTC",
+   "sortie": 1.0,
+   "pnl": 3.1579,
+   "ferme_le": "2026-12-05 05:40 UTC",
    "type": "gagné"
   }
  ]
