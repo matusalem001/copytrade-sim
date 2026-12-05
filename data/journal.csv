@@ -9401,3 +9401,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-05 17:00 UTC,primm,ACHAT,Spread: Toledo (-5.5),Buffalo,0.41,0.41,0.0,2.0,24.3902,10.0,,
 2026-12-05 17:05 UTC,primm,IGNORE,Spread: Texas Tech (-1.5),Utah,0.56,,,943.1,,,,vu trop tard
 2026-12-05 17:10 UTC,primm,ACHAT,Spread: Georgia (-9.5),Texas,0.52,0.53,1.0,4.1,18.8679,10.0,,
+2026-12-05 17:15 UTC,primm,IGNORE,Texas Tech vs. Utah,Utah,0.53,,,953.3,,,,vu trop tard
