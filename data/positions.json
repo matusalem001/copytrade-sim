@@ -714,19 +714,6 @@
    "parts": 18.8679,
    "montant": 10.0,
    "ouvert_le": "2026-12-05 17:10 UTC"
-  },
-  "BreakTheBank|66079584738935297569909011670531019224139616540580783212393371144295927714527": {
-   "date": "2026-12-05 18:05 UTC",
-   "trader": "BreakTheBank",
-   "marche": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
-   "resultat": "Yaroslav Amosov",
-   "prix_trader": 0.43,
-   "retard_min": 1.3,
-   "token": "66079584738935297569909011670531019224139616540580783212393371144295927714527",
-   "prix_simule": 0.44,
-   "parts": 22.7273,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-05 18:05 UTC"
   }
  },
  "fermees": [
@@ -61436,6 +61423,23 @@
    "pnl": 5.3846,
    "ferme_le": "2026-12-05 21:10 UTC",
    "type": "gagné"
+  },
+  {
+   "date": "2026-12-05 18:05 UTC",
+   "trader": "BreakTheBank",
+   "marche": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
+   "resultat": "Yaroslav Amosov",
+   "prix_trader": 0.43,
+   "retard_min": 1.3,
+   "token": "66079584738935297569909011670531019224139616540580783212393371144295927714527",
+   "prix_simule": 0.44,
+   "parts": 22.7273,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-05 18:05 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-12-05 21:15 UTC",
+   "type": "perdu"
   }
  ]
 }
