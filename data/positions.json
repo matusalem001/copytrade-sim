@@ -689,32 +689,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-12-05 00:05 UTC"
   },
-  "BreakTheBank|32353220969895252414056221577454908409193311602306461198475252256727599945814": {
-   "date": "2026-12-05 14:30 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Will Manchester United FC win on 2026-12-05?",
-   "resultat": "No",
-   "prix_trader": 0.4,
-   "retard_min": 2.7,
-   "token": "32353220969895252414056221577454908409193311602306461198475252256727599945814",
-   "prix_simule": 0.41,
-   "parts": 24.3902,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-05 14:30 UTC"
-  },
-  "BreakTheBank|38443722976049209235831162219137284163989087605243560523586864598090490831179": {
-   "date": "2026-12-05 14:40 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Will Coventry City FC win on 2026-12-05?",
-   "resultat": "No",
-   "prix_trader": 0.84,
-   "retard_min": 4.8,
-   "token": "38443722976049209235831162219137284163989087605243560523586864598090490831179",
-   "prix_simule": 0.85,
-   "parts": 11.7647,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-05 14:40 UTC"
-  },
   "BreakTheBank|93058002992048368206695258998551209953447411269639179525013215194878176792203": {
    "date": "2026-12-05 14:55 UTC",
    "trader": "BreakTheBank",
@@ -61383,6 +61357,40 @@
    "sortie": 1.0,
    "pnl": 7.2414,
    "ferme_le": "2026-12-05 16:35 UTC",
+   "type": "gagné"
+  },
+  {
+   "date": "2026-12-05 14:30 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Manchester United FC win on 2026-12-05?",
+   "resultat": "No",
+   "prix_trader": 0.4,
+   "retard_min": 2.7,
+   "token": "32353220969895252414056221577454908409193311602306461198475252256727599945814",
+   "prix_simule": 0.41,
+   "parts": 24.3902,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-05 14:30 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-12-05 18:51 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-12-05 14:40 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Coventry City FC win on 2026-12-05?",
+   "resultat": "No",
+   "prix_trader": 0.84,
+   "retard_min": 4.8,
+   "token": "38443722976049209235831162219137284163989087605243560523586864598090490831179",
+   "prix_simule": 0.85,
+   "parts": 11.7647,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-05 14:40 UTC",
+   "sortie": 1.0,
+   "pnl": 1.7647,
+   "ferme_le": "2026-12-05 18:51 UTC",
    "type": "gagné"
   }
  ]

@@ -9411,3 +9411,9 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-05 18:25 UTC,primm,IGNORE,Texas Tech vs. Utah,Utah,0.53,,,1023.1,,,,vu trop tard
 2026-12-05 18:25 UTC,primm,IGNORE,Spread: Texas Tech (-1.5),Utah,0.56,,,1023.1,,,,vu trop tard
 2026-12-05 18:35 UTC,primm,IGNORE,Spread: Utah (-1.5),Utah,0.5,,,1033.2,,,,vu trop tard
+2026-12-05 18:50 UTC,BreakTheBank,IGNORE,Will Manchester United FC vs. Coventry City FC end in a draw?,Yes,0.22,,,216.5,,,,carnet indisponible
+2026-12-05 18:50 UTC,BreakTheBank,IGNORE,Will Manchester United FC vs. Coventry City FC end in a draw?,Yes,0.22,,,216.6,,,,carnet indisponible
+2026-12-05 18:50 UTC,BreakTheBank,IGNORE,Will Manchester United FC vs. Coventry City FC end in a draw?,Yes,0.22,,,214.0,,,,carnet indisponible
+2026-12-05 18:51 UTC,BreakTheBank,IGNORE,Will Manchester United FC vs. Coventry City FC end in a draw?,Yes,0.22,,,194.7,,,,carnet indisponible
+2026-12-05 18:51 UTC,BreakTheBank,REGLEMENT,Will Manchester United FC win on 2026-12-05?,No,,0.41,,,24.3902,0.0,-10.0,perdu
+2026-12-05 18:51 UTC,BreakTheBank,REGLEMENT,Will Coventry City FC win on 2026-12-05?,No,,0.85,,,11.7647,11.76,1.76,gagné

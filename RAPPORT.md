@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-05 18:45 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-05 18:51 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 472 | 728 | 446 | 234 | +246.16 $ | +5.5 % | 26 | +1.2 ¢ | 10 min |
+| BreakTheBank | 472 | 732 | 448 | 235 | +237.93 $ | +5.3 % | 24 | +1.2 ¢ | 10 min |
 | primm | 3124 | 1497 | 3081 | 1534 | -73.08 $ | -0.2 % | 43 | +3.1 ¢ | 4 min |
 | juice-fruit | 31 | 2 | 31 | 14 | -83.33 $ | -26.9 % | 0 | +0.1 ¢ | 3 min |
 
-**Total réalisé : +89.74 $ sur 35580 $ engagés (+0.3 %)**
+**Total réalisé : +81.51 $ sur 35600 $ engagés (+0.2 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,8 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-05 18:45 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| BreakTheBank | Will Coventry City FC win on 2026-12-05? | No | 0.85 | 1.00 | +1.76 $ |
+| BreakTheBank | Will Manchester United FC win on 2026-12-05? | No | 0.41 | 0.00 | -10.00 $ |
 | BreakTheBank | UFC Fight Night: Mehemmedeli Osmanli vs. Pavel Andrusca (Bantamweight, Prelims) | Pavel Andrusca | 0.58 | 1.00 | +7.24 $ |
 | BreakTheBank | Will Manchester United FC vs. Coventry City FC end in a draw? | No | 0.77 | 0.72 | -0.65 $ |
 | juice-fruit | Will Chelsea FC win on 2026-12-05? | No | 0.73 | 0.00 | -10.00 $ |
@@ -39,7 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-05 18:45 UTC** 
 | primm | Spread: Boise State (-16.5) | San Diego State | 0.48 | 1.00 | +10.83 $ |
 | primm | Spread: Boise State (-13.5) | San Diego State | 0.42 | 1.00 | +13.81 $ |
 | primm | San Diego State vs. Boise State: O/U 57.5 | Under | 0.51 | 1.00 | +9.61 $ |
-| primm | San Diego State vs. Boise State: O/U 59.5 | Under | 0.58 | 1.00 | +7.24 $ |
-| primm | Texas Tech vs. Utah: O/U 59.5 | Over | 0.55 | 1.00 | +8.18 $ |
 
 Journal complet : `data/journal.csv`
