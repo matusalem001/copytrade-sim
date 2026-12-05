@@ -9388,3 +9388,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-05 14:55 UTC,BreakTheBank,ACHAT,Will Manchester United FC vs. Coventry City FC end in a draw?,Yes,0.28,0.28,0.0,0.5,35.7143,10.0,,
 2026-12-05 15:40 UTC,BreakTheBank,ACHAT,"UFC Fight Night: Mehemmedeli Osmanli vs. Pavel Andrusca (Bantamweight, Prelims)",Pavel Andrusca,0.57,0.58,1.0,2.7,17.2414,10.0,,
 2026-12-05 15:40 UTC,primm,ACHAT,Indiana vs. UCLA: O/U 37.5,Over,0.57,0.58,1.0,4.5,17.2414,10.0,,
+2026-12-05 15:45 UTC,primm,IGNORE,Louisiana Tech vs. Georgia Southern: O/U 69.5,Under,0.69,,,870.0,,,,vu trop tard
