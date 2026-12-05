@@ -9417,3 +9417,7 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-05 18:51 UTC,BreakTheBank,IGNORE,Will Manchester United FC vs. Coventry City FC end in a draw?,Yes,0.22,,,194.7,,,,carnet indisponible
 2026-12-05 18:51 UTC,BreakTheBank,REGLEMENT,Will Manchester United FC win on 2026-12-05?,No,,0.41,,,24.3902,0.0,-10.0,perdu
 2026-12-05 18:51 UTC,BreakTheBank,REGLEMENT,Will Coventry City FC win on 2026-12-05?,No,,0.85,,,11.7647,11.76,1.76,gagné
+2026-12-05 18:55 UTC,BreakTheBank,IGNORE,Will Manchester United FC vs. Coventry City FC end in a draw?,Yes,0.22,,,222.3,,,,carnet indisponible
+2026-12-05 18:55 UTC,BreakTheBank,IGNORE,Will Manchester United FC vs. Coventry City FC end in a draw?,Yes,0.22,,,218.9,,,,carnet indisponible
+2026-12-05 18:55 UTC,BreakTheBank,IGNORE,Will Manchester United FC vs. Coventry City FC end in a draw?,Yes,0.22,,,205.3,,,,carnet indisponible
+2026-12-05 18:56 UTC,BreakTheBank,REGLEMENT,Will Manchester United FC vs. Coventry City FC end in a draw?,Yes,,0.28,,,35.7143,0.0,-10.0,perdu

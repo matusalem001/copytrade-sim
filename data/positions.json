@@ -689,19 +689,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-12-05 00:05 UTC"
   },
-  "BreakTheBank|93058002992048368206695258998551209953447411269639179525013215194878176792203": {
-   "date": "2026-12-05 14:55 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Will Manchester United FC vs. Coventry City FC end in a draw?",
-   "resultat": "Yes",
-   "prix_trader": 0.28,
-   "retard_min": 0.5,
-   "token": "93058002992048368206695258998551209953447411269639179525013215194878176792203",
-   "prix_simule": 0.28,
-   "parts": 35.7143,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-05 14:55 UTC"
-  },
   "primm|91722888298695996561845946637070305234733926871779619063650165761474332126385": {
    "date": "2026-12-05 15:40 UTC",
    "trader": "primm",
@@ -61392,6 +61379,23 @@
    "pnl": 1.7647,
    "ferme_le": "2026-12-05 18:51 UTC",
    "type": "gagné"
+  },
+  {
+   "date": "2026-12-05 14:55 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Manchester United FC vs. Coventry City FC end in a draw?",
+   "resultat": "Yes",
+   "prix_trader": 0.28,
+   "retard_min": 0.5,
+   "token": "93058002992048368206695258998551209953447411269639179525013215194878176792203",
+   "prix_simule": 0.28,
+   "parts": 35.7143,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-05 14:55 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-12-05 18:56 UTC",
+   "type": "perdu"
   }
  ]
 }
