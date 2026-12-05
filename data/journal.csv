@@ -9384,3 +9384,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-05 14:35 UTC,BreakTheBank,IGNORE,Spurs vs. Mavericks,Spurs,0.74,,,725.7,,,,vu trop tard
 2026-12-05 14:40 UTC,BreakTheBank,ACHAT,Will Coventry City FC win on 2026-12-05?,No,0.84,0.85,1.0,4.8,11.7647,10.0,,
 2026-12-05 14:45 UTC,juice-fruit,REGLEMENT,Will Chelsea FC win on 2026-12-05?,No,,0.73,,,13.6986,0.0,-10.0,perdu
+2026-12-05 14:50 UTC,BreakTheBank,VENTE,Will Manchester United FC vs. Coventry City FC end in a draw?,No,0.74,0.72,,8.9,12.987,9.35,-0.65,
