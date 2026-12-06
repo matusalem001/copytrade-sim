@@ -9547,3 +9547,32 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-06 18:30 UTC,primm,ACHAT,Lions vs. Falcons,Falcons,0.13,0.2,7.0,4.9,50.0,10.0,,
 2026-12-06 18:30 UTC,primm,ACHAT,Spread: Lions (-6.5),Falcons,0.34,0.41,7.0,4.7,24.3902,10.0,,
 2026-12-06 18:30 UTC,primm,ACHAT,Lions vs. Falcons: O/U 56.5,Under,0.59,0.58,-1.0,3.6,17.2414,10.0,,
+2026-12-06 18:35 UTC,primm,ACHAT,Lions vs. Falcons,Lions,0.8,0.8,0.0,6.1,12.5,10.0,,
+2026-12-06 18:35 UTC,primm,IGNORE,Lions vs. Falcons: O/U 52.5,Under,0.49,0.41,-8.0,5.9,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:35 UTC,primm,IGNORE,Lions vs. Falcons: O/U 50.5,Under,0.41,0.36,-5.0,5.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:35 UTC,primm,ACHAT,Lions vs. Falcons: O/U 50.5,Under,0.41,0.36,-5.0,5.8,27.7778,10.0,,
+2026-12-06 18:35 UTC,primm,IGNORE,Lions vs. Falcons: O/U 48.5,Under,0.36,0.3,-6.0,5.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:35 UTC,primm,IGNORE,Lions vs. Falcons: O/U 48.5,Under,0.36,0.3,-6.0,5.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:35 UTC,primm,IGNORE,Lions vs. Falcons: O/U 48.5,Under,0.36,0.3,-6.0,5.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:35 UTC,primm,IGNORE,Lions vs. Falcons: O/U 48.5,Under,0.36,0.3,-6.0,5.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:35 UTC,primm,IGNORE,Lions vs. Falcons: O/U 48.5,Under,0.36,0.3,-6.0,5.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:35 UTC,primm,IGNORE,Lions vs. Falcons: O/U 48.5,Under,0.36,0.3,-6.0,5.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:35 UTC,primm,IGNORE,Lions vs. Falcons: O/U 48.5,Under,0.36,0.3,-6.0,5.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:35 UTC,primm,IGNORE,Lions vs. Falcons: O/U 48.5,Under,0.36,0.3,-6.0,5.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:35 UTC,primm,IGNORE,Lions vs. Falcons: O/U 48.5,Under,0.36,0.3,-6.0,5.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:35 UTC,primm,IGNORE,Lions vs. Falcons: O/U 48.5,Under,0.36,0.3,-6.0,5.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:35 UTC,primm,IGNORE,Lions vs. Falcons: O/U 48.5,Under,0.36,0.3,-6.0,5.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:35 UTC,primm,IGNORE,Lions vs. Falcons: O/U 48.5,Under,0.36,0.3,-6.0,5.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:35 UTC,primm,IGNORE,Lions vs. Falcons: O/U 48.5,Under,0.36,0.3,-6.0,5.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:35 UTC,primm,ACHAT,Lions vs. Falcons: O/U 62.5,Under,0.72,0.7,-2.0,5.8,14.2857,10.0,,
+2026-12-06 18:35 UTC,primm,IGNORE,Lions vs. Falcons: O/U 52.5,Under,0.49,0.41,-8.0,5.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:35 UTC,primm,IGNORE,Lions vs. Falcons: O/U 52.5,Under,0.49,0.41,-8.0,5.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:35 UTC,primm,IGNORE,Lions vs. Falcons: O/U 52.5,Under,0.49,0.41,-8.0,5.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:35 UTC,primm,IGNORE,Lions vs. Falcons: O/U 52.5,Under,0.49,0.41,-8.0,5.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:35 UTC,primm,IGNORE,Lions vs. Falcons: O/U 52.5,Under,0.49,0.41,-8.0,5.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:35 UTC,primm,IGNORE,Lions vs. Falcons: O/U 52.5,Under,0.49,0.41,-8.0,5.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:35 UTC,primm,IGNORE,Lions vs. Falcons: O/U 52.5,Under,0.49,0.41,-8.0,5.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:35 UTC,primm,IGNORE,Lions vs. Falcons: O/U 52.5,Under,0.49,0.41,-8.0,5.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:35 UTC,primm,IGNORE,Lions vs. Falcons: O/U 52.5,Under,0.49,0.41,-8.0,5.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:35 UTC,primm,IGNORE,Lions vs. Falcons: O/U 48.5,Under,0.36,0.3,-6.0,5.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:35 UTC,primm,ACHAT,Jaguars vs. Bears,Jaguars,0.5,0.49,-1.0,0.6,20.4082,10.0,,
