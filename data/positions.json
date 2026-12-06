@@ -623,6 +623,19 @@
    "parts": 23.8095,
    "montant": 10.0,
    "ouvert_le": "2026-12-06 03:25 UTC"
+  },
+  "juice-fruit|742765934098990302052223578569374374261270234858595027686938225700344168449": {
+   "date": "2026-12-06 12:10 UTC",
+   "trader": "juice-fruit",
+   "marche": "Counter-Strike: MOUZ vs Spirit (BO3) - PGL Major Singapore Stage 3",
+   "resultat": "Spirit",
+   "prix_trader": 0.51,
+   "retard_min": 2.8,
+   "token": "742765934098990302052223578569374374261270234858595027686938225700344168449",
+   "prix_simule": 0.51,
+   "parts": 19.6078,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-06 12:10 UTC"
   }
  },
  "fermees": [
