@@ -9816,3 +9816,6 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-06 21:50 UTC,primm,ACHAT,Spread: Bills (-4.5),Patriots,0.42,0.43,1.0,3.4,23.2558,10.0,,
 2026-12-06 21:50 UTC,primm,ACHAT,Spread: Bills (-2.5),Patriots,0.32,0.31,-1.0,2.6,32.2581,10.0,,
 2026-12-06 21:50 UTC,primm,ACHAT,Bills vs. Patriots,Patriots,0.3,0.27,-3.0,1.8,37.037,10.0,,
+2026-12-06 21:55 UTC,BreakTheBank,ACHAT,Spread: Jazz (-3.5),Jazz,0.47,0.48,1.0,1.8,20.8333,10.0,,
+2026-12-06 21:55 UTC,primm,IGNORE,Spread: Commanders (-1.5),Commanders,0.36,,,127.0,,,,vu trop tard
+2026-12-06 21:55 UTC,primm,IGNORE,Spread: Titans (-6.5),Titans,0.45,,,111.8,,,,vu trop tard
