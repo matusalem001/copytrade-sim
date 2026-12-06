@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-06 21:20 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-06 21:25 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 492 | 759 | 457 | 235 | +147.93 $ | +3.2 % | 35 | +1.2 ¢ | 10 min |
-| primm | 3227 | 1566 | 3133 | 1557 | -74.12 $ | -0.2 % | 94 | +3.1 ¢ | 4 min |
+| BreakTheBank | 493 | 761 | 457 | 235 | +147.93 $ | +3.2 % | 36 | +1.2 ¢ | 10 min |
+| primm | 3229 | 1572 | 3136 | 1559 | -59.25 $ | -0.2 % | 93 | +3.1 ¢ | 4 min |
 | juice-fruit | 33 | 2 | 32 | 15 | -73.73 $ | -23.0 % | 1 | +0.1 ¢ | 3 min |
 
-**Total réalisé : +0.08 $ sur 36220 $ engagés (+0.0 %)**
+**Total réalisé : +14.95 $ sur 36250 $ engagés (+0.0 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,9 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-06 21:20 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Jaguars vs. Bears: O/U 34.5 | Over | 0.52 | 1.00 | +9.23 $ |
+| primm | Spread: 49ers (-10.5) | 49ers | 0.40 | 0.00 | -10.00 $ |
+| primm | Bears Team Total: O/U 26.5 | Over | 0.39 | 1.00 | +15.64 $ |
 | primm | Spread: Buccaneers (-10.5) | Buccaneers | 0.51 | 0.00 | -10.00 $ |
 | primm | Spread: Titans (-7.5) | Titans | 0.42 | 0.00 | -10.00 $ |
 | primm | Spread: Commanders (-2.5) | Commanders | 0.32 | 0.00 | -10.00 $ |
@@ -38,8 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-06 21:20 UTC** 
 | BreakTheBank | Chargers vs. Buccaneers | Chargers | 0.30 | 0.00 | -10.00 $ |
 | BreakTheBank | Spread: Buccaneers (-4.5) | Chargers | 0.46 | 0.00 | -10.00 $ |
 | BreakTheBank | Spread: Buccaneers (-5.5) | Chargers | 0.48 | 0.00 | -10.00 $ |
-| BreakTheBank | Spread: Buccaneers (-7.5) | Chargers | 0.59 | 0.00 | -10.00 $ |
-| BreakTheBank | Spread: Buccaneers (-6.5) | Chargers | 0.54 | 0.00 | -10.00 $ |
-| primm | Spread: Commanders (-6.5) | Commanders | 0.42 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
