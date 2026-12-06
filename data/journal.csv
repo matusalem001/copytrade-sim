@@ -9502,3 +9502,6 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-06 16:05 UTC,primm,IGNORE,Texas vs. Georgia,Texas,0.25,,,1580.3,,,,vu trop tard
 2026-12-06 16:05 UTC,primm,ACHAT,Eagles Team Total: O/U 20.5,Over,0.5,0.5,0.0,4.2,20.0,10.0,,
 2026-12-06 16:10 UTC,BreakTheBank,ACHAT,Spread: Bengals (-7.5),Bengals,0.47,0.48,1.0,0.3,20.8333,10.0,,
+2026-12-06 16:15 UTC,BreakTheBank,ACHAT,Spread: Buccaneers (-6.5),Chargers,0.53,0.54,1.0,4.7,18.5185,10.0,,
+2026-12-06 16:15 UTC,BreakTheBank,ACHAT,Spread: Buccaneers (-7.5),Chargers,0.59,0.59,0.0,4.2,16.9492,10.0,,
+2026-12-06 16:15 UTC,BreakTheBank,ACHAT,Spread: Buccaneers (-5.5),Chargers,0.48,0.48,0.0,4.0,20.8333,10.0,,

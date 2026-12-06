@@ -909,6 +909,45 @@
    "parts": 20.8333,
    "montant": 10.0,
    "ouvert_le": "2026-12-06 16:10 UTC"
+  },
+  "BreakTheBank|79720353448182899490587513482188212357646863171785452766305870139115020229344": {
+   "date": "2026-12-06 16:15 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Buccaneers (-6.5)",
+   "resultat": "Chargers",
+   "prix_trader": 0.53,
+   "retard_min": 4.7,
+   "token": "79720353448182899490587513482188212357646863171785452766305870139115020229344",
+   "prix_simule": 0.54,
+   "parts": 18.5185,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-06 16:15 UTC"
+  },
+  "BreakTheBank|32462147512728448560860157552941907847451912814053764569825631773905882923004": {
+   "date": "2026-12-06 16:15 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Buccaneers (-7.5)",
+   "resultat": "Chargers",
+   "prix_trader": 0.59,
+   "retard_min": 4.2,
+   "token": "32462147512728448560860157552941907847451912814053764569825631773905882923004",
+   "prix_simule": 0.59,
+   "parts": 16.9492,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-06 16:15 UTC"
+  },
+  "BreakTheBank|100577980124557792930796906410889328586236215909728452604823296676290137879049": {
+   "date": "2026-12-06 16:15 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Buccaneers (-5.5)",
+   "resultat": "Chargers",
+   "prix_trader": 0.48,
+   "retard_min": 4.0,
+   "token": "100577980124557792930796906410889328586236215909728452604823296676290137879049",
+   "prix_simule": 0.48,
+   "parts": 20.8333,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-06 16:15 UTC"
   }
  },
  "fermees": [
