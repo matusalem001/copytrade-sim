@@ -9508,3 +9508,6 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-06 16:20 UTC,BreakTheBank,ACHAT,Spread: Buccaneers (-4.5),Chargers,0.46,0.46,0.0,4.5,21.7391,10.0,,
 2026-12-06 16:25 UTC,BreakTheBank,IGNORE,"UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",Yaroslav Amosov,0.43,,,1228.9,,,,vu trop tard
 2026-12-06 16:25 UTC,BreakTheBank,IGNORE,"UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",Yaroslav Amosov,0.007,,,1174.8,,,,vu trop tard
+2026-12-06 16:40 UTC,primm,IGNORE,Texas vs. Georgia,Texas,0.25,,,1505.1,,,,vu trop tard
+2026-12-06 16:40 UTC,primm,ACHAT,49ers vs. Giants: O/U 52.5,Over,0.35,0.36,1.0,6.2,27.7778,10.0,,
+2026-12-06 16:40 UTC,primm,ACHAT,Spread: 49ers (-9.5),49ers,0.44,0.45,1.0,6.2,22.2222,10.0,,
