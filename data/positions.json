@@ -896,6 +896,19 @@
    "parts": 20.0,
    "montant": 10.0,
    "ouvert_le": "2026-12-06 16:05 UTC"
+  },
+  "BreakTheBank|88579783065228823800626458368214709350033504897319249718571573854231695132932": {
+   "date": "2026-12-06 16:10 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Bengals (-7.5)",
+   "resultat": "Bengals",
+   "prix_trader": 0.47,
+   "retard_min": 0.3,
+   "token": "88579783065228823800626458368214709350033504897319249718571573854231695132932",
+   "prix_simule": 0.48,
+   "parts": 20.8333,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-06 16:10 UTC"
   }
  },
  "fermees": [
