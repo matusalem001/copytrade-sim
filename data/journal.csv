@@ -9626,3 +9626,8 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-06 19:45 UTC,primm,IGNORE,Spread: Packers (-5.5),Packers,0.58,0.48,-10.0,2.6,,,,prix a trop chuté (match sans doute joué)
 2026-12-06 19:45 UTC,primm,ACHAT,Chargers vs. Buccaneers: O/U 34.5,Under,0.43,0.39,-4.0,0.8,25.641,10.0,,
 2026-12-06 19:45 UTC,primm,ACHAT,Chargers vs. Buccaneers: O/U 38.5,Under,0.61,0.56,-5.0,0.8,17.8571,10.0,,
+2026-12-06 19:55 UTC,primm,ACHAT,Spread: Titans (-2.5),Commanders,0.44,0.57,13.0,7.0,17.5439,10.0,,
+2026-12-06 19:55 UTC,primm,ACHAT,Spread: Commanders (-1.5),Commanders,0.36,0.42,6.0,7.0,23.8095,10.0,,
+2026-12-06 19:55 UTC,primm,ACHAT,Spread: Titans (-1.5),Commanders,0.42,0.57,15.0,6.5,17.5439,10.0,,
+2026-12-06 19:55 UTC,primm,ACHAT,Spread: Commanders (-2.5),Commanders,0.33,0.32,-1.0,6.5,31.25,10.0,,
+2026-12-06 19:55 UTC,primm,ACHAT,Spread: Jaguars (-2.5),Jaguars,0.31,0.5,19.0,0.3,20.0,10.0,,
