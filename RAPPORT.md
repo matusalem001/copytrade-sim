@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-06 17:35 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-06 17:40 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 486 | 757 | 451 | 235 | +207.93 $ | +4.6 % | 35 | +1.2 ¢ | 10 min |
-| primm | 3146 | 1518 | 3099 | 1545 | -29.96 $ | -0.1 % | 47 | +3.1 ¢ | 4 min |
-| juice-fruit | 32 | 2 | 31 | 14 | -83.33 $ | -26.9 % | 1 | +0.1 ¢ | 3 min |
+| primm | 3148 | 1518 | 3099 | 1545 | -29.96 $ | -0.1 % | 49 | +3.1 ¢ | 4 min |
+| juice-fruit | 32 | 2 | 32 | 15 | -73.73 $ | -23.0 % | 0 | +0.1 ¢ | 3 min |
 
-**Total réalisé : +94.63 $ sur 35810 $ engagés (+0.3 %)**
+**Total réalisé : +104.24 $ sur 35820 $ engagés (+0.3 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-06 17:35 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| juice-fruit | Counter-Strike: MOUZ vs Spirit (BO3) - PGL Major Singapore Stage 3 | Spirit | 0.51 | 1.00 | +9.61 $ |
 | primm | North Texas vs. UTSA | North Texas | 0.37 | 0.00 | -10.00 $ |
 | primm | Spread: UTSA (-2.5) | North Texas | 0.42 | 1.00 | +13.81 $ |
 | primm | Indiana vs. UCLA: O/U 39.5 | Over | 0.53 | 1.00 | +8.87 $ |
@@ -40,6 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-06 17:35 UTC** 
 | BreakTheBank | Will Coventry City FC win on 2026-12-05? | No | 0.85 | 1.00 | +1.76 $ |
 | BreakTheBank | Will Manchester United FC win on 2026-12-05? | No | 0.41 | 0.00 | -10.00 $ |
 | BreakTheBank | UFC Fight Night: Mehemmedeli Osmanli vs. Pavel Andrusca (Bantamweight, Prelims) | Pavel Andrusca | 0.58 | 1.00 | +7.24 $ |
-| BreakTheBank | Will Manchester United FC vs. Coventry City FC end in a draw? | No | 0.77 | 0.72 | -0.65 $ |
 
 Journal complet : `data/journal.csv`
