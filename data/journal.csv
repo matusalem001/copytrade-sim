@@ -9843,3 +9843,6 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-06 22:30 UTC,primm,ACHAT,Spread: Eagles (-9.5),Eagles,0.62,0.64,2.0,4.4,15.625,10.0,,
 2026-12-06 22:30 UTC,primm,ACHAT,Spread: Eagles (-17.5),Eagles,0.33,0.34,1.0,4.4,29.4118,10.0,,
 2026-12-06 22:30 UTC,primm,REGLEMENT,Eagles Team Total: O/U 20.5,Over,,0.5,,,20.0,20.0,10.0,gagné
+2026-12-06 22:35 UTC,BreakTheBank,ACHAT,Clippers vs. Timberwolves,Timberwolves,0.69,0.7,1.0,2.2,14.2857,10.0,,
+2026-12-06 22:35 UTC,primm,IGNORE,Spread: Patriots (-6.5),Patriots,0.34,0.28,-6.0,7.0,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 22:35 UTC,primm,ACHAT,Spread: Patriots (-5.5),Patriots,0.35,0.35,0.0,5.2,28.5714,10.0,,
