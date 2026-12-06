@@ -9534,3 +9534,6 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-06 18:05 UTC,primm,ACHAT,Spread: Bears (-7.5),Bears,0.35,0.44,9.0,0.4,22.7273,10.0,,
 2026-12-06 18:10 UTC,primm,ACHAT,Commanders Team Total: O/U 27.5,Over,0.32,0.35,3.0,0.4,28.5714,10.0,,
 2026-12-06 18:15 UTC,primm,IGNORE,Indiana vs. UCLA: O/U 37.5,Over,0.57,,,1558.9,,,,vu trop tard
+2026-12-06 18:20 UTC,primm,ACHAT,Spread: Buccaneers (-6.5),Buccaneers,0.47,0.44,-3.0,4.9,22.7273,10.0,,
+2026-12-06 18:20 UTC,primm,ACHAT,Spread: Titans (-6.5),Titans,0.36,0.41,5.0,4.1,24.3902,10.0,,
+2026-12-06 18:20 UTC,primm,ACHAT,Spread: Titans (-4.5),Titans,0.41,0.46,5.0,4.1,21.7391,10.0,,
