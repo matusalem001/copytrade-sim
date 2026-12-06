@@ -9803,3 +9803,7 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-06 21:40 UTC,primm,REGLEMENT,Jaguars vs. Bears: O/U 40.5,Under,,0.63,,,15.873,15.87,5.87,gagné
 2026-12-06 21:40 UTC,primm,REGLEMENT,Spread: Browns (-7.5),Bengals,,0.43,,,23.2558,0.0,-10.0,perdu
 2026-12-06 21:40 UTC,primm,REGLEMENT,Packers vs. Saints: O/U 54.5,Over,,0.86,,,11.6279,0.0,-10.0,perdu
+2026-12-06 21:45 UTC,primm,IGNORE,Commanders vs. Titans,Commanders,0.4,,,117.0,,,,vu trop tard
+2026-12-06 21:45 UTC,primm,ACHAT,Spread: Cardinals (-5.5),Cardinals,0.33,0.32,-1.0,5.5,31.25,10.0,,
+2026-12-06 21:45 UTC,primm,ACHAT,Bills vs. Patriots: O/U 60.5,Over,0.36,0.37,1.0,5.4,27.027,10.0,,
+2026-12-06 21:45 UTC,primm,ACHAT,Spread: Cardinals (-4.5),Cardinals,0.37,0.34,-3.0,2.1,29.4118,10.0,,
