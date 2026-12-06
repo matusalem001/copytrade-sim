@@ -9606,3 +9606,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-06 19:20 UTC,primm,IGNORE,Packers vs. Saints: O/U 44.5,Over,0.59,0.47,-12.0,5.9,,,,prix a trop chuté (match sans doute joué)
 2026-12-06 19:20 UTC,primm,IGNORE,Saints Team Total: O/U 20.5,Over,0.57,0.46,-11.0,5.9,,,,prix a trop chuté (match sans doute joué)
 2026-12-06 19:20 UTC,primm,ACHAT,Spread: Jaguars (-7.5),Jaguars,0.4,0.4,0.0,1.5,25.0,10.0,,
+2026-12-06 19:25 UTC,primm,IGNORE,Lions vs. Falcons: O/U 48.5,Under,0.36,,,55.8,,,,vu trop tard
