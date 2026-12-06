@@ -948,6 +948,19 @@
    "parts": 20.8333,
    "montant": 10.0,
    "ouvert_le": "2026-12-06 16:15 UTC"
+  },
+  "BreakTheBank|75569940878572967200905050076010997503382692773227236847009961363218128009871": {
+   "date": "2026-12-06 16:20 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Buccaneers (-4.5)",
+   "resultat": "Chargers",
+   "prix_trader": 0.46,
+   "retard_min": 4.5,
+   "token": "75569940878572967200905050076010997503382692773227236847009961363218128009871",
+   "prix_simule": 0.46,
+   "parts": 21.7391,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-06 16:20 UTC"
   }
  },
  "fermees": [
