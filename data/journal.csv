@@ -9598,3 +9598,11 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-06 19:10 UTC,primm,ACHAT,Spread: Browns (-6.5),Browns,0.34,0.38,4.0,0.9,26.3158,10.0,,
 2026-12-06 19:10 UTC,primm,ACHAT,Spread: Browns (-5.5),Browns,0.39,0.42,3.0,0.9,23.8095,10.0,,
 2026-12-06 19:15 UTC,primm,IGNORE,Lions vs. Falcons: O/U 48.5,Under,0.36,,,45.9,,,,vu trop tard
+2026-12-06 19:20 UTC,primm,IGNORE,Saints Team Total: O/U 20.5,Over,0.5696,0.46,-11.0,6.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 19:20 UTC,primm,IGNORE,Packers vs. Saints: O/U 44.5,Over,0.58,0.48,-10.0,6.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 19:20 UTC,primm,ACHAT,Spread: Packers (-6.5),Saints,0.62,0.58,-4.0,6.8,17.2414,10.0,,
+2026-12-06 19:20 UTC,primm,IGNORE,Spread: Packers (-3.5),Saints,0.51,0.45,-6.0,6.8,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 19:20 UTC,primm,ACHAT,Spread: Packers (-1.5),Saints,0.36,0.31,-5.0,6.8,32.2581,10.0,,
+2026-12-06 19:20 UTC,primm,IGNORE,Packers vs. Saints: O/U 44.5,Over,0.59,0.47,-12.0,5.9,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 19:20 UTC,primm,IGNORE,Saints Team Total: O/U 20.5,Over,0.57,0.46,-11.0,5.9,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 19:20 UTC,primm,ACHAT,Spread: Jaguars (-7.5),Jaguars,0.4,0.4,0.0,1.5,25.0,10.0,,
