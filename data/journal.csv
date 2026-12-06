@@ -9543,3 +9543,7 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-06 18:25 UTC,primm,ACHAT,Spread: Lions (-14.5),Falcons,0.52,0.57,5.0,4.6,17.5439,10.0,,
 2026-12-06 18:25 UTC,primm,ACHAT,Spread: Lions (-10.5),Falcons,0.44,0.46,2.0,4.5,21.7391,10.0,,
 2026-12-06 18:25 UTC,primm,ACHAT,Falcons Team Total: O/U 20.5,Over,0.51,0.5,-1.0,4.5,20.0,10.0,,
+2026-12-06 18:30 UTC,primm,IGNORE,Spread: Packers (-14.5),Packers,0.44,0.34,-10.0,5.7,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 18:30 UTC,primm,ACHAT,Lions vs. Falcons,Falcons,0.13,0.2,7.0,4.9,50.0,10.0,,
+2026-12-06 18:30 UTC,primm,ACHAT,Spread: Lions (-6.5),Falcons,0.34,0.41,7.0,4.7,24.3902,10.0,,
+2026-12-06 18:30 UTC,primm,ACHAT,Lions vs. Falcons: O/U 56.5,Under,0.59,0.58,-1.0,3.6,17.2414,10.0,,
