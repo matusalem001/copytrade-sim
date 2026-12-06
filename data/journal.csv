@@ -9486,3 +9486,9 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-06 15:45 UTC,primm,ACHAT,Spread: Lions (-9.5),Falcons,0.59,0.61,2.0,6.9,16.3934,10.0,,
 2026-12-06 15:45 UTC,primm,ACHAT,Spread: Lions (-7.5),Falcons,0.56,0.56,0.0,6.5,17.8571,10.0,,
 2026-12-06 15:45 UTC,primm,ACHAT,Spread: Lions (-4.5),Falcons,0.44,0.45,1.0,6.5,22.2222,10.0,,
+2026-12-06 15:50 UTC,BreakTheBank,IGNORE,"UFC Fight Night: Gabriel Santos vs. Luke Riley (Featherweight, Main Card)",Gabriel Santos,0.44,,,1202.7,,,,vu trop tard
+2026-12-06 15:50 UTC,BreakTheBank,IGNORE,"UFC Fight Night: Gabriel Santos vs. Luke Riley (Featherweight, Main Card)",Gabriel Santos,0.44,,,1202.7,,,,vu trop tard
+2026-12-06 15:50 UTC,BreakTheBank,IGNORE,"UFC Fight Night: Gabriel Santos vs. Luke Riley (Featherweight, Main Card)",Gabriel Santos,0.44,,,1201.7,,,,vu trop tard
+2026-12-06 15:50 UTC,primm,IGNORE,Spread: Texas Tech (-2.5),Utah,0.58,,,2308.2,,,,vu trop tard
+2026-12-06 15:50 UTC,primm,IGNORE,Spread: Toledo (-5.5),Buffalo,0.41,,,1371.3,,,,vu trop tard
+2026-12-06 15:50 UTC,primm,ACHAT,Jaguars vs. Bears: O/U 46.5,Over,0.38,0.4,2.0,4.1,25.0,10.0,,
