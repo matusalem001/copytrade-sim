@@ -9464,3 +9464,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-06 05:25 UTC,primm,REGLEMENT,North Texas vs. UTSA,North Texas,,0.37,,,27.027,0.0,-10.0,perdu
 2026-12-06 07:10 UTC,BreakTheBank,IGNORE,"UFC Fight Night: Gabriel Santos vs. Luke Riley (Featherweight, Main Card)",Gabriel Santos,0.44,,,682.9,,,,vu trop tard
 2026-12-06 12:10 UTC,juice-fruit,ACHAT,Counter-Strike: MOUZ vs Spirit (BO3) - PGL Major Singapore Stage 3,Spirit,0.51,0.51,0.0,2.8,19.6078,10.0,,
+2026-12-06 13:55 UTC,BreakTheBank,ACHAT,Will Javokhir Sindarov win on 2026-12-06 at FIDE World Chess Championship 2026?,Yes,0.22,0.23,1.0,5.1,43.4783,10.0,,
