@@ -1104,6 +1104,58 @@
    "parts": 13.5135,
    "montant": 10.0,
    "ouvert_le": "2026-12-06 17:50 UTC"
+  },
+  "BreakTheBank|37257669336156792769742217118249861912584995882690297645626223230978463907785": {
+   "date": "2026-12-06 18:00 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Bears (-4.5)",
+   "resultat": "Bears",
+   "prix_trader": 0.42,
+   "retard_min": 4.8,
+   "token": "37257669336156792769742217118249861912584995882690297645626223230978463907785",
+   "prix_simule": 0.43,
+   "parts": 23.2558,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-06 18:00 UTC"
+  },
+  "BreakTheBank|38074033703613632079843409260058227170602270551682698156651237539437544734938": {
+   "date": "2026-12-06 18:00 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Texans vs. Steelers: O/U 34.5",
+   "resultat": "Under",
+   "prix_trader": 0.44,
+   "retard_min": 2.4,
+   "token": "38074033703613632079843409260058227170602270551682698156651237539437544734938",
+   "prix_simule": 0.45,
+   "parts": 22.2222,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-06 18:00 UTC"
+  },
+  "BreakTheBank|49027848116523798836830245092304216224812623864565304969007729147459382344136": {
+   "date": "2026-12-06 18:00 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Chargers vs. Buccaneers",
+   "resultat": "Chargers",
+   "prix_trader": 0.29,
+   "retard_min": 1.8,
+   "token": "49027848116523798836830245092304216224812623864565304969007729147459382344136",
+   "prix_simule": 0.3,
+   "parts": 33.3333,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-06 18:00 UTC"
+  },
+  "BreakTheBank|85679189449876143226893160453928228015671082894212244420033813036664375497145": {
+   "date": "2026-12-06 18:00 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Bears (-3.5)",
+   "resultat": "Bears",
+   "prix_trader": 0.45,
+   "retard_min": 1.1,
+   "token": "85679189449876143226893160453928228015671082894212244420033813036664375497145",
+   "prix_simule": 0.46,
+   "parts": 21.7391,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-06 18:00 UTC"
   }
  },
  "fermees": [
