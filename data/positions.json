@@ -1234,6 +1234,19 @@
    "parts": 28.5714,
    "montant": 10.0,
    "ouvert_le": "2026-12-06 23:40 UTC"
+  },
+  "BreakTheBank|66350152693416051968037368376775949071924436515275927666818817484628368495352": {
+   "date": "2026-12-06 23:45 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Timberwolves (-6.5)",
+   "resultat": "Clippers",
+   "prix_trader": 0.53,
+   "retard_min": 6.2,
+   "token": "66350152693416051968037368376775949071924436515275927666818817484628368495352",
+   "prix_simule": 0.54,
+   "parts": 18.5185,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-06 23:45 UTC"
   }
  },
  "fermees": [
