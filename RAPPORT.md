@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-06 22:40 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-06 22:45 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
 | BreakTheBank | 496 | 770 | 467 | 243 | +209.69 $ | +4.5 % | 29 | +1.2 ¢ | 10 min |
-| primm | 3257 | 1584 | 3207 | 1589 | -123.96 $ | -0.4 % | 50 | +3.1 ¢ | 4 min |
+| primm | 3261 | 1591 | 3208 | 1590 | -114.73 $ | -0.4 % | 53 | +3.1 ¢ | 4 min |
 | juice-fruit | 34 | 2 | 33 | 16 | -70.21 $ | -21.3 % | 1 | +0.0 ¢ | 4 min |
 
-**Total réalisé : +15.51 $ sur 37070 $ engagés (+0.0 %)**
+**Total réalisé : +24.74 $ sur 37080 $ engagés (+0.1 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-06 22:40 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Cardinals Team Total: O/U 16.5 | Over | 0.52 | 1.00 | +9.23 $ |
 | primm | Eagles Team Total: O/U 20.5 | Over | 0.50 | 1.00 | +10.00 $ |
 | primm | Packers vs. Saints: O/U 54.5 | Over | 0.86 | 0.00 | -10.00 $ |
 | primm | Spread: Browns (-7.5) | Bengals | 0.43 | 0.00 | -10.00 $ |
@@ -40,6 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-06 22:40 UTC** 
 | primm | Spread: Packers (-4.5) | Saints | 0.52 | 0.00 | -10.00 $ |
 | primm | Spread: Packers (-5.5) | Saints | 0.56 | 0.00 | -10.00 $ |
 | primm | Spread: Saints (-1.5) | Saints | 0.27 | 0.00 | -10.00 $ |
-| primm | Spread: Jaguars (-9.5) | Jaguars | 0.29 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
