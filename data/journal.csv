@@ -9492,3 +9492,8 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-06 15:50 UTC,primm,IGNORE,Spread: Texas Tech (-2.5),Utah,0.58,,,2308.2,,,,vu trop tard
 2026-12-06 15:50 UTC,primm,IGNORE,Spread: Toledo (-5.5),Buffalo,0.41,,,1371.3,,,,vu trop tard
 2026-12-06 15:50 UTC,primm,ACHAT,Jaguars vs. Bears: O/U 46.5,Over,0.38,0.4,2.0,4.1,25.0,10.0,,
+2026-12-06 16:00 UTC,primm,ACHAT,Browns Team Total: O/U 10.5,Under,0.32,0.32,0.0,9.1,31.25,10.0,,
+2026-12-06 16:00 UTC,primm,ACHAT,Spread: Broncos (-17.5),Broncos,0.48,0.48,0.0,7.0,20.8333,10.0,,
+2026-12-06 16:00 UTC,primm,ACHAT,Spread: Broncos (-14.5),Broncos,0.57,0.58,1.0,7.0,17.2414,10.0,,
+2026-12-06 16:00 UTC,primm,ACHAT,Spread: Broncos (-16.5),Broncos,0.53,0.53,0.0,5.2,18.8679,10.0,,
+2026-12-06 16:00 UTC,primm,ACHAT,Spread: Steelers (-3.5),Steelers,0.31,0.33,2.0,2.4,30.303,10.0,,
