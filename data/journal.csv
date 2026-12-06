@@ -9660,3 +9660,7 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-06 21:00 UTC,primm,REGLEMENT,Titans Team Total: O/U 20.5,Under,,0.6,,,16.6667,0.0,-10.0,perdu
 2026-12-06 21:01 UTC,primm,REGLEMENT,Commanders vs. Titans: O/U 42.5,Over,,0.24,,,41.6667,41.67,31.67,gagné
 2026-12-06 21:05 UTC,primm,REGLEMENT,49ers vs. Giants: O/U 48.5,Over,,0.46,,,21.7391,21.74,11.74,gagné
+2026-12-06 21:10 UTC,BreakTheBank,ACHAT,Dolphins vs. Broncos,Broncos,0.92,0.93,1.0,7.7,10.7527,10.0,,
+2026-12-06 21:10 UTC,primm,ACHAT,Bills vs. Patriots: O/U 46.5,Over,0.44,0.46,2.0,8.0,21.7391,10.0,,
+2026-12-06 21:10 UTC,primm,REGLEMENT,49ers Team Total: O/U 26.5,Over,,0.6,,,16.6667,16.67,6.67,gagné
+2026-12-06 21:10 UTC,primm,REGLEMENT,49ers vs. Giants: O/U 52.5,Over,,0.36,,,27.7778,27.78,17.78,gagné

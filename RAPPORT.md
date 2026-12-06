@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-06 21:05 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-06 21:11 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 490 | 757 | 452 | 235 | +197.93 $ | +4.4 % | 38 | +1.2 ¢ | 10 min |
-| primm | 3221 | 1566 | 3108 | 1549 | -9.49 $ | -0.0 % | 113 | +3.1 ¢ | 4 min |
+| BreakTheBank | 491 | 757 | 452 | 235 | +197.93 $ | +4.4 % | 39 | +1.2 ¢ | 10 min |
+| primm | 3222 | 1566 | 3110 | 1551 | +14.96 $ | +0.0 % | 112 | +3.1 ¢ | 4 min |
 | juice-fruit | 33 | 2 | 32 | 15 | -73.73 $ | -23.0 % | 1 | +0.1 ¢ | 3 min |
 
-**Total réalisé : +114.71 $ sur 35920 $ engagés (+0.3 %)**
+**Total réalisé : +139.16 $ sur 35940 $ engagés (+0.4 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,8 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-06 21:05 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | 49ers vs. Giants: O/U 52.5 | Over | 0.36 | 1.00 | +17.78 $ |
+| primm | 49ers Team Total: O/U 26.5 | Over | 0.60 | 1.00 | +6.67 $ |
 | primm | 49ers vs. Giants: O/U 48.5 | Over | 0.46 | 1.00 | +11.74 $ |
 | primm | Commanders vs. Titans: O/U 42.5 | Over | 0.24 | 1.00 | +31.67 $ |
 | primm | Titans Team Total: O/U 20.5 | Under | 0.60 | 0.00 | -10.00 $ |
@@ -39,7 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-06 21:05 UTC** 
 | BreakTheBank | UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card) | Yaroslav Amosov | 0.44 | 0.00 | -10.00 $ |
 | primm | Toledo vs. Buffalo: O/U 35.5 | Under | 0.65 | 1.00 | +5.38 $ |
 | primm | Spread: Toledo (-5.5) | Buffalo | 0.41 | 1.00 | +14.39 $ |
-| primm | Spread: Toledo (-6.5) | Buffalo | 0.43 | 1.00 | +13.26 $ |
-| primm | Spread: Toledo (-7.5) | Buffalo | 0.50 | 1.00 | +10.00 $ |
 
 Journal complet : `data/journal.csv`
