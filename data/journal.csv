@@ -9664,3 +9664,38 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-06 21:10 UTC,primm,ACHAT,Bills vs. Patriots: O/U 46.5,Over,0.44,0.46,2.0,8.0,21.7391,10.0,,
 2026-12-06 21:10 UTC,primm,REGLEMENT,49ers Team Total: O/U 26.5,Over,,0.6,,,16.6667,16.67,6.67,gagné
 2026-12-06 21:10 UTC,primm,REGLEMENT,49ers vs. Giants: O/U 52.5,Over,,0.36,,,27.7778,27.78,17.78,gagné
+2026-12-06 21:15 UTC,BreakTheBank,IGNORE,Spread: Buccaneers (-6.5),Chargers,0.53,,,302.0,,,,carnet indisponible
+2026-12-06 21:15 UTC,BreakTheBank,IGNORE,Spread: Buccaneers (-6.5),Chargers,0.52,,,222.3,,,,carnet indisponible
+2026-12-06 21:15 UTC,BreakTheBank,ACHAT,Bills vs. Patriots: O/U 42.5,Under,0.41,0.42,1.0,4.1,23.8095,10.0,,
+2026-12-06 21:15 UTC,primm,ACHAT,Eagles vs. Cardinals,Cardinals,0.43,0.5,7.0,2.7,20.0,10.0,,
+2026-12-06 21:15 UTC,primm,ACHAT,Spread: Eagles (-1.5),Cardinals,0.47,0.53,6.0,2.7,18.8679,10.0,,
+2026-12-06 21:15 UTC,primm,ACHAT,Spread: Cardinals (-3.5),Cardinals,0.31,0.38,7.0,2.7,26.3158,10.0,,
+2026-12-06 21:15 UTC,primm,ACHAT,Spread: Eagles (-2.5),Cardinals,0.49,0.56,7.0,2.7,17.8571,10.0,,
+2026-12-06 21:16 UTC,primm,REGLEMENT,Chargers vs. Buccaneers: O/U 42.5,Over,,0.49,,,20.4082,0.0,-10.0,perdu
+2026-12-06 21:16 UTC,primm,REGLEMENT,Chargers Team Total: O/U 20.5,Over,,0.38,,,26.3158,0.0,-10.0,perdu
+2026-12-06 21:16 UTC,primm,REGLEMENT,Chargers vs. Buccaneers: O/U 40.5,Over,,0.55,,,18.1818,0.0,-10.0,perdu
+2026-12-06 21:16 UTC,primm,REGLEMENT,Spread: Commanders (-6.5),Commanders,,0.42,,,23.8095,0.0,-10.0,perdu
+2026-12-06 21:16 UTC,BreakTheBank,REGLEMENT,Spread: Buccaneers (-6.5),Chargers,,0.54,,,18.5185,0.0,-10.0,perdu
+2026-12-06 21:16 UTC,BreakTheBank,REGLEMENT,Spread: Buccaneers (-7.5),Chargers,,0.59,,,16.9492,0.0,-10.0,perdu
+2026-12-06 21:16 UTC,BreakTheBank,REGLEMENT,Spread: Buccaneers (-5.5),Chargers,,0.48,,,20.8333,0.0,-10.0,perdu
+2026-12-06 21:16 UTC,BreakTheBank,REGLEMENT,Spread: Buccaneers (-4.5),Chargers,,0.46,,,21.7391,0.0,-10.0,perdu
+2026-12-06 21:16 UTC,BreakTheBank,REGLEMENT,Chargers vs. Buccaneers,Chargers,,0.3,,,33.3333,0.0,-10.0,perdu
+2026-12-06 21:16 UTC,primm,REGLEMENT,Spread: Titans (-3.5),Titans,,0.35,,,28.5714,28.57,18.57,gagné
+2026-12-06 21:16 UTC,primm,REGLEMENT,Commanders Team Total: O/U 27.5,Over,,0.35,,,28.5714,0.0,-10.0,perdu
+2026-12-06 21:16 UTC,primm,REGLEMENT,Spread: Buccaneers (-6.5),Buccaneers,,0.44,,,22.7273,22.73,12.73,gagné
+2026-12-06 21:16 UTC,primm,REGLEMENT,Spread: Titans (-6.5),Titans,,0.41,,,24.3902,24.39,14.39,gagné
+2026-12-06 21:16 UTC,primm,REGLEMENT,Spread: Titans (-4.5),Titans,,0.46,,,21.7391,21.74,11.74,gagné
+2026-12-06 21:16 UTC,primm,REGLEMENT,Spread: Titans (-9.5),Titans,,0.36,,,27.7778,0.0,-10.0,perdu
+2026-12-06 21:16 UTC,primm,REGLEMENT,Spread: Titans (-3.5),Commanders,,0.36,,,27.7778,0.0,-10.0,perdu
+2026-12-06 21:16 UTC,primm,REGLEMENT,Spread: Titans (-4.5),Commanders,,0.4,,,25.0,0.0,-10.0,perdu
+2026-12-06 21:16 UTC,primm,REGLEMENT,Spread: Titans (-6.5),Commanders,,0.48,,,20.8333,0.0,-10.0,perdu
+2026-12-06 21:16 UTC,primm,REGLEMENT,Spread: Titans (-5.5),Commanders,,0.4,,,25.0,0.0,-10.0,perdu
+2026-12-06 21:16 UTC,primm,REGLEMENT,Commanders vs. Titans,Commanders,,0.22,,,45.4545,0.0,-10.0,perdu
+2026-12-06 21:16 UTC,primm,REGLEMENT,Chargers vs. Buccaneers: O/U 34.5,Under,,0.39,,,25.641,25.64,15.64,gagné
+2026-12-06 21:16 UTC,primm,REGLEMENT,Chargers vs. Buccaneers: O/U 38.5,Under,,0.56,,,17.8571,17.86,7.86,gagné
+2026-12-06 21:16 UTC,primm,REGLEMENT,Spread: Titans (-2.5),Commanders,,0.57,,,17.5439,0.0,-10.0,perdu
+2026-12-06 21:16 UTC,primm,REGLEMENT,Spread: Commanders (-1.5),Commanders,,0.42,,,23.8095,0.0,-10.0,perdu
+2026-12-06 21:16 UTC,primm,REGLEMENT,Spread: Titans (-1.5),Commanders,,0.57,,,17.5439,0.0,-10.0,perdu
+2026-12-06 21:16 UTC,primm,REGLEMENT,Spread: Commanders (-2.5),Commanders,,0.32,,,31.25,0.0,-10.0,perdu
+2026-12-06 21:16 UTC,primm,REGLEMENT,Spread: Titans (-7.5),Titans,,0.42,,,23.8095,0.0,-10.0,perdu
+2026-12-06 21:16 UTC,primm,REGLEMENT,Spread: Buccaneers (-10.5),Buccaneers,,0.51,,,19.6078,0.0,-10.0,perdu
