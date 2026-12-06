@@ -9588,3 +9588,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-06 18:55 UTC,primm,ACHAT,Spread: Jaguars (-6.5),Jaguars,0.35,0.36,1.0,1.8,27.7778,10.0,,
 2026-12-06 19:00 UTC,primm,ACHAT,Bengals vs. Browns,Browns,0.44,0.51,7.0,5.1,19.6078,10.0,,
 2026-12-06 19:00 UTC,primm,ACHAT,Bengals vs. Browns,Bengals,0.51,0.5,-1.0,1.1,20.0,10.0,,
+2026-12-06 19:05 UTC,primm,ACHAT,Spread: Browns (-4.5),Browns,0.32,0.33,1.0,1.0,30.303,10.0,,
