@@ -9640,3 +9640,12 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-06 20:35 UTC,primm,ACHAT,Bengals vs. Browns: O/U 44.5,Under,0.48,0.46,-2.0,7.5,21.7391,10.0,,
 2026-12-06 20:35 UTC,primm,ACHAT,Jaguars vs. Bears: O/U 40.5,Under,0.62,0.63,1.0,3.0,15.873,10.0,,
 2026-12-06 20:35 UTC,primm,ACHAT,Spread: Buccaneers (-10.5),Buccaneers,0.5,0.51,1.0,2.8,19.6078,10.0,,
+2026-12-06 20:40 UTC,primm,IGNORE,Commanders vs. Titans,Titans,0.75,0.98,,4.4,,,,prix trop haut
+2026-12-06 20:40 UTC,primm,IGNORE,Commanders vs. Titans,Titans,0.84,0.98,,2.9,,,,prix trop haut
+2026-12-06 20:40 UTC,primm,IGNORE,Commanders vs. Titans,Titans,0.83,0.98,,2.9,,,,prix trop haut
+2026-12-06 20:40 UTC,primm,IGNORE,Commanders vs. Titans,Titans,0.83,0.98,,2.8,,,,prix trop haut
+2026-12-06 20:40 UTC,primm,ACHAT,Spread: Browns (-7.5),Bengals,0.42,0.43,1.0,0.7,23.2558,10.0,,
+2026-12-06 20:40 UTC,primm,ACHAT,Packers vs. Saints: O/U 54.5,Over,0.7,0.86,16.0,0.5,11.6279,10.0,,
+2026-12-06 20:40 UTC,primm,REGLEMENT,Commanders vs. Titans: O/U 36.5,Under,,0.31,,,32.2581,0.0,-10.0,perdu
+2026-12-06 20:40 UTC,BreakTheBank,REGLEMENT,Will Javokhir Sindarov win on 2026-12-06 at FIDE World Chess Championship 2026?,Yes,,0.23,,,43.4783,0.0,-10.0,perdu
+2026-12-06 20:40 UTC,primm,REGLEMENT,Commanders vs. Titans: O/U 36.5,Over,,0.42,,,23.8095,23.81,13.81,gagné

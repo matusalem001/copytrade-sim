@@ -364,19 +364,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-12-04 17:15 UTC"
   },
-  "primm|95623893430560830360636642770194861490885772644950998181413405193936009008014": {
-   "date": "2026-12-04 17:15 UTC",
-   "trader": "primm",
-   "marche": "Commanders vs. Titans: O/U 36.5",
-   "resultat": "Under",
-   "prix_trader": 0.3,
-   "retard_min": 6.9,
-   "token": "95623893430560830360636642770194861490885772644950998181413405193936009008014",
-   "prix_simule": 0.31,
-   "parts": 32.2581,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-04 17:15 UTC"
-  },
   "primm|15813411345215451246191073888553989389017826384935007640313942762378818539219": {
    "date": "2026-12-04 17:20 UTC",
    "trader": "primm",
@@ -623,19 +610,6 @@
    "parts": 23.8095,
    "montant": 10.0,
    "ouvert_le": "2026-12-06 03:25 UTC"
-  },
-  "BreakTheBank|108866318850096326233939379506399008064326904181499107205567064335184772984007": {
-   "date": "2026-12-06 13:55 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Will Javokhir Sindarov win on 2026-12-06 at FIDE World Chess Championship 2026?",
-   "resultat": "Yes",
-   "prix_trader": 0.22,
-   "retard_min": 5.1,
-   "token": "108866318850096326233939379506399008064326904181499107205567064335184772984007",
-   "prix_simule": 0.23,
-   "parts": 43.4783,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-06 13:55 UTC"
   },
   "primm|107870508032484182549162982152956582233306984101045221757255400444971587677406": {
    "date": "2026-12-06 15:10 UTC",
@@ -1703,19 +1677,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-12-06 19:30 UTC"
   },
-  "primm|25584537319385301697882449426559732158612253831198787643102111835132266764186": {
-   "date": "2026-12-06 19:30 UTC",
-   "trader": "primm",
-   "marche": "Commanders vs. Titans: O/U 36.5",
-   "resultat": "Over",
-   "prix_trader": 0.42,
-   "retard_min": 0.2,
-   "token": "25584537319385301697882449426559732158612253831198787643102111835132266764186",
-   "prix_simule": 0.42,
-   "parts": 23.8095,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-06 19:30 UTC"
-  },
   "primm|66386048940306692268737249721075261483378721045745306717501905910071067342884": {
    "date": "2026-12-06 19:30 UTC",
    "trader": "primm",
@@ -2027,6 +1988,32 @@
    "parts": 19.6078,
    "montant": 10.0,
    "ouvert_le": "2026-12-06 20:35 UTC"
+  },
+  "primm|88399663518636429592873442606184269457574677914329829457793979575344817632688": {
+   "date": "2026-12-06 20:40 UTC",
+   "trader": "primm",
+   "marche": "Spread: Browns (-7.5)",
+   "resultat": "Bengals",
+   "prix_trader": 0.42,
+   "retard_min": 0.7,
+   "token": "88399663518636429592873442606184269457574677914329829457793979575344817632688",
+   "prix_simule": 0.43,
+   "parts": 23.2558,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-06 20:40 UTC"
+  },
+  "primm|94926447791456762583679051143747510912798380411806412750503650032458457945585": {
+   "date": "2026-12-06 20:40 UTC",
+   "trader": "primm",
+   "marche": "Packers vs. Saints: O/U 54.5",
+   "resultat": "Over",
+   "prix_trader": 0.7,
+   "retard_min": 0.5,
+   "token": "94926447791456762583679051143747510912798380411806412750503650032458457945585",
+   "prix_simule": 0.86,
+   "parts": 11.6279,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-06 20:40 UTC"
   }
  },
  "fermees": [
@@ -62957,6 +62944,57 @@
    "pnl": -10.0,
    "ferme_le": "2026-12-06 20:20 UTC",
    "type": "perdu"
+  },
+  {
+   "date": "2026-12-04 17:15 UTC",
+   "trader": "primm",
+   "marche": "Commanders vs. Titans: O/U 36.5",
+   "resultat": "Under",
+   "prix_trader": 0.3,
+   "retard_min": 6.9,
+   "token": "95623893430560830360636642770194861490885772644950998181413405193936009008014",
+   "prix_simule": 0.31,
+   "parts": 32.2581,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-04 17:15 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-12-06 20:40 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-12-06 13:55 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Javokhir Sindarov win on 2026-12-06 at FIDE World Chess Championship 2026?",
+   "resultat": "Yes",
+   "prix_trader": 0.22,
+   "retard_min": 5.1,
+   "token": "108866318850096326233939379506399008064326904181499107205567064335184772984007",
+   "prix_simule": 0.23,
+   "parts": 43.4783,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-06 13:55 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-12-06 20:40 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-12-06 19:30 UTC",
+   "trader": "primm",
+   "marche": "Commanders vs. Titans: O/U 36.5",
+   "resultat": "Over",
+   "prix_trader": 0.42,
+   "retard_min": 0.2,
+   "token": "25584537319385301697882449426559732158612253831198787643102111835132266764186",
+   "prix_simule": 0.42,
+   "parts": 23.8095,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-06 19:30 UTC",
+   "sortie": 1.0,
+   "pnl": 13.8095,
+   "ferme_le": "2026-12-06 20:40 UTC",
+   "type": "gagné"
   }
  ]
 }

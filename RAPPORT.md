@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-06 20:35 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-06 20:40 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 490 | 757 | 451 | 235 | +207.93 $ | +4.6 % | 39 | +1.2 ¢ | 10 min |
-| primm | 3217 | 1558 | 3101 | 1545 | -49.96 $ | -0.2 % | 116 | +3.1 ¢ | 4 min |
+| BreakTheBank | 490 | 757 | 452 | 235 | +197.93 $ | +4.4 % | 38 | +1.2 ¢ | 10 min |
+| primm | 3219 | 1562 | 3103 | 1546 | -46.15 $ | -0.1 % | 116 | +3.1 ¢ | 4 min |
 | juice-fruit | 33 | 2 | 32 | 15 | -73.73 $ | -23.0 % | 1 | +0.1 ¢ | 3 min |
 
-**Total réalisé : +84.24 $ sur 35840 $ engagés (+0.2 %)**
+**Total réalisé : +78.05 $ sur 35870 $ engagés (+0.2 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,9 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-06 20:35 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| primm | Commanders vs. Titans: O/U 36.5 | Over | 0.42 | 1.00 | +13.81 $ |
+| BreakTheBank | Will Javokhir Sindarov win on 2026-12-06 at FIDE World Chess Championship 2026? | Yes | 0.23 | 0.00 | -10.00 $ |
+| primm | Commanders vs. Titans: O/U 36.5 | Under | 0.31 | 0.00 | -10.00 $ |
 | primm | Browns Team Total: O/U 16.5 | Under | 0.54 | 0.00 | -10.00 $ |
 | primm | Browns Team Total: O/U 10.5 | Under | 0.32 | 0.00 | -10.00 $ |
 | juice-fruit | Counter-Strike: MOUZ vs Spirit (BO3) - PGL Major Singapore Stage 3 | Spirit | 0.51 | 1.00 | +9.61 $ |
@@ -38,8 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-06 20:35 UTC** 
 | primm | Spread: Miami (FL) (-7.5) | Wake Forest | 0.45 | 1.00 | +12.22 $ |
 | primm | Wake Forest vs. Miami (FL): O/U 73.5 | Under | 0.64 | 1.00 | +5.62 $ |
 | primm | Spread: Miami (FL) (-6.5) | Wake Forest | 0.42 | 1.00 | +13.81 $ |
-| BreakTheBank | UFC Fight Night: Gabriel Santos vs. Luke Riley (Featherweight, Main Card) | Gabriel Santos | 0.48 | 0.00 | -10.00 $ |
-| BreakTheBank | Will Manchester United FC vs. Coventry City FC end in a draw? | Yes | 0.28 | 0.00 | -10.00 $ |
-| BreakTheBank | Will Coventry City FC win on 2026-12-05? | No | 0.85 | 1.00 | +1.76 $ |
 
 Journal complet : `data/journal.csv`
