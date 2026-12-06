@@ -675,6 +675,19 @@
    "parts": 21.7391,
    "montant": 10.0,
    "ouvert_le": "2026-12-06 15:10 UTC"
+  },
+  "BreakTheBank|14367282847350211633991162880731273232441803908368522752653562262760028806627": {
+   "date": "2026-12-06 15:25 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Jaguars vs. Bears",
+   "resultat": "Bears",
+   "prix_trader": 0.61,
+   "retard_min": 6.2,
+   "token": "14367282847350211633991162880731273232441803908368522752653562262760028806627",
+   "prix_simule": 0.61,
+   "parts": 16.3934,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-06 15:25 UTC"
   }
  },
  "fermees": [
