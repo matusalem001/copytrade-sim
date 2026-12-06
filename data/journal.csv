@@ -9807,3 +9807,12 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-06 21:45 UTC,primm,ACHAT,Spread: Cardinals (-5.5),Cardinals,0.33,0.32,-1.0,5.5,31.25,10.0,,
 2026-12-06 21:45 UTC,primm,ACHAT,Bills vs. Patriots: O/U 60.5,Over,0.36,0.37,1.0,5.4,27.027,10.0,,
 2026-12-06 21:45 UTC,primm,ACHAT,Spread: Cardinals (-4.5),Cardinals,0.37,0.34,-3.0,2.1,29.4118,10.0,,
+2026-12-06 21:50 UTC,primm,IGNORE,Spread: Titans (-1.5),Commanders,0.42,,,121.7,,,,vu trop tard
+2026-12-06 21:50 UTC,primm,IGNORE,Spread: Commanders (-2.5),Commanders,0.33,,,121.7,,,,vu trop tard
+2026-12-06 21:50 UTC,primm,IGNORE,Spread: Packers (-9.5),Packers,0.48,,,71.8,,,,vu trop tard
+2026-12-06 21:50 UTC,primm,ACHAT,Spread: Bills (-3.5),Patriots,0.39,0.4,1.0,3.4,25.0,10.0,,
+2026-12-06 21:50 UTC,primm,ACHAT,Spread: Bills (-7.5),Patriots,0.53,0.56,3.0,3.4,17.8571,10.0,,
+2026-12-06 21:50 UTC,primm,ACHAT,Spread: Bills (-5.5),Patriots,0.44,0.45,1.0,3.4,22.2222,10.0,,
+2026-12-06 21:50 UTC,primm,ACHAT,Spread: Bills (-4.5),Patriots,0.42,0.43,1.0,3.4,23.2558,10.0,,
+2026-12-06 21:50 UTC,primm,ACHAT,Spread: Bills (-2.5),Patriots,0.32,0.31,-1.0,2.6,32.2581,10.0,,
+2026-12-06 21:50 UTC,primm,ACHAT,Bills vs. Patriots,Patriots,0.3,0.27,-3.0,1.8,37.037,10.0,,
