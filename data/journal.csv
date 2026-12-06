@@ -9621,3 +9621,8 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-06 19:35 UTC,primm,ACHAT,Commanders vs. Titans,Commanders,0.21,0.22,1.0,4.4,45.4545,10.0,,
 2026-12-06 19:35 UTC,primm,ACHAT,Lions vs. Falcons: O/U 32.5,Over,0.55,0.516,-3.4,3.0,19.3798,10.0,,
 2026-12-06 19:35 UTC,primm,ACHAT,Lions vs. Falcons: O/U 38.5,Over,0.31,0.28,-3.0,3.0,35.7143,10.0,,
+2026-12-06 19:45 UTC,primm,ACHAT,Spread: Bears (-2.5),Jaguars,0.45,0.46,1.0,4.1,21.7391,10.0,,
+2026-12-06 19:45 UTC,primm,IGNORE,Spread: Packers (-4.5),Packers,0.5968,0.51,-8.7,2.6,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 19:45 UTC,primm,IGNORE,Spread: Packers (-5.5),Packers,0.58,0.48,-10.0,2.6,,,,prix a trop chuté (match sans doute joué)
+2026-12-06 19:45 UTC,primm,ACHAT,Chargers vs. Buccaneers: O/U 34.5,Under,0.43,0.39,-4.0,0.8,25.641,10.0,,
+2026-12-06 19:45 UTC,primm,ACHAT,Chargers vs. Buccaneers: O/U 38.5,Under,0.61,0.56,-5.0,0.8,17.8571,10.0,,
