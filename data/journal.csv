@@ -9460,3 +9460,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-06 03:50 UTC,primm,REGLEMENT,Indiana vs. UCLA: O/U 37.5,Over,,0.58,,,17.2414,17.24,7.24,gagné
 2026-12-06 04:05 UTC,primm,IGNORE,Spread: Toledo (-7.5),Buffalo,0.49,,,718.8,,,,vu trop tard
 2026-12-06 04:30 UTC,primm,REGLEMENT,Indiana vs. UCLA: O/U 39.5,Over,,0.53,,,18.8679,18.87,8.87,gagné
+2026-12-06 05:25 UTC,primm,REGLEMENT,Spread: UTSA (-2.5),North Texas,,0.42,,,23.8095,23.81,13.81,gagné
+2026-12-06 05:25 UTC,primm,REGLEMENT,North Texas vs. UTSA,North Texas,,0.37,,,27.027,0.0,-10.0,perdu

@@ -260,32 +260,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-12-04 04:15 UTC"
   },
-  "primm|106751807103191472984837437647625812386493094191814388730586214023063768768605": {
-   "date": "2026-12-04 16:55 UTC",
-   "trader": "primm",
-   "marche": "Spread: UTSA (-2.5)",
-   "resultat": "North Texas",
-   "prix_trader": 0.4,
-   "retard_min": 2.0,
-   "token": "106751807103191472984837437647625812386493094191814388730586214023063768768605",
-   "prix_simule": 0.42,
-   "parts": 23.8095,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-04 16:55 UTC"
-  },
-  "primm|43442428619632230102871751090676498439670827547904199705278364460458154355809": {
-   "date": "2026-12-04 16:55 UTC",
-   "trader": "primm",
-   "marche": "North Texas vs. UTSA",
-   "resultat": "North Texas",
-   "prix_trader": 0.36,
-   "retard_min": 2.0,
-   "token": "43442428619632230102871751090676498439670827547904199705278364460458154355809",
-   "prix_simule": 0.37,
-   "parts": 27.027,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-04 16:55 UTC"
-  },
   "primm|9680683687446551154815747673324242677440258641023108041439418108911022056243": {
    "date": "2026-12-04 17:01 UTC",
    "trader": "primm",
@@ -61494,6 +61468,40 @@
    "pnl": 8.8679,
    "ferme_le": "2026-12-06 04:30 UTC",
    "type": "gagné"
+  },
+  {
+   "date": "2026-12-04 16:55 UTC",
+   "trader": "primm",
+   "marche": "Spread: UTSA (-2.5)",
+   "resultat": "North Texas",
+   "prix_trader": 0.4,
+   "retard_min": 2.0,
+   "token": "106751807103191472984837437647625812386493094191814388730586214023063768768605",
+   "prix_simule": 0.42,
+   "parts": 23.8095,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-04 16:55 UTC",
+   "sortie": 1.0,
+   "pnl": 13.8095,
+   "ferme_le": "2026-12-06 05:25 UTC",
+   "type": "gagné"
+  },
+  {
+   "date": "2026-12-04 16:55 UTC",
+   "trader": "primm",
+   "marche": "North Texas vs. UTSA",
+   "resultat": "North Texas",
+   "prix_trader": 0.36,
+   "retard_min": 2.0,
+   "token": "43442428619632230102871751090676498439670827547904199705278364460458154355809",
+   "prix_simule": 0.37,
+   "parts": 27.027,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-04 16:55 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-12-06 05:25 UTC",
+   "type": "perdu"
   }
  ]
 }
