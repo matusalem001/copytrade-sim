@@ -9884,3 +9884,7 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-06 23:40 UTC,BreakTheBank,IGNORE,Jaguars vs. Bears: O/U 42.5,Under,0.49,,,355.9,,,,vu trop tard
 2026-12-06 23:40 UTC,BreakTheBank,ACHAT,Clippers vs. Timberwolves,Clippers,0.34,0.35,1.0,3.0,28.5714,10.0,,
 2026-12-06 23:45 UTC,BreakTheBank,ACHAT,Spread: Timberwolves (-6.5),Clippers,0.53,0.54,1.0,6.2,18.5185,10.0,,
+2026-12-06 23:50 UTC,BreakTheBank,IGNORE,Jaguars vs. Bears: O/U 42.5,Under,0.49,,,350.9,,,,vu trop tard
+2026-12-06 23:50 UTC,primm,REGLEMENT,Dolphins vs. Broncos: O/U 40.5,Over,,0.42,,,23.8095,23.81,13.81,gagné
+2026-12-06 23:50 UTC,primm,REGLEMENT,Dolphins vs. Broncos: O/U 38.5,Over,,0.56,,,17.8571,17.86,7.86,gagné
+2026-12-06 23:50 UTC,primm,REGLEMENT,Dolphins vs. Broncos: O/U 42.5,Over,,0.38,,,26.3158,26.32,16.32,gagné
