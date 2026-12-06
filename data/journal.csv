@@ -9846,3 +9846,6 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-06 22:35 UTC,BreakTheBank,ACHAT,Clippers vs. Timberwolves,Timberwolves,0.69,0.7,1.0,2.2,14.2857,10.0,,
 2026-12-06 22:35 UTC,primm,IGNORE,Spread: Patriots (-6.5),Patriots,0.34,0.28,-6.0,7.0,,,,prix a trop chuté (match sans doute joué)
 2026-12-06 22:35 UTC,primm,ACHAT,Spread: Patriots (-5.5),Patriots,0.35,0.35,0.0,5.2,28.5714,10.0,,
+2026-12-06 22:40 UTC,primm,ACHAT,Spread: Patriots (-4.5),Patriots,0.38,0.49,11.0,3.9,20.4082,10.0,,
+2026-12-06 22:40 UTC,primm,ACHAT,Spread: Patriots (-2.5),Patriots,0.51,0.59,8.0,3.8,16.9492,10.0,,
+2026-12-06 22:40 UTC,primm,ACHAT,Spread: Patriots (-1.5),Patriots,0.55,0.63,8.0,3.8,15.873,10.0,,
