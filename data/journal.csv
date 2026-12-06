@@ -9454,3 +9454,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-06 01:05 UTC,primm,REGLEMENT,Spread: Georgia (-9.5),Texas,,0.53,,,18.8679,0.0,-10.0,perdu
 2026-12-06 01:10 UTC,primm,REGLEMENT,Spread: Georgia (-6.5),Texas,,0.43,,,23.2558,0.0,-10.0,perdu
 2026-12-06 01:10 UTC,primm,REGLEMENT,Texas vs. Georgia,Texas,,0.26,,,38.4615,0.0,-10.0,perdu
+2026-12-06 03:25 UTC,primm,ACHAT,Spread: Commanders (-6.5),Commanders,0.41,0.42,1.0,5.5,23.8095,10.0,,
