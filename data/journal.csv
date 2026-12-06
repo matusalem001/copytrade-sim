@@ -9497,3 +9497,7 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-06 16:00 UTC,primm,ACHAT,Spread: Broncos (-14.5),Broncos,0.57,0.58,1.0,7.0,17.2414,10.0,,
 2026-12-06 16:00 UTC,primm,ACHAT,Spread: Broncos (-16.5),Broncos,0.53,0.53,0.0,5.2,18.8679,10.0,,
 2026-12-06 16:00 UTC,primm,ACHAT,Spread: Steelers (-3.5),Steelers,0.31,0.33,2.0,2.4,30.303,10.0,,
+2026-12-06 16:05 UTC,primm,IGNORE,Texas vs. Georgia,Texas,0.25,,,1730.4,,,,vu trop tard
+2026-12-06 16:05 UTC,primm,IGNORE,Texas vs. Georgia,Texas,0.25,,,1716.9,,,,vu trop tard
+2026-12-06 16:05 UTC,primm,IGNORE,Texas vs. Georgia,Texas,0.25,,,1580.3,,,,vu trop tard
+2026-12-06 16:05 UTC,primm,ACHAT,Eagles Team Total: O/U 20.5,Over,0.5,0.5,0.0,4.2,20.0,10.0,,
