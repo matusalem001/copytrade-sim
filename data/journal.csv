@@ -10011,3 +10011,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-07 03:01 UTC,BreakTheBank,REGLEMENT,Clippers vs. Timberwolves,Timberwolves,,0.7,,,14.2857,14.29,4.29,gagné
 2026-12-07 03:01 UTC,BreakTheBank,REGLEMENT,Clippers vs. Timberwolves,Clippers,,0.35,,,28.5714,0.0,-10.0,perdu
 2026-12-07 03:01 UTC,BreakTheBank,REGLEMENT,Spread: Timberwolves (-6.5),Clippers,,0.54,,,18.5185,18.52,8.52,gagné
+2026-12-07 03:05 UTC,primm,IGNORE,Spread: Steelers (-6.5),Steelers,0.3,0.2,-10.0,4.1,,,,prix a trop chuté (match sans doute joué)
+2026-12-07 03:05 UTC,primm,ACHAT,Texans vs. Steelers,Steelers,0.47,0.45,-2.0,2.2,22.2222,10.0,,
