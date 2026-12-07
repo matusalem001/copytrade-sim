@@ -441,6 +441,19 @@
    "parts": 26.3158,
    "montant": 10.0,
    "ouvert_le": "2026-12-07 01:15 UTC"
+  },
+  "BreakTheBank|69064833112521684359196902779610741142816126090173540011817560474254866236571": {
+   "date": "2026-12-07 01:20 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Texans vs. Steelers: O/U 38.5",
+   "resultat": "Under",
+   "prix_trader": 0.59,
+   "retard_min": 1.8,
+   "token": "69064833112521684359196902779610741142816126090173540011817560474254866236571",
+   "prix_simule": 0.59,
+   "parts": 16.9492,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-07 01:20 UTC"
   }
  },
  "fermees": [
