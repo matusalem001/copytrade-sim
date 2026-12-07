@@ -9908,3 +9908,34 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-07 00:20 UTC,primm,REGLEMENT,Dolphins Team Total: O/U 10.5,Over,,0.2,,,50.0,0.0,-10.0,perdu
 2026-12-07 00:20 UTC,primm,REGLEMENT,Panthers vs. Vikings: O/U 40.5,Under,,0.57,,,17.5439,0.0,-10.0,perdu
 2026-12-07 00:25 UTC,primm,REGLEMENT,Bills vs. Patriots: O/U 48.5,Over,,0.62,,,16.129,16.13,6.13,gagné
+2026-12-07 00:30 UTC,primm,IGNORE,Bills vs. Patriots,Bills,0.67,0.001,-66.9,9.6,,,,prix a trop chuté (match sans doute joué)
+2026-12-07 00:30 UTC,primm,IGNORE,Bills vs. Patriots,Bills,0.68,0.001,-67.9,9.6,,,,prix a trop chuté (match sans doute joué)
+2026-12-07 00:30 UTC,primm,IGNORE,Bills vs. Patriots,Bills,0.68,0.001,-67.9,9.5,,,,prix a trop chuté (match sans doute joué)
+2026-12-07 00:30 UTC,primm,IGNORE,Bills vs. Patriots,Bills,0.68,0.001,-67.9,9.5,,,,prix a trop chuté (match sans doute joué)
+2026-12-07 00:30 UTC,primm,IGNORE,Bills vs. Patriots,Bills,0.68,0.001,-67.9,9.5,,,,prix a trop chuté (match sans doute joué)
+2026-12-07 00:30 UTC,primm,IGNORE,Bills vs. Patriots,Bills,0.68,0.001,-67.9,9.5,,,,prix a trop chuté (match sans doute joué)
+2026-12-07 00:30 UTC,primm,IGNORE,Bills vs. Patriots,Bills,0.69,0.001,-68.9,8.4,,,,prix a trop chuté (match sans doute joué)
+2026-12-07 00:30 UTC,primm,IGNORE,Bills vs. Patriots,Bills,0.3796,0.001,-37.9,5.7,,,,prix a trop chuté (match sans doute joué)
+2026-12-07 00:30 UTC,primm,IGNORE,Bills vs. Patriots,Bills,0.33,0.001,-32.9,5.3,,,,prix a trop chuté (match sans doute joué)
+2026-12-07 00:30 UTC,primm,IGNORE,Bills vs. Patriots,Bills,0.35,0.001,-34.9,5.0,,,,prix a trop chuté (match sans doute joué)
+2026-12-07 00:30 UTC,primm,IGNORE,Bills vs. Patriots,Bills,0.35,0.001,-34.9,4.9,,,,prix a trop chuté (match sans doute joué)
+2026-12-07 00:30 UTC,primm,IGNORE,Bills vs. Patriots,Bills,0.37,0.001,-36.9,4.6,,,,prix a trop chuté (match sans doute joué)
+2026-12-07 00:30 UTC,primm,IGNORE,Bills vs. Patriots,Bills,0.38,0.001,-37.9,4.3,,,,prix a trop chuté (match sans doute joué)
+2026-12-07 00:30 UTC,primm,REGLEMENT,Panthers vs. Vikings: O/U 44.5,Over,,0.51,,,19.6078,19.61,9.61,gagné
+2026-12-07 00:30 UTC,primm,REGLEMENT,Panthers vs. Vikings: O/U 46.5,Over,,0.45,,,22.2222,22.22,12.22,gagné
+2026-12-07 00:30 UTC,primm,REGLEMENT,Eagles vs. Cardinals,Cardinals,,0.5,,,20.0,20.0,10.0,gagné
+2026-12-07 00:30 UTC,primm,REGLEMENT,Spread: Eagles (-1.5),Cardinals,,0.53,,,18.8679,18.87,8.87,gagné
+2026-12-07 00:30 UTC,primm,REGLEMENT,Spread: Cardinals (-3.5),Cardinals,,0.38,,,26.3158,0.0,-10.0,perdu
+2026-12-07 00:30 UTC,primm,REGLEMENT,Spread: Eagles (-2.5),Cardinals,,0.56,,,17.8571,17.86,7.86,gagné
+2026-12-07 00:30 UTC,primm,REGLEMENT,Spread: Eagles (-3.5),Cardinals,,0.67,,,14.9254,14.93,4.93,gagné
+2026-12-07 00:30 UTC,primm,REGLEMENT,Spread: Cardinals (-2.5),Cardinals,,0.38,,,26.3158,0.0,-10.0,perdu
+2026-12-07 00:30 UTC,primm,REGLEMENT,Spread: Cardinals (-5.5),Cardinals,,0.32,,,31.25,0.0,-10.0,perdu
+2026-12-07 00:30 UTC,primm,REGLEMENT,Spread: Cardinals (-4.5),Cardinals,,0.34,,,29.4118,0.0,-10.0,perdu
+2026-12-07 00:31 UTC,primm,REGLEMENT,Spread: Eagles (-16.5),Eagles,,0.4,,,25.0,0.0,-10.0,perdu
+2026-12-07 00:31 UTC,primm,REGLEMENT,Spread: Eagles (-14.5),Eagles,,0.45,,,22.2222,0.0,-10.0,perdu
+2026-12-07 00:31 UTC,primm,REGLEMENT,Spread: Eagles (-10.5),Eagles,,0.6,,,16.6667,0.0,-10.0,perdu
+2026-12-07 00:31 UTC,primm,REGLEMENT,Spread: Eagles (-9.5),Eagles,,0.64,,,15.625,0.0,-10.0,perdu
+2026-12-07 00:31 UTC,primm,REGLEMENT,Spread: Eagles (-17.5),Eagles,,0.34,,,29.4118,0.0,-10.0,perdu
+2026-12-07 00:31 UTC,primm,REGLEMENT,Spread: Eagles (-13.5),Eagles,,0.47,,,21.2766,0.0,-10.0,perdu
+2026-12-07 00:31 UTC,primm,REGLEMENT,Panthers vs. Vikings: O/U 42.5,Over,,0.44,,,22.7273,22.73,12.73,gagné
+2026-12-07 00:31 UTC,primm,REGLEMENT,Spread: Eagles (-6.5),Eagles,,0.75,,,13.3333,0.0,-10.0,perdu
