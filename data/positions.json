@@ -338,45 +338,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-12-06 18:00 UTC"
   },
-  "BreakTheBank|61005712656818415455965508210818043885442643444198473064961500735231231905809": {
-   "date": "2026-12-06 22:35 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Clippers vs. Timberwolves",
-   "resultat": "Timberwolves",
-   "prix_trader": 0.69,
-   "retard_min": 2.2,
-   "token": "61005712656818415455965508210818043885442643444198473064961500735231231905809",
-   "prix_simule": 0.7,
-   "parts": 14.2857,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-06 22:35 UTC"
-  },
-  "BreakTheBank|78086020802180166440469336732597128150506443101722266853538382608002110001874": {
-   "date": "2026-12-06 23:40 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Clippers vs. Timberwolves",
-   "resultat": "Clippers",
-   "prix_trader": 0.34,
-   "retard_min": 3.0,
-   "token": "78086020802180166440469336732597128150506443101722266853538382608002110001874",
-   "prix_simule": 0.35,
-   "parts": 28.5714,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-06 23:40 UTC"
-  },
-  "BreakTheBank|66350152693416051968037368376775949071924436515275927666818817484628368495352": {
-   "date": "2026-12-06 23:45 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Spread: Timberwolves (-6.5)",
-   "resultat": "Clippers",
-   "prix_trader": 0.53,
-   "retard_min": 6.2,
-   "token": "66350152693416051968037368376775949071924436515275927666818817484628368495352",
-   "prix_simule": 0.54,
-   "parts": 18.5185,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-06 23:45 UTC"
-  },
   "primm|96849587473692844852964964706129380864977791689599005799247759652539174992384": {
    "date": "2026-12-07 01:05 UTC",
    "trader": "primm",
@@ -571,6 +532,32 @@
    "parts": 20.0,
    "montant": 10.0,
    "ouvert_le": "2026-12-07 02:55 UTC"
+  },
+  "primm|75099485872800309927066997232378929782412367451511773895520139513009055982719": {
+   "date": "2026-12-07 03:01 UTC",
+   "trader": "primm",
+   "marche": "Spread: Steelers (-4.5)",
+   "resultat": "Steelers",
+   "prix_trader": 0.36,
+   "retard_min": 3.1,
+   "token": "75099485872800309927066997232378929782412367451511773895520139513009055982719",
+   "prix_simule": 0.39,
+   "parts": 25.641,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-07 03:01 UTC"
+  },
+  "primm|61366305561322047580261930519540995667789093534292362330634097207949274522454": {
+   "date": "2026-12-07 03:01 UTC",
+   "trader": "primm",
+   "marche": "Spread: Steelers (-5.5)",
+   "resultat": "Steelers",
+   "prix_trader": 0.33,
+   "retard_min": 3.1,
+   "token": "61366305561322047580261930519540995667789093534292362330634097207949274522454",
+   "prix_simule": 0.35,
+   "parts": 28.5714,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-07 03:01 UTC"
   }
  },
  "fermees": [
@@ -64798,6 +64785,57 @@
    "sortie": 1.0,
    "pnl": 11.2766,
    "ferme_le": "2026-12-07 02:55 UTC",
+   "type": "gagné"
+  },
+  {
+   "date": "2026-12-06 22:35 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Clippers vs. Timberwolves",
+   "resultat": "Timberwolves",
+   "prix_trader": 0.69,
+   "retard_min": 2.2,
+   "token": "61005712656818415455965508210818043885442643444198473064961500735231231905809",
+   "prix_simule": 0.7,
+   "parts": 14.2857,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-06 22:35 UTC",
+   "sortie": 1.0,
+   "pnl": 4.2857,
+   "ferme_le": "2026-12-07 03:01 UTC",
+   "type": "gagné"
+  },
+  {
+   "date": "2026-12-06 23:40 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Clippers vs. Timberwolves",
+   "resultat": "Clippers",
+   "prix_trader": 0.34,
+   "retard_min": 3.0,
+   "token": "78086020802180166440469336732597128150506443101722266853538382608002110001874",
+   "prix_simule": 0.35,
+   "parts": 28.5714,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-06 23:40 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-12-07 03:01 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-12-06 23:45 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Spread: Timberwolves (-6.5)",
+   "resultat": "Clippers",
+   "prix_trader": 0.53,
+   "retard_min": 6.2,
+   "token": "66350152693416051968037368376775949071924436515275927666818817484628368495352",
+   "prix_simule": 0.54,
+   "parts": 18.5185,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-06 23:45 UTC",
+   "sortie": 1.0,
+   "pnl": 8.5185,
+   "ferme_le": "2026-12-07 03:01 UTC",
    "type": "gagné"
   }
  ]
