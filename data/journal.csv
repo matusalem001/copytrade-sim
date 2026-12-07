@@ -9983,3 +9983,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-07 01:45 UTC,primm,IGNORE,Spread: Patriots (-10.5),Patriots,0.302,,,186.9,,,,vu trop tard
 2026-12-07 01:50 UTC,primm,IGNORE,Bills vs. Patriots: O/U 48.5,Over,0.56,,,221.6,,,,vu trop tard
 2026-12-07 01:50 UTC,primm,ACHAT,Texans vs. Steelers: O/U 32.5,Under,0.53,0.63,10.0,4.1,15.873,10.0,,
+2026-12-07 01:55 UTC,primm,IGNORE,Spread: Eagles (-6.5),Eagles,0.61,,,159.7,,,,vu trop tard
