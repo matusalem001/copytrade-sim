@@ -1,10 +1,10 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-06 23:55 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-07 00:01 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 500 | 777 | 467 | 243 | +209.69 $ | +4.5 % | 33 | +1.2 ¢ | 10 min |
+| BreakTheBank | 501 | 777 | 467 | 243 | +209.69 $ | +4.5 % | 34 | +1.2 ¢ | 10 min |
 | primm | 3272 | 1593 | 3213 | 1595 | -61.52 $ | -0.2 % | 59 | +3.0 ¢ | 4 min |
 | juice-fruit | 34 | 2 | 33 | 16 | -70.21 $ | -21.3 % | 1 | +0.0 ¢ | 4 min |
 
