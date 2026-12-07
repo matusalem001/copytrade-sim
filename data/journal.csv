@@ -9939,3 +9939,6 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-07 00:31 UTC,primm,REGLEMENT,Spread: Eagles (-13.5),Eagles,,0.47,,,21.2766,0.0,-10.0,perdu
 2026-12-07 00:31 UTC,primm,REGLEMENT,Panthers vs. Vikings: O/U 42.5,Over,,0.44,,,22.7273,22.73,12.73,gagné
 2026-12-07 00:31 UTC,primm,REGLEMENT,Spread: Eagles (-6.5),Eagles,,0.75,,,13.3333,0.0,-10.0,perdu
+2026-12-07 00:35 UTC,primm,IGNORE,Dolphins vs. Broncos: O/U 42.5,Over,0.4,,,114.6,,,,vu trop tard
+2026-12-07 00:35 UTC,primm,IGNORE,Dolphins vs. Broncos: O/U 40.5,Over,0.41,,,105.0,,,,vu trop tard
+2026-12-07 00:35 UTC,primm,IGNORE,Dolphins vs. Broncos: O/U 38.5,Over,0.56,,,105.0,,,,vu trop tard
