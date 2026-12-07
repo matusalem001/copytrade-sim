@@ -10049,3 +10049,8 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-07 04:30 UTC,primm,REGLEMENT,Spread: Texans (-2.5),Steelers,,0.55,,,18.1818,18.18,8.18,gagné
 2026-12-07 04:30 UTC,primm,REGLEMENT,Texans Team Total: O/U 10.5,Under,,0.42,,,23.8095,23.81,13.81,gagné
 2026-12-07 04:30 UTC,primm,REGLEMENT,Spread: Texans (-3.5),Steelers,,0.86,,,11.6279,11.63,1.63,gagné
+2026-12-07 04:34 UTC,primm,REGLEMENT,Texans vs. Steelers: O/U 26.5,Under,,0.43,,,23.2558,23.26,13.26,gagné
+2026-12-07 04:34 UTC,primm,REGLEMENT,Spread: Steelers (-2.5),Steelers,,0.5,,,20.0,20.0,10.0,gagné
+2026-12-07 04:34 UTC,primm,REGLEMENT,Spread: Steelers (-4.5),Steelers,,0.39,,,25.641,0.0,-10.0,perdu
+2026-12-07 04:34 UTC,primm,REGLEMENT,Spread: Steelers (-5.5),Steelers,,0.35,,,28.5714,0.0,-10.0,perdu
+2026-12-07 04:34 UTC,primm,REGLEMENT,Texans vs. Steelers,Texans,,0.63,,,15.873,0.0,-10.0,perdu
