@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-07 00:40 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-07 00:45 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 501 | 777 | 470 | 244 | +190.44 $ | +4.1 % | 31 | +1.2 ¢ | 10 min |
+| BreakTheBank | 501 | 777 | 471 | 245 | +204.25 $ | +4.3 % | 30 | +1.2 ¢ | 10 min |
 | primm | 3272 | 1611 | 3242 | 1610 | -57.08 $ | -0.2 % | 30 | +3.0 ¢ | 4 min |
 | juice-fruit | 34 | 2 | 34 | 17 | -69.10 $ | -20.3 % | 0 | +0.0 ¢ | 4 min |
 
-**Total réalisé : +64.26 $ sur 37460 $ engagés (+0.2 %)**
+**Total réalisé : +78.06 $ sur 37470 $ engagés (+0.2 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-07 00:40 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| BreakTheBank | Spread: Jazz (-4.5) | Jazz | 0.42 | 1.00 | +13.81 $ |
 | primm | Spread: Eagles (-6.5) | Eagles | 0.75 | 0.00 | -10.00 $ |
 | primm | Panthers vs. Vikings: O/U 42.5 | Over | 0.44 | 1.00 | +12.73 $ |
 | primm | Spread: Eagles (-13.5) | Eagles | 0.47 | 0.00 | -10.00 $ |
@@ -40,6 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-07 00:40 UTC** 
 | primm | Panthers vs. Vikings: O/U 40.5 | Over | 0.51 | 1.00 | +9.61 $ |
 | primm | Spread: Broncos (-20.5) | Dolphins | 0.60 | 0.00 | -10.00 $ |
 | juice-fruit | Dolphins vs. Broncos | Broncos | 0.90 | 1.00 | +1.11 $ |
-| BreakTheBank | Bills vs. Patriots: O/U 40.5 | Under | 0.38 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
