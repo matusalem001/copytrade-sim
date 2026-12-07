@@ -9990,3 +9990,9 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-07 02:30 UTC,primm,ACHAT,Spread: Texans (-5.5),Texans,0.44,0.48,4.0,1.7,20.8333,10.0,,
 2026-12-07 02:30 UTC,primm,ACHAT,Spread: Texans (-9.5),Texans,0.28,0.28,0.0,0.1,35.7143,10.0,,
 2026-12-07 02:30 UTC,primm,ACHAT,Texans vs. Steelers: O/U 26.5,Over,0.37,0.38,1.0,0.2,26.3158,10.0,,
+2026-12-07 02:35 UTC,primm,IGNORE,Panthers vs. Vikings: O/U 46.5,Over,0.59,,,264.4,,,,vu trop tard
+2026-12-07 02:35 UTC,primm,IGNORE,Spread: Eagles (-14.5),Eagles,0.44,,,255.9,,,,vu trop tard
+2026-12-07 02:35 UTC,primm,IGNORE,Spread: Eagles (-14.5),Eagles,0.44,,,248.8,,,,vu trop tard
+2026-12-07 02:35 UTC,primm,IGNORE,Spread: Bills (-2.5),Patriots,0.63,,,238.6,,,,vu trop tard
+2026-12-07 02:35 UTC,primm,IGNORE,Bills vs. Patriots,Patriots,0.64,,,222.8,,,,vu trop tard
+2026-12-07 02:35 UTC,primm,IGNORE,Panthers vs. Vikings: O/U 44.5,Over,0.57,,,166.7,,,,vu trop tard
