@@ -1,14 +1,14 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-07 02:50 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-07 02:55 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 504 | 777 | 472 | 246 | +215.08 $ | +4.6 % | 32 | +1.2 ¢ | 10 min |
-| primm | 3283 | 1627 | 3269 | 1623 | +0.02 $ | +0.0 % | 14 | +3.0 ¢ | 4 min |
+| BreakTheBank | 504 | 777 | 475 | 249 | +244.15 $ | +5.1 % | 29 | +1.2 ¢ | 10 min |
+| primm | 3284 | 1628 | 3269 | 1623 | +0.02 $ | +0.0 % | 15 | +3.0 ¢ | 4 min |
 | juice-fruit | 34 | 2 | 34 | 17 | -69.10 $ | -20.3 % | 0 | +0.0 ¢ | 4 min |
 
-**Total réalisé : +146.00 $ sur 37750 $ engagés (+0.4 %)**
+**Total réalisé : +175.07 $ sur 37780 $ engagés (+0.5 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
@@ -16,6 +16,9 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-07 02:50 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| BreakTheBank | Spread: Timberwolves (-4.5) | Clippers | 0.47 | 1.00 | +11.28 $ |
+| BreakTheBank | Spread: Timberwolves (-5.5) | Clippers | 0.51 | 1.00 | +9.61 $ |
+| BreakTheBank | Spread: Timberwolves (-7.5) | Clippers | 0.55 | 1.00 | +8.18 $ |
 | primm | Spread: Patriots (-9.5) | Patriots | 0.24 | 0.00 | -10.00 $ |
 | primm | Spread: Patriots (-7.5) | Patriots | 0.28 | 0.00 | -10.00 $ |
 | primm | Spread: Vikings (-14.5) | Panthers | 0.25 | 1.00 | +30.00 $ |
@@ -38,8 +41,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-07 02:50 UTC** 
 | primm | Bills vs. Patriots: O/U 60.5 | Over | 0.37 | 0.00 | -10.00 $ |
 | primm | Spread: Vikings (-6.5) | Panthers | 0.44 | 0.00 | -10.00 $ |
 | primm | Spread: Bills (-6.5) | Patriots | 0.56 | 1.00 | +7.86 $ |
-| primm | Panthers vs. Vikings: O/U 52.5 | Over | 0.29 | 0.00 | -10.00 $ |
-| primm | Spread: Bills (-9.5) | Bills | 0.47 | 0.00 | -10.00 $ |
-| primm | Spread: Bills (-10.5) | Bills | 0.42 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
