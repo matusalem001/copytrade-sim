@@ -9943,3 +9943,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-07 00:35 UTC,primm,IGNORE,Dolphins vs. Broncos: O/U 40.5,Over,0.41,,,105.0,,,,vu trop tard
 2026-12-07 00:35 UTC,primm,IGNORE,Dolphins vs. Broncos: O/U 38.5,Over,0.56,,,105.0,,,,vu trop tard
 2026-12-07 00:45 UTC,BreakTheBank,REGLEMENT,Spread: Jazz (-4.5),Jazz,,0.42,,,23.8095,23.81,13.81,gagné
+2026-12-07 00:50 UTC,primm,REGLEMENT,Spread: Bills (-2.5),Patriots,,0.31,,,32.2581,32.26,22.26,gagné
+2026-12-07 00:50 UTC,BreakTheBank,REGLEMENT,Spread: Jazz (-3.5),Jazz,,0.48,,,20.8333,20.83,10.83,gagné
