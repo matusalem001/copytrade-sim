@@ -584,6 +584,19 @@
    "parts": 26.3158,
    "montant": 10.0,
    "ouvert_le": "2026-12-07 02:30 UTC"
+  },
+  "BreakTheBank|66525581428615379722785141552215127605605884303864880542181853788943488083291": {
+   "date": "2026-12-07 02:45 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Minnesota Timberwolves win the 2027 NBA Finals?",
+   "resultat": "No",
+   "prix_trader": 0.903,
+   "retard_min": 0.5,
+   "token": "66525581428615379722785141552215127605605884303864880542181853788943488083291",
+   "prix_simule": 0.908,
+   "parts": 11.0132,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-07 02:45 UTC"
   }
  },
  "fermees": [
