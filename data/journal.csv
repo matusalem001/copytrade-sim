@@ -9971,3 +9971,4 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-07 00:55 UTC,primm,REGLEMENT,Spread: Vikings (-14.5),Panthers,,0.25,,,40.0,40.0,30.0,gagné
 2026-12-07 00:55 UTC,primm,REGLEMENT,Spread: Patriots (-7.5),Patriots,,0.28,,,35.7143,0.0,-10.0,perdu
 2026-12-07 00:55 UTC,primm,REGLEMENT,Spread: Patriots (-9.5),Patriots,,0.239,,,41.841,0.0,-10.0,perdu
+2026-12-07 01:05 UTC,primm,ACHAT,Texans vs. Steelers: O/U 40.5,Over,0.36,0.37,1.0,0.6,27.027,10.0,,
