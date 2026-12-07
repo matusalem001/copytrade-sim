@@ -285,6 +285,19 @@
    "parts": 11.0132,
    "montant": 10.0,
    "ouvert_le": "2026-12-07 02:45 UTC"
+  },
+  "BreakTheBank|73677074027112836124035435668285526733145364450015244046332849529836032946537": {
+   "date": "2026-12-07 14:40 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Javokhir Sindarov vs. Gukesh Dommaraju end in a draw on 2026-12-07?",
+   "resultat": "No",
+   "prix_trader": 0.3,
+   "retard_min": 3.6,
+   "token": "73677074027112836124035435668285526733145364450015244046332849529836032946537",
+   "prix_simule": 0.32,
+   "parts": 31.25,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-07 14:40 UTC"
   }
  },
  "fermees": [
