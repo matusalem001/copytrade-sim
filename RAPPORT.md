@@ -1,10 +1,10 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-08 12:45 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-08 12:50 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 508 | 988 | 484 | 256 | +302.92 $ | +6.3 % | 24 | +1.2 ¢ | 210 min |
+| BreakTheBank | 508 | 989 | 484 | 256 | +302.92 $ | +6.3 % | 24 | +1.2 ¢ | 210 min |
 
 **Total réalisé : +302.92 $ sur 4840 $ engagés (+6.3 %)**
 
