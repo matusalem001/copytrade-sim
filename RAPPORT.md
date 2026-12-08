@@ -1,14 +1,12 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-08 12:40 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-08 12:45 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
-| BreakTheBank | 508 | 984 | 484 | 256 | +302.92 $ | +6.3 % | 24 | +1.2 ¢ | 209 min |
-| primm | 3292 | 1707 | 3292 | 1631 | -74.60 $ | -0.2 % | 0 | +3.0 ¢ | 4 min |
-| juice-fruit | 34 | 2 | 34 | 17 | -69.10 $ | -20.3 % | 0 | +0.0 ¢ | 4 min |
+| BreakTheBank | 508 | 988 | 484 | 256 | +302.92 $ | +6.3 % | 24 | +1.2 ¢ | 210 min |
 
-**Total réalisé : +159.22 $ sur 38100 $ engagés (+0.4 %)**
+**Total réalisé : +302.92 $ sur 4840 $ engagés (+6.3 %)**
 
 *Écart moyen* = combien de centimes plus cher que le trader on a payé. *Retard moyen* = temps médian entre son trade et le moment où on l'a vu. *Ignorés* = trades non copiés (vu trop tard, prix trop monté ou trop chuté, carnet vide).
 
