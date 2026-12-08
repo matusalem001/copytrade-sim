@@ -286,32 +286,6 @@
    "montant": 10.0,
    "ouvert_le": "2026-12-07 02:45 UTC"
   },
-  "BreakTheBank|73677074027112836124035435668285526733145364450015244046332849529836032946537": {
-   "date": "2026-12-07 14:40 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Will Javokhir Sindarov vs. Gukesh Dommaraju end in a draw on 2026-12-07?",
-   "resultat": "No",
-   "prix_trader": 0.3,
-   "retard_min": 3.6,
-   "token": "73677074027112836124035435668285526733145364450015244046332849529836032946537",
-   "prix_simule": 0.32,
-   "parts": 31.25,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-07 14:40 UTC"
-  },
-  "BreakTheBank|14088646103656509079392183656000927434320282321422696385367564681509882462026": {
-   "date": "2026-12-07 15:20 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Cowboys vs. Seahawks",
-   "resultat": "Cowboys",
-   "prix_trader": 0.29,
-   "retard_min": 4.9,
-   "token": "14088646103656509079392183656000927434320282321422696385367564681509882462026",
-   "prix_simule": 0.3,
-   "parts": 33.3333,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-07 15:20 UTC"
-  },
   "BreakTheBank|88485776176956296657889999430595560603626673457308537843742892839637566391214": {
    "date": "2026-12-07 19:10 UTC",
    "trader": "BreakTheBank",
@@ -65074,6 +65048,40 @@
    "sortie": 0.0,
    "pnl": -10.0,
    "ferme_le": "2026-12-07 04:34 UTC",
+   "type": "perdu"
+  },
+  {
+   "date": "2026-12-07 14:40 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Javokhir Sindarov vs. Gukesh Dommaraju end in a draw on 2026-12-07?",
+   "resultat": "No",
+   "prix_trader": 0.3,
+   "retard_min": 3.6,
+   "token": "73677074027112836124035435668285526733145364450015244046332849529836032946537",
+   "prix_simule": 0.32,
+   "parts": 31.25,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-07 14:40 UTC",
+   "sortie": 1.0,
+   "pnl": 21.25,
+   "ferme_le": "2026-12-08 05:05 UTC",
+   "type": "gagné"
+  },
+  {
+   "date": "2026-12-07 15:20 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Cowboys vs. Seahawks",
+   "resultat": "Cowboys",
+   "prix_trader": 0.29,
+   "retard_min": 4.9,
+   "token": "14088646103656509079392183656000927434320282321422696385367564681509882462026",
+   "prix_simule": 0.3,
+   "parts": 33.3333,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-07 15:20 UTC",
+   "sortie": 0.0,
+   "pnl": -10.0,
+   "ferme_le": "2026-12-08 05:05 UTC",
    "type": "perdu"
   }
  ]
