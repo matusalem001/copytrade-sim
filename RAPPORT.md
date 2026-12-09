@@ -1,6 +1,6 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-08 16:14 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-09 01:52 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
@@ -13,6 +13,8 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-08 16:14 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| BreakTheBank | Will Javokhir Sindarov win on 2026-12-08 at FIDE World Chess Championship 2026? | Yes | 0.07 | 1.00 | +132.86 $ |
+| BreakTheBank | Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-12-08? | No | 0.41 | 1.00 | +14.39 $ |
 | BreakTheBank | Cowboys vs. Seahawks | Cowboys | 0.30 | 0.00 | -10.00 $ |
 | BreakTheBank | Will Javokhir Sindarov vs. Gukesh Dommaraju end in a draw on 2026-12-07? | No | 0.32 | 1.00 | +21.25 $ |
 | primm | Texans vs. Steelers | Texans | 0.63 | 0.00 | -10.00 $ |
@@ -36,7 +38,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-08 16:14 UTC** 
 | primm | Texans vs. Steelers: O/U 38.5 | Over | 0.41 | 0.00 | -10.00 $ |
 | BreakTheBank | Texans vs. Steelers: O/U 38.5 | Under | 0.59 | 1.00 | +6.95 $ |
 | BreakTheBank | Texans vs. Steelers: O/U 32.5 | Under | 0.38 | 1.00 | +16.32 $ |
-| primm | Texans vs. Steelers: O/U 40.5 | Over | 0.37 | 0.00 | -10.00 $ |
-| BreakTheBank | Texans vs. Steelers: O/U 34.5 | Under | 0.45 | 1.00 | +12.22 $ |
 
 Journal complet : `data/journal.csv`

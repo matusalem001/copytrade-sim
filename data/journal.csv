@@ -10341,3 +10341,5 @@ date,trader,action,marche,resultat,prix_trader,prix_simule,ecart_centimes,retard
 2026-12-08 12:45 UTC,BreakTheBank,IGNORE,Cowboys vs. Seahawks,Cowboys,0.31,,,674.7,,,,vu trop tard
 2026-12-08 12:45 UTC,BreakTheBank,IGNORE,Cowboys vs. Seahawks,Cowboys,0.35,,,662.7,,,,vu trop tard
 2026-12-08 12:50 UTC,BreakTheBank,IGNORE,Spread: Seahawks (-5.5),Cowboys,0.48,,,697.7,,,,vu trop tard
+2026-12-09 01:52 UTC,BreakTheBank,REGLEMENT,Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-12-08?,No,,0.41,,,24.3902,24.39,14.39,gagné
+2026-12-09 01:52 UTC,BreakTheBank,REGLEMENT,Will Javokhir Sindarov win on 2026-12-08 at FIDE World Chess Championship 2026?,Yes,,0.07,,,142.8571,142.86,132.86,gagné

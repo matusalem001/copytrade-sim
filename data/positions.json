@@ -285,32 +285,6 @@
    "parts": 11.0132,
    "montant": 10.0,
    "ouvert_le": "2026-12-07 02:45 UTC"
-  },
-  "BreakTheBank|88485776176956296657889999430595560603626673457308537843742892839637566391214": {
-   "date": "2026-12-07 19:10 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-12-08?",
-   "resultat": "No",
-   "prix_trader": 0.4,
-   "retard_min": 4.1,
-   "token": "88485776176956296657889999430595560603626673457308537843742892839637566391214",
-   "prix_simule": 0.41,
-   "parts": 24.3902,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-07 19:10 UTC"
-  },
-  "BreakTheBank|82861219538793333193429311358591157851572292508787431391732795305044393831641": {
-   "date": "2026-12-07 19:10 UTC",
-   "trader": "BreakTheBank",
-   "marche": "Will Javokhir Sindarov win on 2026-12-08 at FIDE World Chess Championship 2026?",
-   "resultat": "Yes",
-   "prix_trader": 0.06,
-   "retard_min": 3.2,
-   "token": "82861219538793333193429311358591157851572292508787431391732795305044393831641",
-   "prix_simule": 0.07,
-   "parts": 142.8571,
-   "montant": 10.0,
-   "ouvert_le": "2026-12-07 19:10 UTC"
   }
  },
  "fermees": [
@@ -65083,6 +65057,40 @@
    "pnl": -10.0,
    "ferme_le": "2026-12-08 05:05 UTC",
    "type": "perdu"
+  },
+  {
+   "date": "2026-12-07 19:10 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-12-08?",
+   "resultat": "No",
+   "prix_trader": 0.4,
+   "retard_min": 4.1,
+   "token": "88485776176956296657889999430595560603626673457308537843742892839637566391214",
+   "prix_simule": 0.41,
+   "parts": 24.3902,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-07 19:10 UTC",
+   "sortie": 1.0,
+   "pnl": 14.3902,
+   "ferme_le": "2026-12-09 01:52 UTC",
+   "type": "gagné"
+  },
+  {
+   "date": "2026-12-07 19:10 UTC",
+   "trader": "BreakTheBank",
+   "marche": "Will Javokhir Sindarov win on 2026-12-08 at FIDE World Chess Championship 2026?",
+   "resultat": "Yes",
+   "prix_trader": 0.06,
+   "retard_min": 3.2,
+   "token": "82861219538793333193429311358591157851572292508787431391732795305044393831641",
+   "prix_simule": 0.07,
+   "parts": 142.8571,
+   "montant": 10.0,
+   "ouvert_le": "2026-12-07 19:10 UTC",
+   "sortie": 1.0,
+   "pnl": 132.8571,
+   "ferme_le": "2026-12-09 01:52 UTC",
+   "type": "gagné"
   }
  ]
 }
