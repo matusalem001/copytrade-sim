@@ -1,6 +1,6 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-10 20:26 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-11 10:30 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
@@ -13,6 +13,12 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-10 20:26 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| BreakTheBank | Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-12-11? | No | 0.16 | 0.00 | -10.00 $ |
+| BreakTheBank | Will Gukesh Dommaraju win on 2026-12-11 at FIDE World Chess Championship 2026? | Yes | 0.07 | 0.00 | -10.00 $ |
+| BreakTheBank | Will Gukesh Dommaraju win the 2026 World Chess Championship? | Yes | 0.12 | 0.00 | -10.00 $ |
+| BreakTheBank | Will Javokhir Sindarov win the 2026 World Chess Championship? | No | 0.12 | 0.00 | -10.00 $ |
+| BreakTheBank | Will Gukesh Dommaraju win the 2026 World Chess Championship? | No | 0.72 | 1.00 | +3.89 $ |
+| BreakTheBank | Will Javokhir Sindarov win the 2026 World Chess Championship? | Yes | 0.74 | 1.00 | +3.51 $ |
 | BreakTheBank | Will Javokhir Sindarov win on 2026-12-08 at FIDE World Chess Championship 2026? | Yes | 0.07 | 1.00 | +132.86 $ |
 | BreakTheBank | Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-12-08? | No | 0.41 | 1.00 | +14.39 $ |
 | BreakTheBank | Cowboys vs. Seahawks | Cowboys | 0.30 | 0.00 | -10.00 $ |
@@ -32,11 +38,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2026-12-10 20:26 UTC** 
 | primm | Spread: Texans (-5.5) | Texans | 0.48 | 0.00 | -10.00 $ |
 | primm | Spread: Texans (-7.5) | Texans | 0.34 | 0.00 | -10.00 $ |
 | primm | Spread: Texans (-6.5) | Texans | 0.42 | 0.00 | -10.00 $ |
-| primm | Texans vs. Steelers: O/U 32.5 | Under | 0.63 | 1.00 | +5.87 $ |
-| primm | Texans vs. Steelers: O/U 32.5 | Over | 0.49 | 0.00 | -10.00 $ |
-| primm | Spread: Texans (-1.5) | Steelers | 0.49 | 1.00 | +10.41 $ |
-| primm | Texans vs. Steelers: O/U 38.5 | Over | 0.41 | 0.00 | -10.00 $ |
-| BreakTheBank | Texans vs. Steelers: O/U 38.5 | Under | 0.59 | 1.00 | +6.95 $ |
-| BreakTheBank | Texans vs. Steelers: O/U 32.5 | Under | 0.38 | 1.00 | +16.32 $ |
 
 Journal complet : `data/journal.csv`
