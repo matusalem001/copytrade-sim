@@ -1,6 +1,6 @@
 # Simulation copy-trading Polymarket
 
-Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2027-01-01 10:11 UTC** · mise fictive **10 $** par copie
+Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2027-01-01 18:14 UTC** · mise fictive **10 $** par copie
 
 | Trader | Copiés | Ignorés | Terminés | Gagnés | Profit réalisé | Rendement | En cours | Écart moyen | Retard moyen |
 |---|---|---|---|---|---|---|---|---|---|
@@ -13,6 +13,7 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2027-01-01 10:11 UTC** 
 
 | Trader | Marché | Résultat | Prix payé | Sortie | Profit |
 |---|---|---|---|---|---|
+| BreakTheBank | Will Anthropic's valuation hit (LOW) $800B by December 31? | Yes | 0.09 | 0.00 | -10.00 $ |
 | BreakTheBank | Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-12-11? | No | 0.16 | 0.00 | -10.00 $ |
 | BreakTheBank | Will Gukesh Dommaraju win on 2026-12-11 at FIDE World Chess Championship 2026? | Yes | 0.07 | 0.00 | -10.00 $ |
 | BreakTheBank | Will Gukesh Dommaraju win the 2026 World Chess Championship? | Yes | 0.12 | 0.00 | -10.00 $ |
@@ -37,6 +38,5 @@ Démarrée le **2026-11-07 19:21 UTC** · mise à jour **2027-01-01 10:11 UTC** 
 | primm | Spread: Texans (-9.5) | Texans | 0.28 | 0.00 | -10.00 $ |
 | primm | Spread: Texans (-5.5) | Texans | 0.48 | 0.00 | -10.00 $ |
 | primm | Spread: Texans (-7.5) | Texans | 0.34 | 0.00 | -10.00 $ |
-| primm | Spread: Texans (-6.5) | Texans | 0.42 | 0.00 | -10.00 $ |
 
 Journal complet : `data/journal.csv`
